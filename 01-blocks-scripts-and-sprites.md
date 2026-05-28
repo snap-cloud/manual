@@ -434,8 +434,10 @@ block; reporter
 So far, we’ve used two kinds of blocks: hat blocks
 and command blocks. Another kind is the *reporter* block, which has an oval shape: {inline alt="image66.png"}`images/01-blocks-scripts-and-sprites/image66.png`. It’s called a “reporter” because
 when it’s run, instead of carrying out an action, it reports a value
-that can be used as an input to another block. If you drag a {inline alt="image65.png"}`images/01-blocks-scripts-and-sprites/image65` reporter into the scripting area by itself and click on it, the value it reports
-will appear in a speech balloon next to the block:
+that can be used as an input to another block. If you drag a reporter into the scripting area by itself and click on it,
+the value it reports will appear in a speech balloon next to the block:
+
+{img alt="image65.png"}`images/01-blocks-scripts-and-sprites/image65.png`
 
 When you drag a reporter block over another block’s input slot, a white
 “halo” appears around that input slot, analogous to the
@@ -495,7 +497,7 @@ Most reporters report either a number, like {inline alt="image82.png"}`./blocks/
 or a text string, like {inline alt="image83.png"}`./blocks/images/block_reportJoinWords`.
 A *predicate* is a special kind of reporter that
 always reports true or false. Predicates have a
-hexagonal shape: {inline alt="image85.png"}`./blocks/images/block_reportMouseDown`
+hexagonal shape: {inline alt="image85.png"}`./blocks/images/block_reportMouseDown.png`
 
 The special shape is a reminder that predicates don’t generally make sense
 in an input slot of blocks that are expecting a number or text. You
@@ -547,7 +549,7 @@ and click on the control that appears:
 :::{index} Boolean constant
 :::
 
-{inline alt="image91.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image91` {inline alt="image92.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image92`
+{inline alt="image91.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image91.png` {inline alt="image92.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image92.png`
 
 
 :::{index} `for` block

@@ -1,8 +1,13 @@
 ---
 title: Snap! Reference Manual
+short_title: "Snap! Reference Manual"
+site:
+  hide_outline: true
 ---
 
 # Snap! Reference Manual
+<!-- <h1> Snap<em>!</em> Reference Manual </h1> -->
+
 <!-- Editors Note: This page serves as the title and cover page when
 viewed on the web. It comes *after* the acknowledgements when in the PDF file,
 akin to a book. -->
