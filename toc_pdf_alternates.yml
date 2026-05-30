@@ -49,9 +49,9 @@ project:
         level: 3
       - file: appendix/community/teachers.md
         level: 3
-      - title: Libraries
-        level: 2
-      - file: appendix/libraries/index.md
+      # - title: Libraries
+      #   level: 2
+      # - file: appendix/libraries/index.md
         level: 3
       - file: blocks/index.md
         level: 1

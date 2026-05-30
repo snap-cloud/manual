@@ -481,7 +481,7 @@ A reporter block with its inputs, maybe including other reporter
 blocks, such as {inline alt="image81.png" width="1.91667in"}`images/01-blocks-scripts-and-sprites/image81.png`, is called an *expression.*
 
 :::{index} block; predicate
-`Predicate` block
+`predicate` block
 hexagonal shape
 `repeat until` block
 animation
@@ -504,7 +504,7 @@ in an input slot of blocks that are expecting a number or text. You
 wouldn’t say {inline alt="image84.png"}`images/01-blocks-scripts-and-sprites/image84.png`, although (as you can see from the picture) Snap<em>!</em> lets you do it if you really want. Instead, you normally use predicates in
 special hexagonal input slots like this one:
 
-{img alt="if blocksatisfied:" class="image-3x"}`./blocks/images/block_doIf.png`
+{img alt="if block" class="image-4x"}`./blocks/images/block_doIf.png`
 
 The C-shaped `if` block runs its input script if (and only
 if) the expression in its hexagonal input reports true.
@@ -549,7 +549,7 @@ and click on the control that appears:
 :::{index} Boolean constant
 :::
 
-{inline alt="image91.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image91.png` {inline alt="image92.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image92.png`
+{img alt="image91.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image91.png` {inline alt="image92.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image92.png`
 
 
 :::{index} `for` block
@@ -1113,7 +1113,7 @@ Nothing is automatically shared between scenes: no sprites, no blocks,
 no variables. But the old scene can send a message to the new one, to
 start it running, with optional payload as in broadcast (See @sec-broadcast).
 
-{inline alt="image282.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image282.png`
+{img alt="image282.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image282.png`
 
 In particular, you can say
 
@@ -1243,7 +1243,7 @@ when I am stopped script
 
 ::::{grid} 2
 :::{grid-item}
-{inline alt="image311.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image311.png`
+{img alt="image311.png"}`images/01-blocks-scripts-and-sprites/image311.png`
 :::
 
 :::{grid-item}
@@ -1258,11 +1258,11 @@ broadcast, or to a two-item list containing the message and the payload.
 :::{index} when I receive block
 :::
 
-{inline alt="image312.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image312.png`
+{img alt="image312.png" class="image-3x"}`images/01-blocks-scripts-and-sprites/image312.png`
 
 ::::{grid} 2
 :::{grid-item}
-{inline alt="image355.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image355.png`
+{img alt="image355.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image355.png`
 :::
 
 :::{grid-item}
@@ -1686,7 +1686,7 @@ Colors are created by the {inline alt="image414.png" width="0.95in"}`images/01-b
 direct user selection), the `color from` to specify a color numerically, or by {inline alt="image413.png" width="1.13333in"}`images/01-blocks-scripts-and-sprites/image413` , which reports the color currently in use by the pen. The `from color` block
 reports names or numbers associated with a color:
 
-{inline alt="image411.png" class="image-4x" width="0.95in"}`images/01-blocks-scripts-and-sprites/image411.png`
+{img alt="image411.png" class="image-4x" width="0.95in"}`images/01-blocks-scripts-and-sprites/image411.png`
 
 Colors can be created from other colors:
 {img alt="image415.png" width="4.83333in"}`images/01-blocks-scripts-and-sprites/image415.png`

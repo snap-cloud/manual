@@ -48,7 +48,7 @@ project:
 extends:
   - toc.yml
   - toc_pdf.yml
-  - toc_pdf_alternates.yml
+  # - toc_pdf_alternates.yml
 
 site:
   template: book-theme
