@@ -22,8 +22,9 @@ project:
         - title: Community
           children:
             - file: appendix/community/index.md
-            - file: appendix/community/students.md
-            - file: appendix/community/teachers.md
+            # Disabled until I write these.
+            # - file: appendix/community/students.md
+            # - file: appendix/community/teachers.md
         - title: Libraries
           children:
             - file: appendix/libraries/index.md

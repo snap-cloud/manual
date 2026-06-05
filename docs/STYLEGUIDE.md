@@ -20,23 +20,28 @@
 
 ## Editing Section References
 
+* You can reference a section by its name, e.g. `@sec-broadcast`, which creates a link with the section name as the text.
+  * If you wamt to use a different link text, you can use `[link text](#sec-broadcast)`.
 * Replace original text with a markdown link (e.g. `[text](url)`) with the section name but no page number
 * Links should be formatted like the URL, e.g. `../chapter-name`
 
 ## Images
 
-Some images do not need custom CSS classes, but images used as inline examples and those expeorted from Retina displays should have CSS classes applied.
+Using default markdown syntax for images doesn't work well for the manual, because we want move control over the LaTeX output. Instead, we use [MyST roles][myst_roles] to control the image formatting in HTML and LaTeX, `{img ...}` for block images and `{inline ...}` for inline images.
+
+[myst_roles]: https://myst-parser.readthedocs.io/en/latest/syntax/roles-and-directives.html
 
 * We have a few classes: `.image-4x`, `.image-2x`, `.image-3x`, and `.image-inline`
+  * `.image-inline` rarely needs to be called explicitly, since the `{inline ...}` role implies it.
 * The `-2x` class should be used for most retina-sized images.
-* The `-inline` class should be used when you want to place an example within the rest of a paragraph.
 
 Write markdown like this:
 
 ```md
 {inline alt="alt text" class="image-4x"}`filename.png`
-{inline alt="alt text" class="image-inline"}`filename.png`
-{inline alt="alt text" class="image-4x .image-inline"}`filename.png` <!-- You probably don't need to combine these classes-->
+{img alt="alt text" class="image-2x"}`filename.png`
+# or with some additional styling:
+{img alt="alt text" class="image-2x" width="1.5in"}`filename.png`
 ```
 
 ### Paper-output sizing for PDF/LaTeX
@@ -46,7 +51,7 @@ paper-output size to LaTeX (and to MyST's HTML renderer), add a `width`
 attribute in the same braces:
 
 ```md
-{img alt="alt text"}`filename.png` <!-- width="2.84in" -->
+{img alt="alt text" width="2.84in"}`filename.png`
 {inline alt="alt text" class="image-4x" width="3in"}`filename.png`
 ```
 
@@ -57,9 +62,12 @@ automatically.
 
 ### Linkining to Images
 
-* Most images are contained within an `assets/` folder _within_ each chapter.
 * If you are refercing an individual block image, try to reference `/blocks/images/block_x.png` to indicate it is a "standard" block used as a default.
 * If an image is the exact same in multiple chapters, try to save it in the _chapter where it is first used_. Then reference that image as `[...](/01-.../assets/myimage.png)`
+* Overtime, the expectation is that all Snap! script pics:
+  * will contain embedded XML code
+  * be taken on a 2X retina display
+  * Zoom blocks should be at 1.5x, and in the default styling
 
 ## Making new CSS classes
 
@@ -148,6 +156,9 @@ block; command
 Each line is one entry. Sub-entries use `;` the same way as in the role
 form.
 
+When doing this, you usually want to put the index block immediately _before_ the next paragraph, or section heading that the entires should point to. (This is because in the [web index](https://docs.snap.berkeley.edu/manual-index), the entry
+name is displayed alongside a link to the section it is in.)
+
 ### Avoid surrounding spaces
 
 Don't put spaces between an index annotation and the word it's attached to:
@@ -158,9 +169,9 @@ Don't put spaces between an index annotation and the word it's attached to:
 ❌  the {index}`palette`  area at the left edge   (extra space inside the line)
 ```
 
-## LaTeX `\index{...}` (legacy, **do not use**)
+## LaTeX `\index{...}` (For renference **do not use**)
 
-The original Word -> Markdown conversion used LaTeX's `\index{...}` syntax for index entries, which is not rendered by MyST but is still supported by our LaTeX template. When converting legacy entries, you may encounter this syntax. Here's how it compares to the MyST role:
+MyST's index syntax is derrived from Sphinx's. It's not directly compatible with LaTeX, but here is a brief cheatsheet.
 
 | Goal | MyST | LaTeX |
 | ---- | ---- | ----- |
@@ -169,20 +180,6 @@ The original Word -> Markdown conversion used LaTeX's `\index{...}` syntax for i
 | Multiple terms at one location | <code>{index}\`regions &lt;layout, window&gt;\`</code> | `regions\index{layout}\index{window}` |
 | Sub-entry | <code>{index}\`hat block &lt;block; hat&gt;\`</code> | `hat block\index{block!hat}` |
 | Sort key vs. display text | (use sub-entry form) | `\index{block name@$Block Name$ block}` |
-
-LaTeX-specific quirks worth knowing about if you're reading or editing
-existing entries:
-
-* `!` denotes sub-entries (`\index{block!hat}`).
-* `""` escapes special characters in the entry (e.g. `"!`).
-* `@` separates a sort key from the displayed text. The form
-  `\index{sortkey@entrytext}` is mostly used to keep block names in the
-  right alphabetical position even when the display includes typesetting
-  like math mode.
-* See <https://en.wikibooks.org/wiki/LaTeX/Indexing> for the full reference.
-
-When converting a legacy entry, prefer the MyST role and let the index term
-do the heavy lifting via `<term>` rather than reaching for sort keys.
 
 ## How the index gets rendered
 

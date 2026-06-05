@@ -100,6 +100,9 @@ jobs:
       #     sudo apt-get install -y --no-install-recommends imagemagick
       #     _support/scripts/shrink-images.sh images blocks/images
 
+      # Note that this only ensures that the primary PDF exists; the alternate PDF builds are
+      # configured in toc_pdf_alternates.yml and may fail independently if there are issues in the
+      # blocks reference pages. Revisit if we add more PDF variants or want to enforce all of them.
       - name: Build PDF
         run: |
           myst build --pdf --ci
@@ -146,7 +149,8 @@ jobs:
           path: |
             output/snap-*.pdf
           retention-days: 10
-          # TODO: Ignore for now while secondary files are disabled.
+          # We always expect at least one PDF to be generated, so fail if none are found.
+          # Note that this does not check for all three PDFs. (Revisit if we add more PDF variants.)
           if-no-files-found: error
 
       # Only publish to gh-pages from main (or workflow_dispatch). PRs stop

@@ -45,14 +45,14 @@ project:
         level: 2
       - file: appendix/community/index.md
         level: 3
-      - file: appendix/community/students.md
-        level: 3
-      - file: appendix/community/teachers.md
-        level: 3
+      # - file: appendix/community/students.md
+      #   level: 3
+      # - file: appendix/community/teachers.md
+      #   level: 3
       # - title: Libraries
       #   level: 2
       # - file: appendix/libraries/index.md
-        level: 3
+        # level: 3
       - file: blocks/index.md
         level: 1
       - title: Motion Blocks
