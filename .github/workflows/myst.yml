@@ -59,10 +59,14 @@ jobs:
         uses: zauguin/install-texlive@v4
         with:
           texlive_version: 2026
-          # Pin a known-reliable US CTAN mirror. zauguin's default
-          # mirror probe has been failing intermittently with
-          # "No mirror available"; hardcoding RIT bypasses it.
-          repository: https://mirrors.rit.edu/CTAN/systems/texlive/tlnet/
+          # Pin a dated TeX Live snapshot instead of the live mirror.
+          # KOMA-Script 3.49.3 (19 October 2026) makes scrbook abort when
+          # \DocumentMetadata is used, and the form it suggests instead
+          # builds a PDF with no accessibility tags. This snapshot is from
+          # the day of the last good build. Move the date forward once
+          # KOMA-Script supports tagging, checking that `pdfinfo` still
+          # reports "Tagged: yes" for output/snap-manual.pdf.
+          repository: https://texlive.info/tlnet-archive/2026/08/07/tlnet/
           packages: >-
             scheme-basic
             collection-latexrecommended
