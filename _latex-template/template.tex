@@ -2,36 +2,43 @@
 % Vendored from https://github.com/myst-templates/plain_latex_book
 % See README.md in this directory for the list of local adaptations.
 
-% Declare the PDF version and document language up front so the LaTeX
-% kernel can emit XMP metadata and the /Lang attribute that screen
-% readers rely on.
+% Declare the PDF version, document language and tagging up front so the
+% LaTeX kernel emits XMP metadata, the /Lang attribute and the structure
+% tree (tags) that screen readers rely on. This must come before
+% \documentclass.
 %
-% TEMPORARY: the PDF is not tagged. Until 19 October 2026 this block was
-%   \DocumentMetadata{pdfversion=2.0, lang=en-US, tagging=on,
-%     tagging-setup={math/setup={mathml-SE,mathml-AF},table/header-rows={1}},
-%     pdfstandard={ua-2}}
-% KOMA-Script 3.49.3 makes scrbook stop with a fatal error when
-% \DocumentMetadata is used, and the form it asks for instead (below)
-% does not know the tagging keys. Restore the block above once scrbook
-% supports \DocumentMetadata again, and check that `pdfinfo` reports
-% "Tagged: yes" for output/snap-manual.pdf.
-\RequirePackage{pdfmanagement}
-\SetKeys[document/metadata]{
+% Tagging is the reason this template uses the standard `book` class:
+% the LaTeX tagging project supports the standard classes directly,
+% whereas KOMA-Script's scrbook refuses to load with \DocumentMetadata
+% (KOMA-Script 3.49.3+). Everything scrbook used to give us for free is
+% recreated below in the "scrbook look" blocks.
+%
+% After touching this block, check that `pdfinfo output/snap-manual.pdf`
+% still reports "Tagged: yes".
+\DocumentMetadata{
   pdfversion = 2.0,
-  lang = en-US
+  lang = en-US,
+  tagging = on,
+  tagging-setup = {math/setup={mathml-SE,mathml-AF}, table/header-rows={1}},
+  % The PDF standard this document should comply with / be tested against.
+  pdfstandard = {ua-2}
 }
 
-% Body font size 11pt; TOC and footnotes drop to 10pt below.
-\documentclass[11pt,oneside]{scrbook}
+% Body font size 11pt; the TOC drops to 10pt below, footnotes are 9pt.
+\documentclass[11pt,oneside,letterpaper]{book}
 \usepackage[paperheight=11in,
    paperwidth=8.5in,
+   % Page layout of the original (Word) Snap! manual: text starts 0.5in
+   % from the top and side edges and stops about 0.7in above the bottom
+   % edge, with the page number centered in the bottom margin. There is
+   % no running head, so no room is set aside for one.
    top=0.5in,
-   bottom=0.5in,
+   bottom=50pt,
    left=0.5in,
    right=0.5in,
+   headheight=14pt,
    headsep=10pt,
-   footskip=24pt,
-   includehead, includefoot]{geometry}
+   footskip=26pt]{geometry}
 
 % Indexing.
 %
@@ -70,12 +77,24 @@
 % rendered text and we draw a fontawesome bolt icon here.
 \usepackage{fontawesome5}
 \newcommand{\snaplightning}{\faBolt}
-% Slightly relaxed line spacing (1.07x) — a touch easier on the eyes
-% than the default 1.0 without adding a meaningful number of pages.
-\linespread{1.07}
+% --- Paragraphs and line spacing ------------------------------------------
+% These follow the original (Word) Snap! manual, SnapManual.pdf: 11pt text
+% on a ~15.8pt line, a small 0.1in first-line indent, and roughly 10pt of
+% space between paragraphs.
+\linespread{1.16}
+\setlength{\parindent}{0.1in}
+\setlength{\parskip}{9pt plus 2pt minus 1pt}
 
-% Footnotes one size smaller than body (10pt when body is 11pt).
-\setkomafont{footnote}{\small}
+% --- Footnotes --------------------------------------------------------------
+% As in the original manual: the class's 9pt footnote size, with the mark
+% at the left margin and the text set flush left after it. \@makefntext
+% has to place the mark with a top-level box so the tagging code can find
+% it and tag the mark.
+\makeatletter
+\renewcommand\@makefntext[1]{%
+  \parindent=0.1in \parskip=0pt \noindent
+  \hb@xt@0.6em{\@makefnmark\hss}#1}
+\makeatother
 \usepackage{graphicx}
 \usepackage{caption}
 \usepackage{natbib}
@@ -105,64 +124,122 @@
 \setlist[itemize]{noitemsep, topsep=0pt}
 
 % --- Heading style: smaller chapter/section titles, underlined. ---------
-% titlesec [explicit] requires a format for every sectioning command
-% MyST emits, so we cover all of \chapter ... \subparagraph below.
-% A horizontal rule below the heading replaces \underline (which renders
-% too tight against the descenders to read clearly at small sizes).
+% With tagging on, the kernel typesets \chapter ... \subparagraph from
+% "heading" templates (latex-lab's sec-template code), and those are what
+% put the H1/H2/... tags and the bookmarks into the PDF. So the headings
+% are restyled by editing the template instances. titlesec is not an
+% option: its \titleformat / \titlespacing are ignored in tagged
+% documents.
 %
-% The chapter pages omit the \thechapter prefix in the on-page title
-% because MyST already bakes a leading "1.", "2.", ... into each chapter
-% title (so the JupyterBook 2 sidebar shows numbers). The chapter number
-% is still emitted to the TOC entry via the standard \addcontentsline /
-% \numberline path, so the table of contents continues to show "1
-% Blocks, Scripts, and Sprites" / "2 Saving and Loading...".
-\usepackage[explicit]{titlesec}
-\newcommand{\snapheadingrule}{\vspace{-0.25\baselineskip}\noindent\rule{\linewidth}{0.4pt}}
-% Chapter: smaller than the KOMA default \huge, with a rule beneath.
-\titleformat{\chapter}[hang]
-  {\normalfont\Large\bfseries}{}{0pt}{#1}[\snapheadingrule]
-\titlespacing*{\chapter}{0pt}{0pt}{12pt}
+% A horizontal rule below the heading replaces \underline (which renders
+% too tight against the descenders to read clearly at small sizes). The
+% rule is decoration, so it is marked as an artifact and screen readers
+% skip it.
+\ExplSyntaxOn
+\NewDocumentCommand{\snapartifact}{m}{
+  \tag_mc_end_push:
+  \tag_mc_begin:n {artifact}
+  #1
+  \tag_mc_end:
+  \tag_mc_begin_pop:n {}
+}
+\ExplSyntaxOff
+\newcommand{\snapheadingrule}{%
+  \parskip=0pt \par\nobreak\vspace{-0.25\baselineskip}%
+  \noindent\snapartifact{\rule{\columnwidth}{0.4pt}}}
+% Chapter: \Large instead of the class default \Huge, starting at the top
+% of the text block, a rule beneath. The "Chapter N" line is left out of
+% the on-page title (`order` below) because MyST already bakes a leading
+% "1.", "2.", ... into each chapter title (so the JupyterBook 2 sidebar
+% shows numbers).
+%
+% Spacing note for all levels: the first paragraph after a heading adds
+% \parskip (9pt) on top of after-vspace, which is why the after-vspace
+% values are small or slightly negative. They are tuned so the space
+% around headings is close to the original manual's, allowing for the
+% rule.
+\EditInstance{heading}{chapter}{
+  after-penalty-vspace = -\parskip,
+  after-vspace  = -2pt,
+  heading-decls = \raggedright\parindent0pt\normalfont\Large\bfseries,
+  title-decls   = ,
+  title-format  = #1\snapheadingrule\par
+}
+\EditInstance{headformat}{chapter}{
+  order = {title}
+}
 % Sections / subsections: keep the \thesection prefix (these are not
 % manually numbered in the source).
-\titleformat{\section}[hang]
-  {\normalfont\large\bfseries}{\thesection\quad}{0pt}{#1}[\snapheadingrule]
-\titleformat{\subsection}[hang]
-  {\normalfont\normalsize\bfseries}{\thesubsection\quad}{0pt}{#1}[\snapheadingrule]
-\titleformat{\subsubsection}[hang]
-  {\normalfont\normalsize\bfseries}{\thesubsubsection\quad}{0pt}{#1}
-\titleformat{\paragraph}[runin]
-  {\normalfont\normalsize\bfseries}{}{0pt}{#1}
-\titleformat{\subparagraph}[runin]
-  {\normalfont\normalsize\bfseries}{}{0pt}{#1}
-
-% Drop the chapter-number prefix from the running header too: KOMA's
-% `\chaptermarkformat` is what prepends "1   " to the page header.
-\renewcommand*{\chaptermarkformat}{}
+\EditInstance{heading}{section}{
+  before-vspace = 3.5ex plus 1ex minus .2ex - 2.6pt,
+  after-vspace  = -4pt,
+  heading-decls = \normalfont\large\bfseries,
+  title-format  = #1\snapheadingrule\par
+}
+\EditInstance{heading}{subsection}{
+  before-vspace = 2ex plus 1ex minus .2ex,
+  after-vspace  = -6pt,
+  heading-decls = \normalfont\normalsize\bfseries,
+  title-format  = #1\snapheadingrule\par
+}
+% \subsubsection, \paragraph and \subparagraph already default to
+% \normalsize bold (the latter two run in), which is what we want.
+\EditInstance{heading}{subsubsection}{
+  before-vspace = 2ex plus 1ex minus .2ex,
+  after-vspace  = 0pt plus .2ex
+}
 
 % --- Two-column table of contents ---------------------------------------
 % Wrap \tableofcontents in a multicols block so entries flow across two
 % columns rather than running down a single 8-inch column. The TOC is
 % limited to 2 levels (chapter + section) — subsections and below are
-% omitted. Chapter entries also drop their auto-numbered prefix
-% (\numberline{N}) since each chapter title already begins with a
-% manually-written "1.", "2.", etc. for the JupyterBook 2 sidebar.
+% omitted.
 \usepackage{multicol}
 \setcounter{tocdepth}{1}
 \makeatletter
-% Drop the \numberline{N} prefix from chapter TOC entries by overriding
-% KOMA's \addchaptertocentry, which is what \@chapter calls to register
-% the chapter in the TOC. Section / subsection entries are unaffected,
-% so "1.1 Hat Blocks" etc. keep their numbers.
-\renewcommand*{\addchaptertocentry}[2]{%
-  \addcontentsline{toc}{chapter}{#2}%
-}
 \renewcommand\tableofcontents{%
   \chapter*{\contentsname}%
   \@mkboth{\MakeUppercase\contentsname}{\MakeUppercase\contentsname}%
   \begin{multicols}{2}\small
+    % Keep the entries at their natural spacing: without these, multicol
+    % stretches book's flexible \parskip and inter-entry glue to make the
+    % columns bottom-flush, which spreads the lines apart.
+    \setlength{\parskip}{0pt}\raggedcolumns
     \@starttoc{toc}%
   \end{multicols}%
 }
+% Chapter entries: bold sans-serif as in scrbook, and without the
+% auto-numbered prefix (\numberline{N}), since each chapter title already
+% begins with a manually-written "1.", "2.", etc. We wrap the class's
+% \l@chapter rather than replace it so the tagging hooks inside it keep
+% working. Section entries are unaffected, so "1.1 Hat Blocks" etc. keep
+% their numbers.
+\NewCommandCopy\snap@l@chapter\l@chapter
+\renewcommand*\l@chapter[2]{%
+  % The class ends a chapter entry with a breakable \penalty\@highpenalty,
+  % which lets multicol strand the entry at the bottom of a column. Make
+  % that penalty unbreakable for this entry; the break-friendly penalty
+  % *before* the entry uses the same register, so issue it here first and
+  % mute the class's copy.
+  \addpenalty{-\@highpenalty}%
+  \begingroup
+    \let\addpenalty\@gobble
+    \let\@highpenalty\@M
+    \let\numberline\@gobble
+    \sffamily
+    \snap@l@chapter{#1}{#2}%
+  \endgroup
+  \global\snap@afterchaptertrue
+}
+% ...and glue the first section entry that follows onto its chapter entry.
+\newif\ifsnap@afterchapter
+\NewCommandCopy\snap@l@section\l@section
+\renewcommand*\l@section{%
+  \ifsnap@afterchapter
+    \global\snap@afterchapterfalse
+    \ifvmode\nobreak\fi
+  \fi
+  \snap@l@section}
 \makeatother
 
 % --- Inline / block image rendering -------------------------------------
@@ -176,10 +253,11 @@
 % latter is emitted via a jtex string-variable substitution.
 \let\snaporigincludegraphics\includegraphics
 % Render an image inline with the surrounding text at a given multiple
-% of \baselineskip. The raisebox depth is roughly height*0.16 so the
-% image sits on the baseline rather than the descender line.
+% of \baselineskip. A quarter of the image hangs below the baseline,
+% which centers a block on the text line (as in the original manual) and
+% keeps it from pushing the lines apart.
 \newcommand{\snapinlineimgsize}[2]{%
-  \raisebox{-0.16\dimexpr#1\baselineskip\relax}{%
+  \raisebox{-0.25\dimexpr#1\baselineskip\relax}{%
     \snaporigincludegraphics[height=#1\baselineskip]{#2}%
   }%
 }
@@ -194,20 +272,23 @@
 \newcommand{\snapinlineopen}{\begingroup\let\par\relax}
 \newcommand{\snapinlineclose}{\unskip\endgroup}
 \makeatletter
-\def\snap@inline@a{width=0.001\linewidth}% image-inline      -> 1.5x
-\def\snap@inline@b{width=0.002\linewidth}% image-inline-tall -> 2.4x
-\def\snap@inline@c{width=0.003\linewidth}% image-1-5x        -> 1.7x
-\def\snap@inline@d{width=0.004\linewidth}% image-2x          -> 2.0x
-\def\snap@inline@e{width=0.005\linewidth}% image-3x          -> 2.5x
-\def\snap@inline@f{width=0.006\linewidth}% image-4x          -> 3.0x
+% The multipliers are in units of \baselineskip (~15.8pt). A plain inline
+% block comes out about 18pt tall, the size inline blocks have in the
+% original manual, so it barely disturbs the line spacing around it.
+\def\snap@inline@a{width=0.001\linewidth}% image-inline      -> 1.15x
+\def\snap@inline@b{width=0.002\linewidth}% image-inline-tall -> 1.85x
+\def\snap@inline@c{width=0.003\linewidth}% image-1-5x        -> 1.3x
+\def\snap@inline@d{width=0.004\linewidth}% image-2x          -> 1.55x
+\def\snap@inline@e{width=0.005\linewidth}% image-3x          -> 1.9x
+\def\snap@inline@f{width=0.006\linewidth}% image-4x          -> 2.3x
 \renewcommand*{\includegraphics}[2][]{%
   \def\snap@opts{#1}%
-  \ifx\snap@opts\snap@inline@a\snapinlineimgsize{1.5}{#2}%
-  \else\ifx\snap@opts\snap@inline@b\snapinlineimgsize{2.4}{#2}%
-  \else\ifx\snap@opts\snap@inline@c\snapinlineimgsize{1.7}{#2}%
-  \else\ifx\snap@opts\snap@inline@d\snapinlineimgsize{2.0}{#2}%
-  \else\ifx\snap@opts\snap@inline@e\snapinlineimgsize{2.5}{#2}%
-  \else\ifx\snap@opts\snap@inline@f\snapinlineimgsize{3.0}{#2}%
+  \ifx\snap@opts\snap@inline@a\snapinlineimgsize{1.15}{#2}%
+  \else\ifx\snap@opts\snap@inline@b\snapinlineimgsize{1.85}{#2}%
+  \else\ifx\snap@opts\snap@inline@c\snapinlineimgsize{1.3}{#2}%
+  \else\ifx\snap@opts\snap@inline@d\snapinlineimgsize{1.55}{#2}%
+  \else\ifx\snap@opts\snap@inline@e\snapinlineimgsize{1.9}{#2}%
+  \else\ifx\snap@opts\snap@inline@f\snapinlineimgsize{2.3}{#2}%
   \else\snap@fallback@includegraphics{#1}{#2}%
   \fi\fi\fi\fi\fi\fi
 }
@@ -243,8 +324,12 @@
 }{%
   \par\medskip
 }
-\newcommand{\snapgriditem}[2]{%
-  \begin{minipage}[t]{#1\linewidth}\centering #2\end{minipage}%
+% One grid cell. This is an environment rather than a macro taking the
+% cell as an argument so cells can hold verbatim material (code blocks).
+\newenvironment{snapgriditem}[1]{%
+  \begin{minipage}[t]{#1\linewidth}\centering
+}{%
+  \end{minipage}%
 }
 \newcommand{\snapgridsep}{\hfill\ignorespaces}
 
@@ -272,6 +357,18 @@
   bookmarksnumbered=true,
   bookmarksopen=true,
 }
+
+% Keep the chapter bookmarks free of the auto-numbered prefix too (see
+% the table of contents notes above): without this the PDF outline reads
+% "1 1. Blocks, Scripts, and Sprites". Section bookmarks stay numbered.
+\makeatletter
+\def\snap@chapter{chapter}
+\AddToHookWithArguments{cmd/addcontentsline/before}[snap]{%
+  \edef\snap@tmp{#2}%
+  \ifx\snap@tmp\snap@chapter\bookmarksetup{numbered=false}\fi}
+\DeclareHookRule{cmd/addcontentsline/before}{snap}{before}{hyp}
+\AddToHook{cmd/addcontentsline/after}[snap]{\bookmarksetup{numbered=true}}
+\makeatother
 
 % Style quotes
 \definecolor{darkblue}{rgb}{0.0, 0.0, 0.55}
@@ -365,6 +462,9 @@
 
 \frontmatter
 \snapcoverpage
+% book's titlepage restarts page numbering at 1; scrbook counted the cover
+% as page i, so the table of contents is page ii.
+\setcounter{page}{2}
 
 \tableofcontents
 % \listoffigures
@@ -393,6 +493,10 @@
 \cleardoublepage
 \phantomsection
 \addcontentsline{toc}{chapter}{\indexname}
+% An (empty) prologue makes imakeidx open its multicols with the usual
+% \multicolsep above it, giving the same gap between the "Index" heading
+% rule and the first entry as scrbook had.
+\indexprologue[\vspace{0pt}]{}
 \printindex
 
 \end{document}
