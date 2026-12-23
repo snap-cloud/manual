@@ -2,7 +2,7 @@ jtex: v1
 title: Snap! Manual
 description: >
   A locally vendored copy of the MyST plain_latex_book template, adapted for
-  the Snap! Reference Manual (US Letter, scrbook, indexed, Snap! brand colors,
+  the Snap! Reference Manual (US Letter, tagged PDF, book class, indexed, Snap! brand colors,
   custom Snap! cover page).
 version: 1.0.0
 license: BSD-2-Clause
@@ -64,5 +64,4 @@ packages:
   - calc
   - tikz
   - textpos
-  - titlesec
   - multicol

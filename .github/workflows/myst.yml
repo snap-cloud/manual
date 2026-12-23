@@ -44,7 +44,7 @@ jobs:
       # texlive_version and re-check the package list for renames.
       #
       # Package list rationale: the *recommended* collections cover
-      # nearly everything we need (geometry, hyperref, koma-script,
+      # nearly everything we need (geometry, hyperref, bookmark,
       # natbib, pgf/tikz, ulem, fontspec, xcolor, lualatex-math, …);
       # collection-luatex pulls in luaotfload + the LuaLaTeX engine
       # itself. The standalone packages below are the ones not in
@@ -80,7 +80,6 @@ jobs:
             sourceserif
             tagpdf
             textpos
-            titlesec
             ulem
 
       # Run npm build to compile the custom SASS

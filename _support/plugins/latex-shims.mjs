@@ -53,13 +53,18 @@ const BLOCK_LINEWIDTH_INCHES = 7.5;
 
 // Convert a width attribute that ends in `in` (inches) to a percentage
 // string. Anything else passes through unchanged.
-function normalizeWidth(width) {
+//
+// `fraction` is the share of \linewidth the image's container takes up
+// (1 for the page, the column fraction inside a grid cell, where
+// \linewidth is the cell's width). The result is capped at 100% so an
+// image never overflows its container.
+function normalizeWidth(width, fraction = 1) {
   if (typeof width !== 'string') return width;
   const m = width.match(/^([\d.]+)\s*in$/i);
   if (!m) return width;
   const inches = parseFloat(m[1]);
   if (!Number.isFinite(inches)) return width;
-  const pct = (inches / BLOCK_LINEWIDTH_INCHES) * 100;
+  const pct = Math.min(100, (inches / (BLOCK_LINEWIDTH_INCHES * fraction)) * 100);
   return `${pct.toFixed(2)}%`;
 }
 
@@ -288,7 +293,8 @@ const latexShimsTransform = {
       delete node.children;
     });
 
-    // 2. :::{grid} N -> a snapgrid environment with one snapgriditem per child.
+    // 2. :::{grid} N -> a snapgrid environment with one snapgriditem
+    //    environment per child.
     //    We keep the children as `block` nodes so their content (including
     //    images) is still rendered by the standard handlers.
     utils.selectAll('grid', tree).forEach((gridNode) => {
@@ -312,25 +318,33 @@ const latexShimsTransform = {
       // whatever follows. Use explicit `\n` instead.
       const newChildren = [{ type: 'raw', lang: 'tex', tex: '\n\\begin{snapgrid}\n' }];
       items.forEach((item, idx) => {
-        // Within a grid, images should fill the column rather than
-        // shrinking to BLOCK_DEFAULT_WIDTH, so flag them with a sentinel.
+        // Within a grid, an image keeps the width it was given in the
+        // markdown (inch widths are the sizes from the original manual),
+        // measured against the cell rather than the page. Images without
+        // a width fill the column rather than shrinking to
+        // BLOCK_DEFAULT_WIDTH. Either way, flag them so step 5 leaves
+        // the width alone.
         walkImages(item, (img) => {
           if (inlineSentinel(img) == null) {
-            img.width = '100%';
+            img.width = img.width == null
+              ? '100%'
+              : normalizeWidth(img.width, parseFloat(colWidth));
             img._snapInGrid = true;
           }
         });
         newChildren.push({
           type: 'raw',
           lang: 'tex',
-          tex: `\\snapgriditem{${colWidth}}{`,
+          tex: `\\begin{snapgriditem}{${colWidth}}\n`,
         });
         newChildren.push({ type: 'block', children: item.children || [] });
         const last = idx === items.length - 1;
         newChildren.push({
           type: 'raw',
           lang: 'tex',
-          tex: last ? '}\n' : '}\\snapgridsep\n',
+          tex: last
+            ? '\\end{snapgriditem}\n'
+            : '\\end{snapgriditem}\\snapgridsep\n',
         });
       });
       newChildren.push({ type: 'raw', lang: 'tex', tex: '\\end{snapgrid}\n' });
@@ -373,7 +387,7 @@ const latexShimsTransform = {
         imageNode.width = sentinel;
         imageNode.align = undefined;
       } else if (imageNode._snapInGrid) {
-        // Already set to 100% above.
+        // Width already settled in the grid pass above.
       } else if (imageNode.width == null) {
         imageNode.width = BLOCK_DEFAULT_WIDTH;
       } else {

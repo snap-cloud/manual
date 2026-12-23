@@ -28,7 +28,19 @@ of files rather than fetching a template from `api.mystmd.org` at build time.
 The following changes have been made on top of the upstream `plain_latex_book`
 template:
 
-- KOMA-Script `scrbook` (instead of plain `book`) at 12pt, oneside.
+- The standard `book` class at 11pt, oneside, with `\DocumentMetadata`
+  ahead of it so the PDF is tagged (PDF 2.0, PDF/UA-2) for screen
+  readers. The manual used to use KOMA-Script's `scrbook`, which no
+  longer loads together with `\DocumentMetadata`; the bits of its look
+  the manual relied on (bold sans-serif chapter lines in the contents,
+  the cover counting as page i) are recreated in `template.tex`.
+- Page layout and text spacing follow the original Word-built manual
+  (`SnapManual.pdf`): 0.5in margins with no running head, 11pt text on
+  a ~15.8pt line, a 0.1in paragraph indent with ~9pt between
+  paragraphs, 9pt footnotes, and inline block images about 18pt tall.
+- Images inside a `:::{grid}` keep the `width` given in the markdown
+  (inch widths are measured against the grid cell and capped at the
+  cell width); grid images with no width fill their cell.
 - US Letter paper geometry with tighter Snap-style margins.
 - `imakeidx` is loaded with `noautomatic`, which disables its shell-escape
   `makeindex` run and lets `latexmk` invoke `makeindex` instead. We pass
@@ -46,9 +58,12 @@ template:
   "Snap! Reference Manual" banner across the middle, the cover image of
   Snap! code below it, and the authors stacked in the lower right
   (sourced from `myst.yml`'s `authors:` list).
-- Headings (`\chapter` ... `\subsection`) are restyled via `titlesec`:
-  smaller fonts than the KOMA defaults and a thin horizontal rule
-  beneath the heading text.
+- Headings (`\chapter` ... `\subsection`) are restyled with
+  `\EditInstance{heading}{...}`: smaller fonts than the class defaults
+  and a thin horizontal rule beneath the heading text. With tagging on,
+  the kernel typesets headings from these templates; `titlesec`'s
+  `\titleformat` / `\titlespacing` are ignored there, so it is no
+  longer used.
 - `\includegraphics` is redefined to recognize the sentinel widths the
   [`latex-shims`](../_support/plugins/latex-shims.mjs) MyST plugin
   emits for inline images (`{inline ...}` role with `image-inline`,
@@ -59,8 +74,10 @@ template:
   `\includegraphics` calls (block images) fall through unchanged.
 - `\kbd` macro renders a framed monospace key for `<kbd>` / `keyboard`
   nodes (also wired up by the latex-shims plugin).
-- `snapgrid` environment + `\snapgriditem` macro render `:::{grid} N`
-  directives as side-by-side minipages.
+- `snapgrid` + `snapgriditem` environments render `:::{grid} N`
+  directives as side-by-side minipages. (`snapgriditem` is an
+  environment rather than a macro so grid cells can hold verbatim
+  content such as inline code.)
 
 ## Files
 
