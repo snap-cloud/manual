@@ -1,664 +1,664 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://localhost:3000</loc>
+    <loc>http://pre.render</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/acknowledgements</loc>
+    <loc>http://pre.render/acknowledgements</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks-scripts-and-sprites</loc>
+    <loc>http://pre.render/blocks-scripts-and-sprites</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/saving-and-loading-projects-and</loc>
+    <loc>http://pre.render/saving-and-loading-projects-and</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/building-a-block</loc>
+    <loc>http://pre.render/building-a-block</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/first-class-lists</loc>
+    <loc>http://pre.render/first-class-lists</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/typed-inputs</loc>
+    <loc>http://pre.render/typed-inputs</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/procedures-as-data</loc>
+    <loc>http://pre.render/procedures-as-data</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/object-oriented-programming-with-sprites</loc>
+    <loc>http://pre.render/object-oriented-programming-with-sprites</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/oop-with-procedures</loc>
+    <loc>http://pre.render/oop-with-procedures</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/the-outside-world</loc>
+    <loc>http://pre.render/the-outside-world</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/continuations</loc>
+    <loc>http://pre.render/continuations</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/metaprogramming</loc>
+    <loc>http://pre.render/metaprogramming</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/user-interface-elements</loc>
+    <loc>http://pre.render/user-interface-elements</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/appendix/a-snap-color-library</loc>
+    <loc>http://pre.render/appendix/a-snap-color-library</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/appendix/b-apl-features</loc>
+    <loc>http://pre.render/appendix/b-apl-features</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/appendix/community</loc>
+    <loc>http://pre.render/appendix/community</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/appendix/community/students</loc>
+    <loc>http://pre.render/appendix/community/students</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/appendix/community/teachers</loc>
+    <loc>http://pre.render/appendix/community/teachers</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/appendix/libraries</loc>
+    <loc>http://pre.render/appendix/libraries</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks</loc>
+    <loc>http://pre.render/blocks</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/forward</loc>
+    <loc>http://pre.render/blocks/motion/forward</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/turn</loc>
+    <loc>http://pre.render/blocks/motion/turn</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/turnleft</loc>
+    <loc>http://pre.render/blocks/motion/turnleft</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/setheading</loc>
+    <loc>http://pre.render/blocks/motion/setheading</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/dofacetowards</loc>
+    <loc>http://pre.render/blocks/motion/dofacetowards</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/gotoxy</loc>
+    <loc>http://pre.render/blocks/motion/gotoxy</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/dogotoobject</loc>
+    <loc>http://pre.render/blocks/motion/dogotoobject</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/doglide</loc>
+    <loc>http://pre.render/blocks/motion/doglide</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/changexposition</loc>
+    <loc>http://pre.render/blocks/motion/changexposition</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/setxposition</loc>
+    <loc>http://pre.render/blocks/motion/setxposition</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/changeyposition</loc>
+    <loc>http://pre.render/blocks/motion/changeyposition</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/setyposition</loc>
+    <loc>http://pre.render/blocks/motion/setyposition</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/bounceoffedge</loc>
+    <loc>http://pre.render/blocks/motion/bounceoffedge</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/getposition</loc>
+    <loc>http://pre.render/blocks/motion/getposition</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/xposition</loc>
+    <loc>http://pre.render/blocks/motion/xposition</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/yposition</loc>
+    <loc>http://pre.render/blocks/motion/yposition</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/motion/direction</loc>
+    <loc>http://pre.render/blocks/motion/direction</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/doswitchtocostume</loc>
+    <loc>http://pre.render/blocks/looks/doswitchtocostume</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/dowearnextcostume</loc>
+    <loc>http://pre.render/blocks/looks/dowearnextcostume</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/getcostumeidx</loc>
+    <loc>http://pre.render/blocks/looks/getcostumeidx</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/dosayfor</loc>
+    <loc>http://pre.render/blocks/looks/dosayfor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/bubble</loc>
+    <loc>http://pre.render/blocks/looks/bubble</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/dothinkfor</loc>
+    <loc>http://pre.render/blocks/looks/dothinkfor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/dothink</loc>
+    <loc>http://pre.render/blocks/looks/dothink</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/reportgetimageattribute</loc>
+    <loc>http://pre.render/blocks/looks/reportgetimageattribute</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/reportnewcostumestretched</loc>
+    <loc>http://pre.render/blocks/looks/reportnewcostumestretched</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/reportnewcostumeskewed</loc>
+    <loc>http://pre.render/blocks/looks/reportnewcostumeskewed</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/reportnewcostume</loc>
+    <loc>http://pre.render/blocks/looks/reportnewcostume</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/changeeffect</loc>
+    <loc>http://pre.render/blocks/looks/changeeffect</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/seteffect</loc>
+    <loc>http://pre.render/blocks/looks/seteffect</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/cleareffects</loc>
+    <loc>http://pre.render/blocks/looks/cleareffects</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/geteffect</loc>
+    <loc>http://pre.render/blocks/looks/geteffect</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/changescale</loc>
+    <loc>http://pre.render/blocks/looks/changescale</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/setscale</loc>
+    <loc>http://pre.render/blocks/looks/setscale</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/getscale</loc>
+    <loc>http://pre.render/blocks/looks/getscale</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/show</loc>
+    <loc>http://pre.render/blocks/looks/show</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/hide</loc>
+    <loc>http://pre.render/blocks/looks/hide</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/reportshown</loc>
+    <loc>http://pre.render/blocks/looks/reportshown</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/gotolayer</loc>
+    <loc>http://pre.render/blocks/looks/gotolayer</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/looks/goback</loc>
+    <loc>http://pre.render/blocks/looks/goback</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/playsound</loc>
+    <loc>http://pre.render/blocks/sound/playsound</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/doplaysounduntildone</loc>
+    <loc>http://pre.render/blocks/sound/doplaysounduntildone</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/dostopallsounds</loc>
+    <loc>http://pre.render/blocks/sound/dostopallsounds</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/doplaysoundatrate</loc>
+    <loc>http://pre.render/blocks/sound/doplaysoundatrate</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/reportgetsoundattribute</loc>
+    <loc>http://pre.render/blocks/sound/reportgetsoundattribute</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/reportnewsoundfromsamples</loc>
+    <loc>http://pre.render/blocks/sound/reportnewsoundfromsamples</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/dorest</loc>
+    <loc>http://pre.render/blocks/sound/dorest</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/doplaynote</loc>
+    <loc>http://pre.render/blocks/sound/doplaynote</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/dosetinstrument</loc>
+    <loc>http://pre.render/blocks/sound/dosetinstrument</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/dochangetempo</loc>
+    <loc>http://pre.render/blocks/sound/dochangetempo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/dosettempo</loc>
+    <loc>http://pre.render/blocks/sound/dosettempo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/gettempo</loc>
+    <loc>http://pre.render/blocks/sound/gettempo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/changevolume</loc>
+    <loc>http://pre.render/blocks/sound/changevolume</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/setvolume</loc>
+    <loc>http://pre.render/blocks/sound/setvolume</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/getvolume</loc>
+    <loc>http://pre.render/blocks/sound/getvolume</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/changepan</loc>
+    <loc>http://pre.render/blocks/sound/changepan</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/setpan</loc>
+    <loc>http://pre.render/blocks/sound/setpan</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/getpan</loc>
+    <loc>http://pre.render/blocks/sound/getpan</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/playfreq</loc>
+    <loc>http://pre.render/blocks/sound/playfreq</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sound/stopfreq</loc>
+    <loc>http://pre.render/blocks/sound/stopfreq</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/clear</loc>
+    <loc>http://pre.render/blocks/pen/clear</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/down</loc>
+    <loc>http://pre.render/blocks/pen/down</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/up</loc>
+    <loc>http://pre.render/blocks/pen/up</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/getpendown</loc>
+    <loc>http://pre.render/blocks/pen/getpendown</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/setcolor</loc>
+    <loc>http://pre.render/blocks/pen/setcolor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/changepencolordimension</loc>
+    <loc>http://pre.render/blocks/pen/changepencolordimension</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/setpencolordimension</loc>
+    <loc>http://pre.render/blocks/pen/setpencolordimension</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/getpenattribute</loc>
+    <loc>http://pre.render/blocks/pen/getpenattribute</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/changesize</loc>
+    <loc>http://pre.render/blocks/pen/changesize</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/setsize</loc>
+    <loc>http://pre.render/blocks/pen/setsize</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/dostamp</loc>
+    <loc>http://pre.render/blocks/pen/dostamp</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/floodfill</loc>
+    <loc>http://pre.render/blocks/pen/floodfill</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/write</loc>
+    <loc>http://pre.render/blocks/pen/write</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/reportpentrailsascostume</loc>
+    <loc>http://pre.render/blocks/pen/reportpentrailsascostume</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/dopasteon</loc>
+    <loc>http://pre.render/blocks/pen/dopasteon</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/docutfrom</loc>
+    <loc>http://pre.render/blocks/pen/docutfrom</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/reportcolor</loc>
+    <loc>http://pre.render/blocks/pen/reportcolor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/reportcolorattribute</loc>
+    <loc>http://pre.render/blocks/pen/reportcolorattribute</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/pen/reportnewcolor</loc>
+    <loc>http://pre.render/blocks/pen/reportnewcolor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/receivego</loc>
+    <loc>http://pre.render/blocks/control/receivego</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/receiveuseredit</loc>
+    <loc>http://pre.render/blocks/control/receiveuseredit</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/receiveonclone</loc>
+    <loc>http://pre.render/blocks/control/receiveonclone</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/receivemessage</loc>
+    <loc>http://pre.render/blocks/control/receivemessage</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/receivekey</loc>
+    <loc>http://pre.render/blocks/control/receivekey</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/receiveconditionevent</loc>
+    <loc>http://pre.render/blocks/control/receiveconditionevent</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/receiveinteraction</loc>
+    <loc>http://pre.render/blocks/control/receiveinteraction</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dobroadcast</loc>
+    <loc>http://pre.render/blocks/control/dobroadcast</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dobroadcastandwait</loc>
+    <loc>http://pre.render/blocks/control/dobroadcastandwait</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/other/dowarp</loc>
+    <loc>http://pre.render/blocks/other/dowarp</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dowait</loc>
+    <loc>http://pre.render/blocks/control/dowait</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dowaituntil</loc>
+    <loc>http://pre.render/blocks/control/dowaituntil</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/doforever</loc>
+    <loc>http://pre.render/blocks/control/doforever</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dorepeat</loc>
+    <loc>http://pre.render/blocks/control/dorepeat</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dountil</loc>
+    <loc>http://pre.render/blocks/control/dountil</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dofor</loc>
+    <loc>http://pre.render/blocks/control/dofor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/doif</loc>
+    <loc>http://pre.render/blocks/control/doif</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/doifelse</loc>
+    <loc>http://pre.render/blocks/control/doifelse</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/reportifelse</loc>
+    <loc>http://pre.render/blocks/control/reportifelse</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/doreport</loc>
+    <loc>http://pre.render/blocks/control/doreport</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dostopthis</loc>
+    <loc>http://pre.render/blocks/control/dostopthis</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dorun</loc>
+    <loc>http://pre.render/blocks/control/dorun</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/fork</loc>
+    <loc>http://pre.render/blocks/control/fork</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/evaluate</loc>
+    <loc>http://pre.render/blocks/control/evaluate</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/reportpipe</loc>
+    <loc>http://pre.render/blocks/control/reportpipe</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dotellto</loc>
+    <loc>http://pre.render/blocks/control/dotellto</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/reportaskfor</loc>
+    <loc>http://pre.render/blocks/control/reportaskfor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/createclone</loc>
+    <loc>http://pre.render/blocks/control/createclone</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/newclone</loc>
+    <loc>http://pre.render/blocks/control/newclone</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/removeclone</loc>
+    <loc>http://pre.render/blocks/control/removeclone</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dopauseall</loc>
+    <loc>http://pre.render/blocks/control/dopauseall</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/doswitchtoscene</loc>
+    <loc>http://pre.render/blocks/control/doswitchtoscene</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dodefineblock</loc>
+    <loc>http://pre.render/blocks/control/dodefineblock</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dodeleteblock</loc>
+    <loc>http://pre.render/blocks/control/dodeleteblock</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dosetblockattribute</loc>
+    <loc>http://pre.render/blocks/control/dosetblockattribute</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/reportblockattribute</loc>
+    <loc>http://pre.render/blocks/control/reportblockattribute</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/reportenvironment</loc>
+    <loc>http://pre.render/blocks/control/reportenvironment</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/control/dosetslot</loc>
+    <loc>http://pre.render/blocks/control/dosetslot</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reporttouchingobject</loc>
+    <loc>http://pre.render/blocks/sensing/reporttouchingobject</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reporttouchingcolor</loc>
+    <loc>http://pre.render/blocks/sensing/reporttouchingcolor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportcoloristouchingcolor</loc>
+    <loc>http://pre.render/blocks/sensing/reportcoloristouchingcolor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/doask</loc>
+    <loc>http://pre.render/blocks/sensing/doask</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/getlastanswer</loc>
+    <loc>http://pre.render/blocks/sensing/getlastanswer</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportmouseposition</loc>
+    <loc>http://pre.render/blocks/sensing/reportmouseposition</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportmousex</loc>
+    <loc>http://pre.render/blocks/sensing/reportmousex</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportmousey</loc>
+    <loc>http://pre.render/blocks/sensing/reportmousey</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportmousedown</loc>
+    <loc>http://pre.render/blocks/sensing/reportmousedown</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportkeypressed</loc>
+    <loc>http://pre.render/blocks/sensing/reportkeypressed</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportrelationto</loc>
+    <loc>http://pre.render/blocks/sensing/reportrelationto</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportaspect</loc>
+    <loc>http://pre.render/blocks/sensing/reportaspect</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/doresettimer</loc>
+    <loc>http://pre.render/blocks/sensing/doresettimer</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/gettimer</loc>
+    <loc>http://pre.render/blocks/sensing/gettimer</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportdate</loc>
+    <loc>http://pre.render/blocks/sensing/reportdate</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportattributeof</loc>
+    <loc>http://pre.render/blocks/sensing/reportattributeof</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportget</loc>
+    <loc>http://pre.render/blocks/sensing/reportget</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportobject</loc>
+    <loc>http://pre.render/blocks/sensing/reportobject</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reporturl</loc>
+    <loc>http://pre.render/blocks/sensing/reporturl</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportaudio</loc>
+    <loc>http://pre.render/blocks/sensing/reportaudio</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportvideo</loc>
+    <loc>http://pre.render/blocks/sensing/reportvideo</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/dosetvideotransparency</loc>
+    <loc>http://pre.render/blocks/sensing/dosetvideotransparency</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/reportglobalflag</loc>
+    <loc>http://pre.render/blocks/sensing/reportglobalflag</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/sensing/dosetglobalflag</loc>
+    <loc>http://pre.render/blocks/sensing/dosetglobalflag</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/other/reifyscript</loc>
+    <loc>http://pre.render/blocks/other/reifyscript</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/other/reifyreporter</loc>
+    <loc>http://pre.render/blocks/other/reifyreporter</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/other/reifypredicate</loc>
+    <loc>http://pre.render/blocks/other/reifypredicate</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicsum</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicsum</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportdifference</loc>
+    <loc>http://pre.render/blocks/operators/reportdifference</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicproduct</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicproduct</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportquotient</loc>
+    <loc>http://pre.render/blocks/operators/reportquotient</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportpower</loc>
+    <loc>http://pre.render/blocks/operators/reportpower</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportmodulus</loc>
+    <loc>http://pre.render/blocks/operators/reportmodulus</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicmin</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicmin</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicmax</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicmax</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportround</loc>
+    <loc>http://pre.render/blocks/operators/reportround</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportmonadic</loc>
+    <loc>http://pre.render/blocks/operators/reportmonadic</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportatan2</loc>
+    <loc>http://pre.render/blocks/operators/reportatan2</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportrandom</loc>
+    <loc>http://pre.render/blocks/operators/reportrandom</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadiclessthan</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadiclessthan</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicequals</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicequals</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicgreaterthan</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicgreaterthan</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicand</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicand</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicor</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicor</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportnot</loc>
+    <loc>http://pre.render/blocks/operators/reportnot</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportboolean</loc>
+    <loc>http://pre.render/blocks/operators/reportboolean</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportjoinwords</loc>
+    <loc>http://pre.render/blocks/operators/reportjoinwords</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reporttextsplit</loc>
+    <loc>http://pre.render/blocks/operators/reporttextsplit</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportletter</loc>
+    <loc>http://pre.render/blocks/operators/reportletter</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reporttextattribute</loc>
+    <loc>http://pre.render/blocks/operators/reporttextattribute</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportunicode</loc>
+    <loc>http://pre.render/blocks/operators/reportunicode</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportunicodeasletter</loc>
+    <loc>http://pre.render/blocks/operators/reportunicodeasletter</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportisa</loc>
+    <loc>http://pre.render/blocks/operators/reportisa</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/operators/reportvariadicisidentical</loc>
+    <loc>http://pre.render/blocks/operators/reportvariadicisidentical</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/variables/dosetvar</loc>
+    <loc>http://pre.render/blocks/variables/dosetvar</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/variables/dochangevar</loc>
+    <loc>http://pre.render/blocks/variables/dochangevar</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/variables/doshowvar</loc>
+    <loc>http://pre.render/blocks/variables/doshowvar</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/variables/dohidevar</loc>
+    <loc>http://pre.render/blocks/variables/dohidevar</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/other/dodeclarevariables</loc>
+    <loc>http://pre.render/blocks/other/dodeclarevariables</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/variables/dodeleteattr</loc>
+    <loc>http://pre.render/blocks/variables/dodeleteattr</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportnewlist</loc>
+    <loc>http://pre.render/blocks/lists/reportnewlist</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportnumbers</loc>
+    <loc>http://pre.render/blocks/lists/reportnumbers</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportcons</loc>
+    <loc>http://pre.render/blocks/lists/reportcons</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportlistitem</loc>
+    <loc>http://pre.render/blocks/lists/reportlistitem</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportcdr</loc>
+    <loc>http://pre.render/blocks/lists/reportcdr</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportlistattribute</loc>
+    <loc>http://pre.render/blocks/lists/reportlistattribute</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportlistindex</loc>
+    <loc>http://pre.render/blocks/lists/reportlistindex</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportlistcontainsitem</loc>
+    <loc>http://pre.render/blocks/lists/reportlistcontainsitem</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportlistisempty</loc>
+    <loc>http://pre.render/blocks/lists/reportlistisempty</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportmap</loc>
+    <loc>http://pre.render/blocks/lists/reportmap</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportkeep</loc>
+    <loc>http://pre.render/blocks/lists/reportkeep</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportfindfirst</loc>
+    <loc>http://pre.render/blocks/lists/reportfindfirst</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportcombine</loc>
+    <loc>http://pre.render/blocks/lists/reportcombine</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/doforeach</loc>
+    <loc>http://pre.render/blocks/lists/doforeach</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/doaddtolist</loc>
+    <loc>http://pre.render/blocks/lists/doaddtolist</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/dodeletefromlist</loc>
+    <loc>http://pre.render/blocks/lists/dodeletefromlist</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/doinsertinlist</loc>
+    <loc>http://pre.render/blocks/lists/doinsertinlist</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/doreplaceinlist</loc>
+    <loc>http://pre.render/blocks/lists/doreplaceinlist</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportconcatenatedlists</loc>
+    <loc>http://pre.render/blocks/lists/reportconcatenatedlists</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportreshape</loc>
+    <loc>http://pre.render/blocks/lists/reportreshape</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/blocks/lists/reportcrossproduct</loc>
+    <loc>http://pre.render/blocks/lists/reportcrossproduct</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/manual-index</loc>
+    <loc>http://pre.render/manual-index</loc>
   </url>
 </urlset>
