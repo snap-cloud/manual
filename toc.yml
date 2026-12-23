@@ -27,6 +27,7 @@ project:
         - title: Libraries
           children:
             - file: appendix/libraries/index.md
+            - file: appendix/libraries/beetle.md
     # Consider Auto-generating this, but it should match the actual Snap! palette.
     - title: Blocks
       children:
