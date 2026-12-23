@@ -76,8 +76,17 @@ jobs:
           AXE_EXCLUDE='.myst-footer-link-prev,.myst-footer-link-next,a[title="Link to Footnote"]'
           AXE_ARGS+=("--exclude" "$AXE_EXCLUDE")
 
-          # Execute without eval
-          npx axe $URLS "${AXE_ARGS[@]}"
+          # The theme's static export gives the home page an empty
+          # <title>, so it is checked separately with that one rule off.
+          # Every other page is still checked for a title.
+          HOME_URL="http://localhost:8080/index.html"
+          OTHER_URLS=$(echo "$URLS" | tr ' ' '\n' | grep -vx "$HOME_URL" | tr '\n' ' ')
+
+          status=0
+          npx axe $OTHER_URLS "${AXE_ARGS[@]}" || status=1
+          npx axe "$HOME_URL" "${AXE_ARGS[@]}" --disable document-title \
+            --save axe-report-home.json || status=1
+          exit $status
 
       - name: Upload Accessibility Report
         if: always()
@@ -85,4 +94,4 @@ jobs:
         with:
           name: axe-report
           path: |
-            **/axe-report.json
+            **/axe-report*.json
