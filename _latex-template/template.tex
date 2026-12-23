@@ -3,20 +3,22 @@
 % See README.md in this directory for the list of local adaptations.
 
 % Declare the PDF version and document language up front so the LaTeX
-% kernel (TeX Live 2022+) can emit XMP metadata, structure roots, and
-% the /Lang attribute that screen readers rely on. We deliberately
-% don't enable the LaTeX team's experimental `testphase` keys here:
-% in TeX Live 2023/2024 they trigger spurious "tag/tool/<x>" key
-% errors when chapter titles contain commas (e.g. "Blocks, Scripts,
-% and Sprites"). The lang + pdfversion declarations alone already
-% improve assistive-tech behaviour without breaking the build.
-\DocumentMetadata{
+% kernel can emit XMP metadata and the /Lang attribute that screen
+% readers rely on.
+%
+% TEMPORARY: the PDF is not tagged. Until 19 October 2026 this block was
+%   \DocumentMetadata{pdfversion=2.0, lang=en-US, tagging=on,
+%     tagging-setup={math/setup={mathml-SE,mathml-AF},table/header-rows={1}},
+%     pdfstandard={ua-2}}
+% KOMA-Script 3.49.3 makes scrbook stop with a fatal error when
+% \DocumentMetadata is used, and the form it asks for instead (below)
+% does not know the tagging keys. Restore the block above once scrbook
+% supports \DocumentMetadata again, and check that `pdfinfo` reports
+% "Tagged: yes" for output/snap-manual.pdf.
+\RequirePackage{pdfmanagement}
+\SetKeys[document/metadata]{
   pdfversion = 2.0,
-  lang = en-US,
-  tagging = on,
-  tagging-setup={math/setup={mathml-SE,mathml-AF},table/header-rows={1}},
-  % set the pdf standard that this document should comply with/be tested against
-  pdfstandard={ua-2}
+  lang = en-US
 }
 
 % Body font size 11pt; TOC and footnotes drop to 10pt below.
