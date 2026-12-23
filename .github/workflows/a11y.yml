@@ -68,10 +68,13 @@ jobs:
           # Define the base command as an array
           AXE_ARGS=("--tags" "wcag2a,wcag2aa,wcag21a,wcag21aa" "--save" "axe-report.json" "--exit")
 
-          # Add the exclude if it exists
-          if [ -n "" ]; then
-            AXE_ARGS+=("--exclude" "")
-          fi
+          # Skip markup that the MyST book theme generates and we can't
+          # change from here: the previous/next links in the page footer
+          # and footnote reference links each carry a label that doesn't
+          # contain their visible text (label-content-name-mismatch).
+          # Remove this once the theme fixes them.
+          AXE_EXCLUDE='.myst-footer-link-prev,.myst-footer-link-next,a[title="Link to Footnote"]'
+          AXE_ARGS+=("--exclude" "$AXE_EXCLUDE")
 
           # Execute without eval
           npx axe $URLS "${AXE_ARGS[@]}"

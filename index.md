@@ -1,4 +1,5 @@
 ---
+title: Snap! Reference Manual
 ---
 
 # Snap! Reference Manual

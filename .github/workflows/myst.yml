@@ -112,6 +112,19 @@ jobs:
             exit 1
           fi
 
+      # lualatex runs in batch mode, so the real error is only in its
+      # .log files. Keep them when the build fails.
+      - name: Upload LaTeX logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: latex-logs
+          path: |
+            _build/temp/**/*.log
+            _build/temp/**/*.tex
+          retention-days: 10
+          if-no-files-found: warn
+
       - name: Enforce CNAME file for GitHub Pages
         run: echo "docs.snap.berkeley.edu" > _build/html/CNAME
 
