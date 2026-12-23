@@ -10,10 +10,7 @@
 % errors when chapter titles contain commas (e.g. "Blocks, Scripts,
 % and Sprites"). The lang + pdfversion declarations alone already
 % improve assistive-tech behaviour without breaking the build.
-% KOMA-Script 3.49 (TeX Live 2026) stops with a fatal error if
-% \DocumentMetadata was used, and asks for this form instead.
-\RequirePackage{pdfmanagement}
-\SetKeys[document/metadata]{
+\DocumentMetadata{
   pdfversion = 2.0,
   lang = en-US,
   tagging = on,

@@ -59,6 +59,9 @@ jobs:
         uses: zauguin/install-texlive@v4
         with:
           texlive_version: 2026
+          # The cache key ignores `repository`; bump this whenever the
+          # snapshot date below changes, or the old install is reused.
+          cache_version: 1
           # Pin a dated TeX Live snapshot instead of the live mirror.
           # KOMA-Script 3.49.3 (19 October 2026) makes scrbook abort when
           # \DocumentMetadata is used, and the form it suggests instead
