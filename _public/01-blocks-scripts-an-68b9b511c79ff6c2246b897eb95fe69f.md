@@ -434,8 +434,10 @@ block; reporter
 So far, we’ve used two kinds of blocks: hat blocks
 and command blocks. Another kind is the *reporter* block, which has an oval shape: {inline alt="image66.png"}`images/01-blocks-scripts-and-sprites/image66.png`. It’s called a “reporter” because
 when it’s run, instead of carrying out an action, it reports a value
-that can be used as an input to another block. If you drag a {inline alt="image65.png"}`images/01-blocks-scripts-and-sprites/image65` reporter into the scripting area by itself and click on it, the value it reports
-will appear in a speech balloon next to the block:
+that can be used as an input to another block. If you drag a reporter into the scripting area by itself and click on it,
+the value it reports will appear in a speech balloon next to the block:
+
+{img alt="image65.png"}`images/01-blocks-scripts-and-sprites/image65.png`
 
 When you drag a reporter block over another block’s input slot, a white
 “halo” appears around that input slot, analogous to the
@@ -479,7 +481,7 @@ A reporter block with its inputs, maybe including other reporter
 blocks, such as {inline alt="image81.png" width="1.91667in"}`images/01-blocks-scripts-and-sprites/image81.png`, is called an *expression.*
 
 :::{index} block; predicate
-`Predicate` block
+`predicate` block
 hexagonal shape
 `repeat until` block
 animation
@@ -495,14 +497,14 @@ Most reporters report either a number, like {inline alt="image82.png"}`./blocks/
 or a text string, like {inline alt="image83.png"}`./blocks/images/block_reportJoinWords`.
 A *predicate* is a special kind of reporter that
 always reports true or false. Predicates have a
-hexagonal shape: {inline alt="image85.png"}`./blocks/images/block_reportMouseDown`
+hexagonal shape: {inline alt="image85.png"}`./blocks/images/block_reportMouseDown.png`
 
 The special shape is a reminder that predicates don’t generally make sense
 in an input slot of blocks that are expecting a number or text. You
 wouldn’t say {inline alt="image84.png"}`images/01-blocks-scripts-and-sprites/image84.png`, although (as you can see from the picture) Snap<em>!</em> lets you do it if you really want. Instead, you normally use predicates in
 special hexagonal input slots like this one:
 
-{img alt="if blocksatisfied:" class="image-3x"}`./blocks/images/block_doIf.png`
+{img alt="if block" class="image-4x"}`./blocks/images/block_doIf.png`
 
 The C-shaped `if` block runs its input script if (and only
 if) the expression in its hexagonal input reports true.
@@ -547,7 +549,7 @@ and click on the control that appears:
 :::{index} Boolean constant
 :::
 
-{inline alt="image91.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image91` {inline alt="image92.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image92`
+{img alt="image91.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image91.png` {inline alt="image92.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image92.png`
 
 
 :::{index} `for` block
@@ -1111,7 +1113,7 @@ Nothing is automatically shared between scenes: no sprites, no blocks,
 no variables. But the old scene can send a message to the new one, to
 start it running, with optional payload as in broadcast (See @sec-broadcast).
 
-{inline alt="image282.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image282.png`
+{img alt="image282.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image282.png`
 
 In particular, you can say
 
@@ -1241,7 +1243,7 @@ when I am stopped script
 
 ::::{grid} 2
 :::{grid-item}
-{inline alt="image311.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image311.png`
+{img alt="image311.png"}`images/01-blocks-scripts-and-sprites/image311.png`
 :::
 
 :::{grid-item}
@@ -1256,11 +1258,11 @@ broadcast, or to a two-item list containing the message and the payload.
 :::{index} when I receive block
 :::
 
-{inline alt="image312.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image312.png`
+{img alt="image312.png" class="image-3x"}`images/01-blocks-scripts-and-sprites/image312.png`
 
 ::::{grid} 2
 :::{grid-item}
-{inline alt="image355.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image355.png`
+{img alt="image355.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image355.png`
 :::
 
 :::{grid-item}
@@ -1684,7 +1686,7 @@ Colors are created by the {inline alt="image414.png" width="0.95in"}`images/01-b
 direct user selection), the `color from` to specify a color numerically, or by {inline alt="image413.png" width="1.13333in"}`images/01-blocks-scripts-and-sprites/image413` , which reports the color currently in use by the pen. The `from color` block
 reports names or numbers associated with a color:
 
-{inline alt="image411.png" class="image-4x" width="0.95in"}`images/01-blocks-scripts-and-sprites/image411.png`
+{img alt="image411.png" class="image-4x" width="0.95in"}`images/01-blocks-scripts-and-sprites/image411.png`
 
 Colors can be created from other colors:
 {img alt="image415.png" width="4.83333in"}`images/01-blocks-scripts-and-sprites/image415.png`

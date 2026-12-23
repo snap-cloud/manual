@@ -582,8 +582,12 @@ inputs to text string form), and `is a (type)` (because it applies to its
 input as a whole). Blocks whose inputs are “natively” lists, such as {inline alt="the `length of` reporter" class="image-4x" width="0.89in"}`images/04-first-class-lists/43-block-length-of.png` and
 {inline alt="the `in front of` reporter" width="1.03in"}`images/04-first-class-lists/44-block-in-front-of.png`, are never hyperblocks.
 
+:::{index} `reshape` block
+:::
+(sec-reshape-block)=
+
 {inline alt="the `reshape () to 4 3` reporter" width="2.10in"}`images/04-first-class-lists/45-block-reshape.png` The
-`reshape` block\index{`reshape` block} takes a list (of any depth) as its
+`reshape` block takes a list (of any depth) as its
 first input, and then takes zero or more sizes along the dimensions of
 an array. In the example it will report a table (a matrix) of four rows
 and three columns. If no sizes are given, the result is an empty list.
