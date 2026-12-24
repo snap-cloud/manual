@@ -92,7 +92,7 @@ function fontFaces(dir) {
 }
 
 // Split a page file into jobs without a full XML parser: top-level
-// <script ...> elements inside <scriptsonly><scripts>, plus <blocks>.
+// <script ...> elements inside <scriptsonly>, plus <blocks>.
 function pageJobs(file, only) {
   const text = fs.readFileSync(file, 'utf8');
   const blocks = (text.match(/<blocks[\s>][\s\S]*?<\/blocks>/) || [''])[0];
@@ -126,6 +126,10 @@ function blockJobs(selectors) {
   const labels = new Map(JSON.parse(fs.readFileSync(BLOCKS_JSON, 'utf8')).map((block) => [block.selector, block.label]));
   const onDisk = fs.readdirSync(BLOCKS_DIR).map((file) => (file.match(/^block_(.+)\.png$/) || [])[1]).filter(Boolean);
   const all = [...new Set([...labels.keys(), ...onDisk])].filter((selector) => !HAND_MADE.has(selector)).sort();
+  const protectedOnes = selectors.filter((selector) => HAND_MADE.has(selector));
+  if (protectedOnes.length) {
+    throw new Error(`Refusing to regenerate hand-made pictures: ${protectedOnes.join(', ')} (see HAND_MADE).`);
+  }
   const wanted = selectors.length ? selectors : all;
   return wanted.map((selector) => ({
     name: selector, selector, out: path.join(BLOCKS_DIR, `block_${selector}.png`),
@@ -158,11 +162,8 @@ function renderInPage(job) {
     if (!block) return { error: `no block for selector ${job.selector}` };
   } else {
     if (job.blocks && window.__snapPicsBlocks !== job.blocks) {
-      ide.serializer.loadBlocks(job.blocks, true).forEach((def) => {
-        def.receiver = ide.stage;
-        ide.stage.globalBlocks.push(def);
-        ide.stage.replaceDoubleDefinitionsFor(def);
-      });
+      // Snap!'s own "import blocks" path, without the dialog.
+      ide.rawOpenBlocksString(job.blocks, null, true);
       window.__snapPicsBlocks = job.blocks;
     }
     block = ide.deserializeScriptString(job.xml);
@@ -250,8 +251,30 @@ async function main() {
   if (args.blocks && !args.blocks.length && !args.dryRun && !failed) {
     const version = await page.evaluate(() => [world.children[0].serializer.app, world.children[0].serializer.version]);
     fs.mkdirSync(path.dirname(BLOCKS_PAGE), { recursive: true });
-    fs.writeFileSync(BLOCKS_PAGE, `<scriptsonly app="${version[0]}" version="${version[1]}"><scripts>\n${pageScripts.join('\n')}\n</scripts></scriptsonly>\n`);
+    fs.writeFileSync(BLOCKS_PAGE, `<scriptsonly app="${version[0]}" version="${version[1]}">\n${pageScripts.join('\n')}\n</scriptsonly>\n`);
     console.log(path.relative(REPO, BLOCKS_PAGE));
+  }
+  // The page file must also open in Snap! itself: import it the way a
+  // drag-and-drop does and count what arrives.
+  const pageFile = args.page ? path.resolve(args.page) : (pageScripts.length && !args.blocks.length && !args.dryRun ? BLOCKS_PAGE : null);
+  if (pageFile && !failed) {
+    const text = fs.readFileSync(pageFile, 'utf8');
+    const expected = pageJobs(pageFile, []).length;
+    const imported = await page.evaluate((xml) => {
+      /* global BlockMorph */
+      const ide = world.children[0];
+      const scripts = ide.currentSprite.scripts;
+      const count = () => scripts.children.filter((morph) => morph instanceof BlockMorph).length;
+      const before = count();
+      ide.rawOpenScriptsOnlyString(xml);
+      return count() - before;
+    }, text);
+    if (imported < expected) {
+      failed += 1;
+      console.error(`FAILED import check: Snap! loaded ${imported} of ${expected} scripts from ${path.relative(REPO, pageFile)}`);
+    } else {
+      console.log(`Snap! imports all ${imported} scripts from ${path.relative(REPO, pageFile)}`);
+    }
   }
   await browser.close();
   if (failed) process.exitCode = 1;

@@ -1,4 +1,4 @@
-<scriptsonly app="Snap! 12.4.6, https://snap.berkeley.edu" version="2"><scripts>
+<scriptsonly app="Snap! 12.4.6, https://snap.berkeley.edu" version="2">
 <script x="20" y="20" image="blocks/images/block_bounceOffEdge.png" alt="if on edge, bounce block"><block s="bounceOffEdge"></block></script>
 <script x="20" y="53" image="blocks/images/block_bubble.png" alt="say _ block"><block s="bubble"><l>Hello!</l></block></script>
 <script x="20" y="89" image="blocks/images/block_changeEffect.png" alt="change _ effect by _ block"><block s="changeEffect"><l><option>ghost</option></l><l>25</l></block></script>
@@ -201,4 +201,4 @@
 <script x="20" y="6848" image="blocks/images/block_write.png" alt="write _ size _ block"><block s="write"><l>Hello!</l><l>12</l></block></script>
 <script x="20" y="6884" image="blocks/images/block_xPosition.png" alt="x position block"><block s="xPosition"></block></script>
 <script x="20" y="6911" image="blocks/images/block_yPosition.png" alt="y position block"><block s="yPosition"></block></script>
-</scripts></scriptsonly>
+</scriptsonly>

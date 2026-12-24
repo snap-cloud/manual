@@ -67,13 +67,13 @@ the scripting area. Each top-level `<script>` has two extra attributes
 that Snap<em>!</em> ignores:
 
 ```xml
-<scriptsonly app="Snap! 12.4.6, https://snap.berkeley.edu" version="2"><scripts>
+<scriptsonly app="Snap! 12.4.6, https://snap.berkeley.edu" version="2">
 <script x="20" y="20"
         image="images/01-blocks-scripts-and-sprites/set-turbo-mode-false.png"
         alt="set turbo mode to false">
   <block s="doSetGlobalFlag"><l><option>turbo mode</option></l><l><bool>false</bool></l></block>
 </script>
-</scripts></scriptsonly>
+</scriptsonly>
 ```
 
 - `image` — where the picture is written, relative to the repo root.
@@ -81,6 +81,15 @@ that Snap<em>!</em> ignores:
 - Custom blocks: put their definitions in a `<blocks>...</blocks>`
   element directly inside `<scriptsonly>` (export them from Snap<em>!</em>
   with "Export blocks..." and paste the `<blocks>` element).
+- There is no `<scripts>` wrapper: `<script>` elements sit directly in
+  `<scriptsonly>`, exactly as Snap<em>!</em> writes them. (With a
+  wrapper Snap<em>!</em> silently imports nothing.) Every `--page` and
+  full `--blocks` run ends by importing the file into Snap<em>!</em> and
+  fails if fewer scripts arrive than the file holds.
+- Snap<em>!</em> itself ignores `<blocks>` inside a scripts-only file,
+  so when opening such a page by hand, import the definitions first.
+  The tool loads them (through Snap<em>!</em>'s own block-import code)
+  and the exported PNG embeds the definitions its script needs.
 - Saving the file again *from Snap<em>!</em>* drops `image` and `alt`.
   Edit scripts in Snap<em>!</em>, then copy the `<block>` XML back by hand
   (right-click a script → "export script", or read it out of a script
@@ -142,23 +151,50 @@ the picture alone — don't silently change what the manual teaches.
   Don't strip PNG metadata from these files (`shrink-images.sh`,
   ImageOptim, ...): that loses both the zoom and the embedded script.
 - `blocks/images/block_doDrawOn.png` and `block_reportPoll.png` were
-  made by hand and already have XML; `--blocks` skips them.
+  made by hand and already have XML; `--blocks` skips them and refuses
+  to render them when named explicitly.
   `green-flag.png` is not a block.
 - `block_reportJSFunction.png` differs by a few pixels between `--blocks`
   and `--page snap/blocks.xml` (multi-line slot). Use `--blocks` for the
   reference set.
 - Multiple spaces inside a text slot must be typed exactly; the old
   "Help!  I'm under water!" has two spaces after "Help!".
-- `sourceforge.net` (the usual home of the MS core fonts) is blocked by
-  the sandbox network policy.
+- The MS core fonts come from SourceForge (`corefonts`: `verdan32.exe`,
+  `arial32.exe`; unpack with `cabextract`). In the sandbox the download
+  host redirects to a mirror under `*.dl.sourceforge.net` that changes
+  per request, and each mirror has to be allowed by the network policy;
+  ask for a specific mirror URL directly once one is allowed.
 
 ## Status
 
 | Page | Page file | Remade | Left |
 | ---- | --------- | ------ | ---- |
 | Block reference (`blocks/images/block_*.png`) | `snap/blocks.xml` (generated) | 202 of 204 | 2 hand-made, already with XML |
-| `01-blocks-scripts-and-sprites.md` | `snap/01-blocks-scripts-and-sprites.xml` | 9 (lines ~435–565: reporters, predicates, `for` loop) | everything else; `image80` (zebra colouring, original is cropped so the full expression is unknown), screenshots listed above |
+| `01-blocks-scripts-and-sprites.md` | `snap/01-blocks-scripts-and-sprites.xml` | 29 scripts; 10 more inline single blocks now point at `blocks/images/block_*.png` | see below |
 | all other pages | — | 0 | see `docs/image-issues.md`, "Soft on the web", for the 1x pictures worth doing first |
+
+Chapter 1, still to do:
+
+- 3x pictures that are fine in resolution but have no XML (about 80).
+- Library palettes (catch/throw, streams, words and sentences, bar
+  charts, bignums, ...; lines ~1340 on). They need the library loaded
+  first, which the tool does not do yet: add a `libraries="..."`
+  attribute on `<scriptsonly>` and call `ide.droppedText` on the
+  library XML fetched from `snap/libraries/`. Several of those
+  libraries no longer exist — see [outdated-text.md](outdated-text.md).
+- `image119`, `image120` (odd composite scripts), `image101`
+  (sprite-local variable with the location pin), `image80` (cropped
+  original).
+- Screenshots: `image7`, `image16`, `image18`, `image24`, `image47`,
+  `image65`, `image71`, `image94`–`image98`, `image118`, `image385`,
+  the colour menus (`image410`, `image411`).
+
+Inline pictures of a single primitive with default inputs should not
+get their own file: point the role at `./blocks/images/block_<selector>.png`
+and take the alt text from `snap/blocks.xml`.
+
+When a remade picture contradicts the text around it, keep the new
+picture and record the passage in [outdated-text.md](outdated-text.md).
 
 45 older pictures already carry embedded XML (`grep -rla 'Snap!_SRC'
 images blocks appendix`); for those, pull the script out of the PNG
