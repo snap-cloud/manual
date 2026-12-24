@@ -61,3 +61,8 @@ site:
     favicon: images/favicon.png
     logo: images/snap-logo.png
     logo_alt: Snap! logo
+  nav:
+    - title: Home
+      url: https://snap.berkeley.edu/
+    - title: Run Snap!
+      url: https://snap.berkeley.edu/snap/snap.html
