@@ -158,8 +158,12 @@ a.button {
 /* In the markdown table this class is applied to the link */
 td .link picture img,
 td .link img {
-  height: 55% !important;
   margin: unset !important;
+}
+
+td .link picture img:not(.image-sized),
+td .link img:not(.image-sized) {
+  height: 55% !important;
 }
 
 // TODO: make latex command
@@ -181,15 +185,22 @@ figure.image-inline-tall {
 
   &, img {
     display: inline;
-    // Need to override MyST's default of width: 80% on images.
-    width: auto !important;
-    max-width: none;
-    max-height: 1.5em;
     line-height: 1.8;
     vertical-align: middle;
     margin: 0 !important;
     position: relative;
     top: -0.1rem;
+  }
+}
+
+// Inline images without a computed width (icons, buttons, anything with
+// no measurable block text) are sized by the line they sit in.
+.image-inline:not(.image-sized) {
+  &, img {
+    // Need to override MyST's default of width: 80% on images.
+    width: auto !important;
+    max-width: none;
+    max-height: 1.5em;
   }
 }
 
@@ -206,6 +217,44 @@ figure.image-inline-tall {
     line-height: 2.4;
     vertical-align: bottom;
     margin: 0;
+  }
+}
+
+// Images the image-sizing plugin gave a width (an inline `width: Npx`
+// style; see docs/images.md). The width is what makes the text inside
+// the blocks ~12px on the web; the image only has to shrink on screens narrower
+// than it is.
+.image-sized {
+  &, img {
+    max-width: 100%;
+    height: auto;
+    // The width is the picture's, not picture plus inline padding.
+    box-sizing: content-box;
+    // The book theme caps images inside paragraphs at 1.2em tall, which
+    // would squash an image that also has a fixed width.
+    max-height: none !important;
+  }
+}
+
+// Inline blocks with a single line of label text sit with that text on
+// the baseline of the sentence: `image-drop-N` (set by the image-sizing
+// plugin from the measured label position) hangs the image N half-pixels
+// below the baseline. Other inline images stay centred on the line.
+@for $n from 0 through 80 {
+  .image-inline.image-drop-#{$n} {
+    &, img {
+      vertical-align: #{$n * -0.5}px;
+      top: 0;
+    }
+  }
+}
+
+// A percentage max-width collapses images inside auto-layout tables
+// (the column shrinks to fit the image that is shrinking to fit the
+// column), so table cells keep the computed width.
+td .image-sized {
+  &, img {
+    max-width: none;
   }
 }
 

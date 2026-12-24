@@ -32,7 +32,7 @@ script
 :::
 
 (fig-draw-square)=
-{img alt="image6.png" width="1.48in"}`images/01-blocks-scripts-and-sprites/image6.png`
+{img alt="when green flag clicked: pen down; repeat 4: move 100 steps, turn right 90 degrees"}`images/01-blocks-scripts-and-sprites/square-script.png`
 
 The five {index}`blocks <block>` that make up this script have three different colors,
 corresponding to three of the eight *palettes* in which blocks
@@ -50,11 +50,11 @@ is near the tab of the one above it:
 ::::{grid} 2
 
 :::{grid-item}
-{img alt="image7.png" width="2.25in"}`images/01-blocks-scripts-and-sprites/image7.png`
+{img alt="image7.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image7.png`
 :::
 
 :::{grid-item}
-{img alt="image8.png" width="2.21in"}`images/01-blocks-scripts-and-sprites/image8.png`
+{img alt="when green flag clicked block with a pen down block snapped beneath it"}`images/01-blocks-scripts-and-sprites/when-flag-clicked-pen-down.png`
 :::
 ::::
 
@@ -84,7 +84,7 @@ that.[^1]
 
 <!-- TODO: Different CSS for an inline hat block? -->
 
-[^1]: One of the hat blocks, the {index}`generic hat block <hat block; generic>` “when anything” block {inline alt="generic when hat block"}`images/01-blocks-scripts-and-sprites/image10`, is subtly different from the others. When the stop sign is clicked, or when a project or sprite is loaded, this block doesn’t test whether the condition in its hexagonal input slot is true, so the script beneath it will not run, until some *other* script in the project runs (because, for example, you click the green flag). When {index}`generic when` blocks are disabled, the stop sign {index}`stop sign, square` will be {index}`square <square stop sign>` instead of octagonal.
+[^1]: One of the hat blocks, the {index}`generic hat block <hat block; generic>` “when anything” block {inline alt="generic when hat block"}`./blocks/images/block_receiveConditionEvent.png`, is subtly different from the others. When the stop sign is clicked, or when a project or sprite is loaded, this block doesn’t test whether the condition in its hexagonal input slot is true, so the script beneath it will not run, until some *other* script in the project runs (because, for example, you click the green flag). When {index}`generic when` blocks are disabled, the stop sign {index}`stop sign, square` will be {index}`square <square stop sign>` instead of octagonal.
 
 The other blocks in our example script are *command* blocks. Each {index}`command block`
 corresponds to an action that Snap<em>!</em> already knows how to carry out.
@@ -132,7 +132,7 @@ In the sample script
 :::
 
 :::{grid-item}
-{img alt="image6.png" width="1.48in"}`images/01-blocks-scripts-and-sprites/image6.png`
+{img alt="when green flag clicked: pen down; repeat 4: move 100 steps, turn right 90 degrees"}`images/01-blocks-scripts-and-sprites/square-script.png`
 :::
 
 :::{grid-item}
@@ -140,7 +140,7 @@ the `repeat` block has two inputs: the number 4 and the script
 :::
 
 :::{grid-item}
-{img alt="image11.png" width="1.41in"}`images/01-blocks-scripts-and-sprites/image11.png`
+{img alt="move 100 steps, turn right 90 degrees"}`images/01-blocks-scripts-and-sprites/move-100-turn-90.png`
 :::
 ::::
 
@@ -151,11 +151,11 @@ command block:
 ::::{grid} 2
 
 :::{grid-item}
-{img alt="image12.png" width="5.70in"}`images/01-blocks-scripts-and-sprites/image12.png`
+{img alt="image12.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image12.png`
 :::
 
 :::{grid-item}
-{img alt="image13.png" width="5.70in"}`images/01-blocks-scripts-and-sprites/image13.png`
+{img alt="move 10 steps; an empty repeat 10 block; turn right 92 degrees"}`images/01-blocks-scripts-and-sprites/repeat-empty-between-move-and-turn.png`
 :::
 ::::
 
@@ -167,11 +167,11 @@ the haloed blocks:
 ::::{grid} 2
 
 :::{grid-item}
-{img alt="image16.png" width="5.50in"}`images/01-blocks-scripts-and-sprites/image16.png`
+{img alt="image16.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image16.png`
 :::
 
 :::{grid-item}
-{img alt="image17.png" width="5.50in"}`images/01-blocks-scripts-and-sprites/image17.png`
+{img alt="move 10 steps; repeat 10: turn right 15 degrees"}`images/01-blocks-scripts-and-sprites/repeat-wrapping-turn.png`
 :::
 ::::
 
@@ -185,7 +185,7 @@ the script:
 :::
 
 :::{grid-item}
-{img alt="image19.png"}`images/01-blocks-scripts-and-sprites/image19.png`
+{img alt="repeat 10: move 10 steps, turn right 15 degrees"}`images/01-blocks-scripts-and-sprites/repeat-wrapping-move-and-turn.png`
 :::
 ::::
 
@@ -198,7 +198,7 @@ will wrap around existing blocks in a script, and only if that C-shaped
 slot is empty before wrapping. (You can fill the other slots by dragging
 blocks into the desired slot.)
 
-{img alt="image24.png" width="2.31in"}`images/01-blocks-scripts-and-sprites/image24.png`
+{img alt="image24.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image24.png`
 
 :::{index} new sprite button
 sprite corral
@@ -221,11 +221,11 @@ scripting area:
 ::::{grid} 2
 
 :::{grid-item}
-{img alt="image26.png" width="1.55in"}`images/01-blocks-scripts-and-sprites/image26.png`
+{img alt="when green flag clicked: repeat 50: turn right 36 degrees"}`images/01-blocks-scripts-and-sprites/repeat-50-turn-36.png`
 :::
 
 :::{grid-item}
-{img alt="image27.png" width="1.54in"}`images/01-blocks-scripts-and-sprites/image27.png`
+{img alt="when green flag clicked: repeat 50: move 100 steps, turn right 180 degrees"}`images/01-blocks-scripts-and-sprites/repeat-50-move-100-turn-180.png`
 :::
 ::::
 
@@ -238,11 +238,11 @@ scripts of a single sprite also. Try this example:
 ::::{grid} 2
 
 :::{grid-item}
-{img alt="image28.png" width="1.73in"}`images/01-blocks-scripts-and-sprites/image28.png`
+{img alt="when space key pressed: forever: move 10 steps"}`images/01-blocks-scripts-and-sprites/when-space-key-forever-move.png`
 :::
 
 :::{grid-item}
-{img alt="image29.png" width="1.73in"}`images/01-blocks-scripts-and-sprites/image29.png`
+{img alt="when space key pressed: forever: turn right 15 degrees"}`images/01-blocks-scripts-and-sprites/when-space-key-forever-turn.png`
 :::
 ::::
 
@@ -299,11 +299,11 @@ costume.) The Turtle costume is the only one that
 changes color to match a change in the sprite’s pen color.
 
 ::: {.callout-tip}
-{inline alt="Switch to costume (() - 1)"}`images/01-blocks-scripts-and-sprites/image33.png` switches to the *previous* costume, wrapping like `next costume`.
+{inline alt="switch to costume (blank − 1)"}`images/01-blocks-scripts-and-sprites/switch-to-costume-minus-1.png` switches to the *previous* costume, wrapping like `next costume`.
 :::
 
 
-In addition to its costumes, a sprite can have *sounds;* the equivalent for sounds of the sprite’s wardrobe is called its *jukebox.* Sound files can be imported in any format (WAV, OGG, MP3, etc.) supported by your browser. Two blocks accomplish the task of playing sounds. If you would like a script to continue running while the sound is playing, use the block {inline alt="image39.png"}`images/01-blocks-scripts-and-sprites/image39.png`. In contrast, you can use the block {inline alt="image38.png"}`images/01-blocks-scripts-and-sprites/image38.png` to wait for the sound's completion before continuing the rest of the script.
+In addition to its costumes, a sprite can have *sounds;* the equivalent for sounds of the sprite’s wardrobe is called its *jukebox.* Sound files can be imported in any format (WAV, OGG, MP3, etc.) supported by your browser. Two blocks accomplish the task of playing sounds. If you would like a script to continue running while the sound is playing, use the block {inline alt="play sound Help!"}`images/01-blocks-scripts-and-sprites/play-sound-help.png`. In contrast, you can use the block {inline alt="play sound Help! until done"}`images/01-blocks-scripts-and-sprites/play-sound-help-until-done.png` to wait for the sound's completion before continuing the rest of the script.
 
 :::{index} `broadcast and wait` block
 `broadcast` block
@@ -323,7 +323,7 @@ another sprite to run a script. Here’s a simple example:
 :::
 
 :::{grid-item}
-{img alt="image42.png" width="2.78in"}`images/01-blocks-scripts-and-sprites/image42.png`
+{img alt="image42.png"}`images/01-blocks-scripts-and-sprites/image42.png`
 :::
 
 :::{grid-item}
@@ -331,7 +331,7 @@ another sprite to run a script. Here’s a simple example:
 :::
 
 :::{grid-item}
-{img alt="image44.png" width="1.52in"}`images/01-blocks-scripts-and-sprites/image44.png`
+{img alt="when I receive bark: say Woof! for 2 secs"}`images/01-blocks-scripts-and-sprites/when-i-receive-bark-say-woof.png`
 :::
 ::::
 
@@ -342,7 +342,7 @@ click on the downward arrowhead in that input slot, one of the choices
 enter a name for the new broadcast. When this block is run, the chosen
 message is sent to *every* sprite, which is why the block is called
 “broadcast.” (But if you click the right arrow after the message name,
-the block becomes {inline alt="image45.png"}`images/01-blocks-scripts-and-sprites/image45`, and you can change it to {inline alt="image46.png"}`images/01-blocks-scripts-and-sprites/image46` to send the message just to one sprite.) In this program, though, only one sprite has a script to
+the block becomes {inline alt="image45.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image45`, and you can change it to {inline alt="image46.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image46` to send the message just to one sprite.) In this program, though, only one sprite has a script to
 run when that broadcast is sent, namely the dog. Because the boy’s
 script uses `broadcast and wait` rather
 than just broadcast, the boy doesn’t go on to his next say block until
@@ -393,7 +393,7 @@ will be the attachment point of the part on the anchor.
 
 Sprite nesting is shown in the sprite corral icons of both anchors and parts:
 
-{img alt="image47.png" width="1.63056in"}`images/01-blocks-scripts-and-sprites/image47.png`
+{img alt="image47.png"}`images/01-blocks-scripts-and-sprites/image47.png`
 
 In this illustration, it is desired to animate Alonzo’s arm. (The arm has
 been colored green in this picture to make the relationship of the two
@@ -414,11 +414,11 @@ extended to its parts. Also, cloning the anchor (see Section @sec-permanent-and-
 will also clone all its parts.
 
 <!-- TODO: Figure w/caption -->
-{img alt="image56.png" width="1.44in"}`images/01-blocks-scripts-and-sprites/image56.png`
+{img alt="repeat 3: turn right 20 degrees, wait .05 secs; repeat 3: turn left 20 degrees, wait .05 secs"}`images/01-blocks-scripts-and-sprites/wave-arm-repeat-turn-wait.png`
 
-{img alt="image48.png" width="4.88in"}`images/01-blocks-scripts-and-sprites/image48.png`
+{img alt="image48.png"}`images/01-blocks-scripts-and-sprites/image48.png`
 
-{img alt="image49.png" width="4.88in"}`images/01-blocks-scripts-and-sprites/image49.png`
+{img alt="image49.png"}`images/01-blocks-scripts-and-sprites/image49.png`
 
 *Top: turning the part: the green arm. Bottom: turning the anchor, with
 the arm synchronous (left) and dangling (right).*
@@ -432,7 +432,7 @@ block; reporter
 ## Reporter Blocks and Expressions
 
 So far, we’ve used two kinds of blocks: hat blocks
-and command blocks. Another kind is the *reporter* block, which has an oval shape: {inline alt="image66.png"}`images/01-blocks-scripts-and-sprites/image66.png`. It’s called a “reporter” because
+and command blocks. Another kind is the *reporter* block, which has an oval shape: {inline alt="x position reporter block"}`images/01-blocks-scripts-and-sprites/reporter-x-position.png`. It’s called a “reporter” because
 when it’s run, instead of carrying out an action, it reports a value
 that can be used as an input to another block. If you drag a reporter into the scripting area by itself and click on it,
 the value it reports will appear in a speech balloon next to the block:
@@ -443,17 +443,17 @@ When you drag a reporter block over another block’s input slot, a white
 “halo” appears around that input slot, analogous to the
 white line that appears when snapping command blocks together:
 
-{img alt="image67.png" width="1.47in"}`images/01-blocks-scripts-and-sprites/image67.png`
+{img alt="image67.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image67.png`
 
 Don’t drop the input over a *red* halo:
 
-{img alt="image71.png" width="2.11111in"}`images/01-blocks-scripts-and-sprites/image71.png`
+{img alt="image71.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image71.png`
 
 That’s used for a purpose explained in @sec-recursive-calls-to-multiple-input-blocks.
 
 Here’s a simple script that uses a reporter block:
 
-{img alt="image72.png" width="2.11111in"}`images/01-blocks-scripts-and-sprites/image72.png`
+{img alt="image72.png"}`images/01-blocks-scripts-and-sprites/image72.png`
 
 Here the `x position` reporter provides the first input to the say block.
 (The sprite’s {index}`x position` is its horizontal position,
@@ -466,7 +466,7 @@ You can do arithmetic using reporters in the Operators palette:
 :::{index} arithmetic
 :::
 
-{img alt="image73.png" width="2.11111in"}`images/01-blocks-scripts-and-sprites/image73.png`
+{img alt="image73.png"}`images/01-blocks-scripts-and-sprites/image73.png`
 
 The `round` block rounds 35.3905… to 35, and the `+` block adds 100 to that.
 (By the way, the `round` block is in the Operators palette, just like `+`,
@@ -474,11 +474,11 @@ but in this script it’s a lighter color with black lettering because
 Snap<em>!</em> alternates light and dark versions of the palette colors when a
 block is nested inside another block from the same palette:
 
-{img alt="image80.png" width="4.85417in"}`images/01-blocks-scripts-and-sprites/image80.png`
+{img alt="image80.png"}`images/01-blocks-scripts-and-sprites/image80.png`
 
 This aid to readability is called *zebra coloring.*
 A reporter block with its inputs, maybe including other reporter
-blocks, such as {inline alt="image81.png" width="1.91667in"}`images/01-blocks-scripts-and-sprites/image81.png`, is called an *expression.*
+blocks, such as {inline alt="round (x position) + 100 expression"}`images/01-blocks-scripts-and-sprites/expression-round-x-position-plus-100.png`, is called an *expression.*
 
 :::{index} block; predicate
 `predicate` block
@@ -501,31 +501,31 @@ hexagonal shape: {inline alt="image85.png"}`./blocks/images/block_reportMouseDow
 
 The special shape is a reminder that predicates don’t generally make sense
 in an input slot of blocks that are expecting a number or text. You
-wouldn’t say {inline alt="image84.png"}`images/01-blocks-scripts-and-sprites/image84.png`, although (as you can see from the picture) Snap<em>!</em> lets you do it if you really want. Instead, you normally use predicates in
+wouldn’t say {inline alt="move (mouse down?) steps: a predicate dropped into a number slot"}`images/01-blocks-scripts-and-sprites/move-mouse-down-steps.png`, although (as you can see from the picture) Snap<em>!</em> lets you do it if you really want. Instead, you normally use predicates in
 special hexagonal input slots like this one:
 
-{img alt="if block" class="image-4x"}`./blocks/images/block_doIf.png`
+{img alt="if block"}`./blocks/images/block_doIf.png`
 
 The C-shaped `if` block runs its input script if (and only
 if) the expression in its hexagonal input reports true.
 
-{img alt="image87.png" width="1.59in"}`images/01-blocks-scripts-and-sprites/image87.png`
+{img alt="if (y position < 0) then say Help! I'm under water!"}`images/01-blocks-scripts-and-sprites/if-y-position-less-than-0-say.png`
 
 A really useful block in animations runs its input script *repeatedly* until a predicate
 is satisfied:
 
-{img alt="image89.png" width="2.29in"}`images/01-blocks-scripts-and-sprites/image89.png`
+{img alt="point towards Sprite2, then repeat until touching Sprite2: move 3 steps"}`images/01-blocks-scripts-and-sprites/repeat-until-touching.png`
 
 If, while working on a project, you want to omit temporarily some commands
 in a script, but you don’t want to forget where they belong, you can say
 
-{img alt="image88.png" width="2.28194in"}`images/01-blocks-scripts-and-sprites/image88.png`
+{img alt="move 10 steps; turn right 15 degrees; if false: say I'm not going to do this. for 2 secs, glide 1 secs to x: 0 y: 0; point in direction 90"}`images/01-blocks-scripts-and-sprites/if-false-to-skip-blocks.png`
 
 Sometimes you want to take the same action whether some condition is
 true or false, but with a different input value. For this purpose you
 can use the *reporter* `if` block:
 
-{img alt="image90.png" width="4.20833in"}`images/01-blocks-scripts-and-sprites/image90.png`
+{img alt="say (join I'm on the (if x position < 0 then left else right))"}`images/01-blocks-scripts-and-sprites/say-join-reporter-if.png`
 
 The technical term for a true or false value is a “Boolean”
 value; it has a capital B because it’s named after a person, George
@@ -549,7 +549,7 @@ and click on the control that appears:
 :::{index} Boolean constant
 :::
 
-{img alt="image91.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image91.png` {inline alt="image92.png" width="1.375in"}`images/01-blocks-scripts-and-sprites/image92.png`
+{img alt="set turbo mode to false"}`images/01-blocks-scripts-and-sprites/set-turbo-mode-false.png` {inline alt="set turbo mode to true"}`images/01-blocks-scripts-and-sprites/set-turbo-mode-true.png`
 
 
 :::{index} `for` block
@@ -560,12 +560,12 @@ squiral
 
 Try this script:
 
-{img alt="image93.png" width="1.58333in"}`images/01-blocks-scripts-and-sprites/image93.png`
+{img alt="when green flag clicked: pen down; for i = 1 to 200: move i steps, turn right 92 degrees"}`images/01-blocks-scripts-and-sprites/for-loop-spiral.png`
 
 The input to the move block is an orange oval. To get it there, drag the
 orange oval that’s part of the `for` block:
 
-{img alt="image94.png" width="1.88542in"}`images/01-blocks-scripts-and-sprites/image94.png`
+{img alt="image94.png"}`images/01-blocks-scripts-and-sprites/image94.png`
 
 The {index}`orange oval` is a *variable:* a symbol that
 represents a value. (I took this screenshot before changing the second
@@ -588,7 +588,7 @@ name <var>i</var>, you can change it by clicking on the orange oval without
 dragging it, which will pop up a dialog window in which you can enter a
 different name:
 
-{img alt="image95.png" width="3.1875in"}`images/01-blocks-scripts-and-sprites/image95.png`
+{img alt="image95.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image95.png`
 
 “<var>I</var>” isn’t a very descriptive name; you might prefer “length” to indicate
 its purpose in the script. “<var>I</var>” is traditional because mathematicians
@@ -613,12 +613,12 @@ You can create variables “by hand” that aren’t limited to being used
 within a single block. At the top of the Variables palette, click the
 “Make a variable” button:
 
-{img alt="image97.png" width="2.05208in"}`images/01-blocks-scripts-and-sprites/image97.png`
+{img alt="image97.png"}`images/01-blocks-scripts-and-sprites/image97.png`
 
 This will bring up a dialog window in which you can give your variable a
 name:
 
-{img alt="image96.png" width="3.1875in"}`images/01-blocks-scripts-and-sprites/image96.png`
+{img alt="image96.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image96.png`
 
 The dialog also gives you a choice to make the variable available to all
 sprites (which is almost always what you want) or to make it visible
@@ -633,7 +633,7 @@ value for that variable name.
 If you give your variable the name “name” then the Variables palette will
 look like this:
 
-{img alt="image98.png" width="1.65833in"}`images/01-blocks-scripts-and-sprites/image98.png`
+{img alt="image98.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image98.png`
 
 There’s now a “Delete a variable” button, and there’s
 an orange oval with the variable name in it, just like the orange oval
@@ -647,14 +647,14 @@ will display the value.
 
 How *do* you give it a value? You use the `set` block:
 
-{img alt="image100.png" width="1.92708in"}`images/01-blocks-scripts-and-sprites/image100.png`
+{img alt="ask what's your name? and wait; set name to answer"}`images/01-blocks-scripts-and-sprites/ask-name-set-name-to-answer.png`
 
 Note that you *don’t* drag the variable’s oval into the `set` block! You
 click on the downarrow in the first input slot, and you get a menu of
 all the available variable names.
 
 If you do choose “For this sprite only”
-when creating a variable, its block in the palette looks like this: {inline alt="image101.png" width="0.65833in"}`images/01-blocks-scripts-and-sprites/image101.png`
+when creating a variable, its block in the palette looks like this: {inline alt="image101.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image101.png`
 :::{index} For this sprite only
 :::
 
@@ -681,14 +681,14 @@ variable; script-local
 `script variables` block
 :::
 
-{img alt="image105.png" width="2.08333in"}`images/01-blocks-scripts-and-sprites/image105.png`
+{img alt="image105.png"}`images/01-blocks-scripts-and-sprites/image105.png`
 
 As in the `for` block, you can click on an orange oval in the script
 variables block without dragging to change its name. You can also make
 more than one temporary variable by clicking on the right arrow at the
 end of the block to add another variable oval:
 
-{img alt="image106.png" width="2.08333in"}`images/01-blocks-scripts-and-sprites/image106.png`
+{img alt="script variables a b c block"}`images/01-blocks-scripts-and-sprites/script-variables-a-b-c.png`
 
 :::{index} Renaming variables
 :::
@@ -717,7 +717,7 @@ If you right-click on an
 orange oval in a context in which the variable is *used,* then you are
 able to rename just that one orange oval:
 
-{img alt="image104.png" width="2.08333in"}`images/01-blocks-scripts-and-sprites/image104.png`
+{img alt="image104.png"}`images/01-blocks-scripts-and-sprites/image104.png`
 
 If you right-click on the
 place where the variable is *defined* (a script variables block, the
@@ -727,7 +727,7 @@ given two renaming options, “rename” and “rename all.” If you choose
 “rename,” then the name is changed only in that one orange oval, as in
 the previous case:
 
-{img alt="image103.png" width="2.08333in"}`images/01-blocks-scripts-and-sprites/image103.png`
+{img alt="image103.png"}`images/01-blocks-scripts-and-sprites/image103.png`
 
 But if you choose “rename all,” then the name will be changed throughout the scope of the variable
 (the script for a script variable, or everywhere for a global variable):
@@ -743,7 +743,7 @@ can put in a variable; in Chapter IV you’ll see how to use *lists* to
 collect many values in one data structure, and in Chapter VIII you’ll
 see how to read information from web sites.
 
-{img alt="image102.png" width="2.08333in"}`images/01-blocks-scripts-and-sprites/image102.png`
+{img alt="image102.png"}`images/01-blocks-scripts-and-sprites/image102.png`
 
 When you use these capabilities, your project may take up a lot of memory in
 the computer. If you get close to the amount of memory available to
@@ -807,7 +807,7 @@ The `pause all` block turns bright cyan while paused. Also, during the pause, yo
 a running script and the menu that appears will give you the option to
 show watchers for temporary variables of the script:
 
-{img alt="image118.png" width="1.88in"}`images/01-blocks-scripts-and-sprites/image118.png`
+{img alt="image118.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image118.png`
 
 But what if the block with the error is run many times in a loop, and it
 only errors when a particular condition is true — for example, when the value of some
@@ -821,7 +821,7 @@ breakpoint, and automatically display the relevant variables before pausing. Her
 hide and show primitives
 :::
 ### Hide and show variables
-{img alt="image119.png" width="1.19444in"}`images/01-blocks-scripts-and-sprites/image119.png`
+{img alt="image119.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image119.png`
 
 (In this contrived example, variable <var>zot</var> comes from outside the script but is relevant to its
 behavior.) When you continue (with the pause button), the temporary
@@ -854,7 +854,7 @@ while the script is paused. The button will light up ({inline alt="image123.png"
 control slider {inline alt="image122.png" width="0.54563in"}`images/01-blocks-scripts-and-sprites/image122.png` will appear in the toolbar. When you start or continue
 the script, its blocks and input slots will light up cyan one at a time:
 
-{img alt="image124.png" width="0.54563in"}`images/01-blocks-scripts-and-sprites/image124.png`
+{img alt="image124.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image124.png`
 
 In this simple example, the inputs to the blocks are constant values,
 but if an input were a more complicated expression involving several
@@ -921,9 +921,9 @@ type
 (sec-primitives-not-in-scratch)=
 Here are some of the primitive blocks that don’t exist in Scratch:
 
-{inline alt="image135.png"}`images/01-blocks-scripts-and-sprites/image135.png` reports, a new costume consisting of everything that’s drawn on the stage by any sprite. Right-clicking the block in the scripting area gives the option to change it to {inline alt="image136.png"}`images/01-blocks-scripts-and-sprites/image136.png` if vector logging is enabled. See [Log pen vectors](#sec-para-log-pen-vectors).
+{inline alt="pen vectors reporter block"}`images/01-blocks-scripts-and-sprites/pen-vectors.png` reports, a new costume consisting of everything that’s drawn on the stage by any sprite. Right-clicking the block in the scripting area gives the option to change it to {inline alt="pen trails block"}`./blocks/images/block_reportPenTrailsAsCostume.png` if vector logging is enabled. See [Log pen vectors](#sec-para-log-pen-vectors).
 
-{inline alt="image137.png"}`images/01-blocks-scripts-and-sprites/image137.png` Print
+{inline alt="write Hello! size 12"}`images/01-blocks-scripts-and-sprites/write-hello-size-12.png` Print
 characters in the given point size on the stage, at
 the sprite’s position and in its direction. The sprite moves to the end
 of the text. (That’s not always what you want, but you can save the
@@ -931,38 +931,38 @@ sprite’s position before using it, and sometimes you need to know how
 big the text turned out to be, in turtle steps.) If the pen is down, the
 text will be underlined.
 
-{inline alt="image138.png"}`images/01-blocks-scripts-and-sprites/image138`
+{inline alt="image138.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image138`
 Takes a sprite as input. Like stamp except that the costume is stamped onto the selected sprite instead of onto the stage. (Does nothing if the current sprite doesn’t overlap the chosen sprite.)
 
-{inline alt="image139.png"}`images/01-blocks-scripts-and-sprites/image139`
+{inline alt="image139.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image139`
 Takes a sprite as input. Erases from that sprite’s costume the area that overlaps with the current sprite’s costume. (Does not affect the costume in the chosen sprite’s wardrobe, only the copy currently visible.)
 
-{inline alt="image142.png"}`images/01-blocks-scripts-and-sprites/image142` See the "generic when" hat block described in footnote [^1].
+{inline alt="when _ block"}`./blocks/images/block_receiveConditionEvent.png` See the "generic when" hat block described in footnote [^1].
 
-{inline alt="image141.png"}`images/01-blocks-scripts-and-sprites/image141` See @sec-pause-all.
+{inline alt="pause all pause block"}`./blocks/images/block_doPauseAll.png` See @sec-pause-all.
 
-{inline alt="image140.png" class="tall"}`images/01-blocks-scripts-and-sprites/image140` Runs only this script until finished. In the Control palette even though it’s gray.
+{inline alt="doWarp block" class="tall"}`./blocks/images/block_doWarp.png` Runs only this script until finished. In the Control palette even though it’s gray.
 
-{inline alt="image143.png" width="1.71in"}`images/01-blocks-scripts-and-sprites/image143` Reporter version of the `if/else` primitive command block. Only one of the two branches is evaluated, depending on the value of the first input.
+{inline alt="if _ then _ else _ block" width="1.71in"}`./blocks/images/block_reportIfElse.png` Reporter version of the `if/else` primitive command block. Only one of the two branches is evaluated, depending on the value of the first input.
 
-{inline alt="image144.png" width="1.83in"}`images/01-blocks-scripts-and-sprites/image144` Looping block like `repeat` but with an index variable.
+{inline alt="for _ = _ to _ _ block" width="1.83in"}`./blocks/images/block_doFor.png` Looping block like `repeat` but with an index variable.
 
 {inline alt="image145.png" width="1.37986in" }`images/01-blocks-scripts-and-sprites/image145` Declare local variables in a script.
 
-{inline alt="image148.png"}`images/01-blocks-scripts-and-sprites/image148` See @sec-ch09.
+{inline alt="url _ block"}`./blocks/images/block_reportURL.png` See @sec-ch09.
 
 {inline alt="image146.png"}`images/01-blocks-scripts-and-sprites/image146` reports the value of a graphics effect.
 
-{inline alt="image147.png"}`images/01-blocks-scripts-and-sprites/image147` Constant true or false value. See @sec-predicates-and-conditional-evaluation.
+{inline alt="_ block"}`./blocks/images/block_reportBoolean.png` Constant true or false value. See @sec-predicates-and-conditional-evaluation.
 
-{inline alt="image149.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image149.png`
+{inline alt="image149.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image149.png`
 
-{inline alt="image153.png"}`images/01-blocks-scripts-and-sprites/image153` Create a primitive using JavaScript. (This block is disabled by default; the user must check “Javascript extensions” in the setting menu *each time* a project is loaded.)
+{inline alt="JavaScript function ( _ ) { _ } block"}`./blocks/images/block_reportJSFunction.png` Create a primitive using JavaScript. (This block is disabled by default; the user must check “Javascript extensions” in the setting menu *each time* a project is loaded.)
 
 ::::{grid} 2
 
 :::{grid-item}
-{img alt="image150.png" class="image-1-5x"}`images/01-blocks-scripts-and-sprites/image150.png`
+{img alt="image150.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image150.png`
 :::
 
 :::{grid-item}
@@ -981,7 +981,7 @@ second input.
 ::::{grid} 2
 
 :::{grid-item}
-{img alt="image154.png" class="image-1-5x"}`images/01-blocks-scripts-and-sprites/image154.png`
+{img alt="image154.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image154.png`
 :::
 :::{grid-item}
 Checks the data type of a value.
@@ -992,10 +992,10 @@ Checks the data type of a value.
 ::::{grid} 2
 
 :::{grid-item}
-{img alt="image151.png" class="image-1-5x"}`images/01-blocks-scripts-and-sprites/image151.png`
+{img alt="image151.png"}`images/01-blocks-scripts-and-sprites/image151.png`
 :::
 :::{grid-item}
-{img alt="image152.png" class="image-1-5x"}`images/01-blocks-scripts-and-sprites/image152.png`
+{img alt="image152.png"}`images/01-blocks-scripts-and-sprites/image152.png`
 :::
 ::::
 
@@ -1008,7 +1008,7 @@ JSON format
 (sec-split-block)=
 ::::{grid} 2
 :::{grid-item}
-{img alt="image155.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image155.png`
+{img alt="image155.png"}`images/01-blocks-scripts-and-sprites/image155.png`
 :::
 
 :::{grid-item}
@@ -1033,7 +1033,7 @@ uses case-sensitive comparison, unlike `=`, which is case-independent.
 :::{index} identical to
 :::
 
-{inline alt="image171.png"}`images/01-blocks-scripts-and-sprites/image171` These *hidden* blocks can be found with the relabel option of any dyadic arithmetic block. They’re hidden
+{inline alt="image171.png" scale="0.9"}`images/01-blocks-scripts-and-sprites/image171` These *hidden* blocks can be found with the relabel option of any dyadic arithmetic block. They’re hidden
 partly because writing them in Snap<em>!</em> is a good, pretty easy
 programming exercise. Note: the two inputs to `atan2`
 are Δ*x* and Δ*y* in that order, because we measure angles clockwise
@@ -1051,7 +1051,7 @@ Similarly, these hidden predicates can be found by relabeling the relational pre
 
 ### Metaprogramming (see @sec-ch11)
 
-{img alt="image172.png" width="0.88in"}`images/01-blocks-scripts-and-sprites/image172.png`
+{img alt="image172.png"}`images/01-blocks-scripts-and-sprites/image172.png`
 
 These blocks support *metaprogramming,* which means manipulating blocks
 and scripts as data. This is not the same as manipulating procedures
@@ -1066,30 +1066,30 @@ of block (operators)
 ### First class list blocks (see @sec-ch04):
 
 <!-- TODO: welp. this needs to be remade -->
-{img alt="image173.png" width="0.85in"}`images/01-blocks-scripts-and-sprites/image173.png`
+{img alt="image173.png"}`images/01-blocks-scripts-and-sprites/image173.png`
 
 `Numbers from` will
 count up or down.
 :::{index} numbers from block
 :::
 
-{inline alt="image224.png"}`images/01-blocks-scripts-and-sprites/image224` {inline alt="image225.png"}`images/01-blocks-scripts-and-sprites/image225`
+{inline alt="image224.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image224` {inline alt="image225.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image225`
 report the sprite or mouse position as a two-item
 vector (x,y).
 :::{index} position block
 :::
 
 **First class procedure blocks (see @sec-ch06):**
- {img alt="image226.png" width="5.99in"}`images/01-blocks-scripts-and-sprites/image226.png`
+ {img alt="image226.png"}`images/01-blocks-scripts-and-sprites/image226.png`
 
 **First class continuation blocks (see @sec-ch10):**
- {img alt="image227.png" width="5.99in"}`images/01-blocks-scripts-and-sprites/image227.png`
+ {img alt="image227.png"}`images/01-blocks-scripts-and-sprites/image227.png`
 
 **First class sprite, costume, and sound blocks (see @sec-ch07):**
 
- {img alt="image228.png" width="5.99in"}`images/01-blocks-scripts-and-sprites/image228.png`
+ {img alt="image228.png"}`images/01-blocks-scripts-and-sprites/image228.png`
 
- {img alt="image229.png" width="5.99in"}`images/01-blocks-scripts-and-sprites/image229.png`
+ {img alt="image229.png"}`images/01-blocks-scripts-and-sprites/image229.png`
 
 `Object` is a [hyperblock](@sec-hyperblocks).
 
@@ -1100,7 +1100,7 @@ vector (x,y).
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image280.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image280.png`
+{img alt="image280.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image280.png`
 :::
 
 :::{grid-item}
@@ -1113,11 +1113,11 @@ Nothing is automatically shared between scenes: no sprites, no blocks,
 no variables. But the old scene can send a message to the new one, to
 start it running, with optional payload as in broadcast (See @sec-broadcast).
 
-{img alt="image282.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image282.png`
+{img alt="image282.png"}`images/01-blocks-scripts-and-sprites/image282.png`
 
 In particular, you can say
 
-{img alt="image281.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image281.png`
+{img alt="image281.png"}`images/01-blocks-scripts-and-sprites/image281.png`
 
 if the new scene expects to be started with a green flag signal.
 :::
@@ -1132,7 +1132,7 @@ two-item (x,y) lists
 `to` block
 :::
 
-{img alt="image283.png" width="3.13in"}`images/01-blocks-scripts-and-sprites/image283.png`
+{img alt="image283.png"}`images/01-blocks-scripts-and-sprites/image283.png`
 
 “Center” means the center of the stage, the
 point at (0,0). “Direction” is in the point in direction sense, the
@@ -1145,7 +1145,7 @@ direction.
 `stop` block
 :::
 
-{inline alt="image284.png" class="image-4x"}`images/01-blocks-scripts-and-sprites/image284.png`
+{inline alt="image284.png"}`images/01-blocks-scripts-and-sprites/image284.png`
 The `stop` block has two extra menu choices. `Stop this block` is used inside the definition of a custom block to stop just this
 invocation of this custom block and continue the script that called it.
 `Stop all` but this script is good at the end of a game to stop all the
@@ -1155,7 +1155,7 @@ bottom of the block because the current script can continue after it.
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image285.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image285.png`
+{img alt="image285.png"}`images/01-blocks-scripts-and-sprites/image285.png`
 :::
 :::{grid-item}
 The new “pen trails” option is true if the sprite is touching any drawn
@@ -1172,7 +1172,7 @@ visible sprites.
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image305.png"}`images/01-blocks-scripts-and-sprites/image305` <!--  width="2.43333in" -->
+{img alt="image305.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image305` <!--  width="2.43333in" -->
 :::
 :::{grid-item}
 The `video on` block has a {index}`snap option` that takes a
@@ -1205,7 +1205,7 @@ negation operator
 The {inline alt="length of text block"}`./blocks/images/block_reportTextAttribute` name was changed to clarify it is different from {inline alt="length of text block"}`./blocks/images/block_reportListAttribute`
 <!--::: -->
 
-{img alt="image308.png" width="1.42in"}`images/01-blocks-scripts-and-sprites/image308.png`
+{img alt="image308.png"}`images/01-blocks-scripts-and-sprites/image308.png`
 
 `+` and `×` are *variadic*: they take two or more inputs. If
 you drop a list on the arrowheads, the block name
@@ -1243,7 +1243,7 @@ when I am stopped script
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image311.png"}`images/01-blocks-scripts-and-sprites/image311.png`
+{img alt="image311.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image311.png`
 :::
 
 :::{grid-item}
@@ -1258,11 +1258,11 @@ broadcast, or to a two-item list containing the message and the payload.
 :::{index} when I receive block
 :::
 
-{img alt="image312.png" class="image-3x"}`images/01-blocks-scripts-and-sprites/image312.png`
+{img alt="image312.png"}`images/01-blocks-scripts-and-sprites/image312.png`
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image355.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image355.png`
+{img alt="image355.png"}`images/01-blocks-scripts-and-sprites/image355.png`
 :::
 
 :::{grid-item}
@@ -1274,7 +1274,7 @@ word or phrase, e.g., “enter” or “up arrow,” then the value of key
 will be that word or phrase, *except for* the space character, which
 is represented as itself in key.)
 
-{img alt="image356.png" class="image-4x" width="2.25in"}`images/01-blocks-scripts-and-sprites/image356.png`
+{img alt="image356.png"}`images/01-blocks-scripts-and-sprites/image356.png`
 :::
 ::::
 
@@ -1286,7 +1286,7 @@ is a grayscale value 0-255; a two-number list, grayscale plus opacity
 
 <!-- TODO: Images like this should have index entries defined after this image. -->
 (sec-pen-hue-block-options)=
-{img alt="image358.png" width="2.41in"}`images/01-blocks-scripts-and-sprites/image358.png`
+{img alt="image358.png"}`images/01-blocks-scripts-and-sprites/image358.png`
 
 :::{index} `of` block (sensing)
 `ask and wait` block
@@ -1297,17 +1297,17 @@ is a grayscale value 0-255; a two-number list, grayscale plus opacity
 These ask features and more in the Menus
 library.
 
-{img alt="image359.png" width="0.60in"}`images/01-blocks-scripts-and-sprites/image359.png`
+{img alt="image359.png"}`images/01-blocks-scripts-and-sprites/image359.png`
 
-{img alt="image360.png" width="2.25in"}`images/01-blocks-scripts-and-sprites/image360.png`
+{img alt="image360.png"}`images/01-blocks-scripts-and-sprites/image360.png`
 
-{img alt="image361.png" width="2.25in"}`images/01-blocks-scripts-and-sprites/image361.png`
+{img alt="image361.png"}`images/01-blocks-scripts-and-sprites/image361.png`
 
-{img alt="image362.png" width="4.55in"}`images/01-blocks-scripts-and-sprites/image362.png`
+{img alt="image362.png"}`images/01-blocks-scripts-and-sprites/image362.png`
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image363.png" class="image-2x"}`images/01-blocks-scripts-and-sprites/image363.png`
+{img alt="image363.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image363.png`
 :::
 
 :::{grid-item}
@@ -1344,7 +1344,7 @@ project, choose the Libraries… option in the
 file ({inline alt="file menu icon"}`images/01-blocks-scripts-and-sprites/image384`) menu.
 
 
-{img alt="The import libraries dialog" width="3.27in"}`images/01-blocks-scripts-and-sprites/image385.png`
+{img alt="The import libraries dialog"}`images/01-blocks-scripts-and-sprites/image385.png`
 
 <!-- TODO: This is out of date. It is somewhat redudant with chapter 12. -->
 The library menu is divided into five broad categories. The first is,
@@ -1376,7 +1376,7 @@ needs.
 The libraries and their contents may change, but as of this writing the
 {index}`list library` has these blocks:
 
-{img alt="image387.png" class="image-1-5x"}`images/01-blocks-scripts-and-sprites/image387.png`
+{img alt="image387.png"}`images/01-blocks-scripts-and-sprites/image387.png`
 
 (The lightning bolt (⚡️) before the name in several of these
 blocks means that they use compiled HOFs or JavaScript primitives to achieve
@@ -1422,8 +1422,8 @@ reports a compact representation of the list as a text string.
 The iteration, {index}`composition library` has these
 blocks:
 
-{img alt="image388.png" width="1.68889in"}`images/01-blocks-scripts-and-sprites/image388.png`
-{img alt="image389.png" width="1.04444in"}`images/01-blocks-scripts-and-sprites/image389.png`
+{img alt="image388.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image388.png`
+{img alt="image389.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image389.png`
 
 `Catch` and `throw` provide a nonlocal exit facility. You can drag the tag from a `catch` block to a `throw` inside
 its C-slot, and the `throw` will then jump directly out to the matching
@@ -1471,7 +1471,7 @@ desired value for the loop index.
 :::{index} `pipe` block
 :::
 
-{img alt="image392.png" width="3.70972in"}`images/01-blocks-scripts-and-sprites/image392.png` {img alt="image391.png" width="3.44097in"}`images/01-blocks-scripts-and-sprites/image391.png`
+{img alt="image392.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image392.png` {img alt="image391.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image391.png`
 
 
 :::{index}
@@ -1486,7 +1486,7 @@ stream list
 (sec-stream-library)=
 The {index}`stream library` has these blocks:
 
-{img alt="image393.png" width="3.16111in"}`images/01-blocks-scripts-and-sprites/image393.png`
+{img alt="image393.png"}`images/01-blocks-scripts-and-sprites/image393.png`
 
 *Streams* are a special kind of list whose items are not computed until they are needed. This makes
 certain computations more efficient, and also allows the creation of
@@ -1512,7 +1512,7 @@ of numbers.
 The **word and sentence library** has these blocks:
 
 <!-- TODO: Index Entries for all these blocks -->
-{img alt="image394.png" width="1.68in"}`images/01-blocks-scripts-and-sprites/image394.png`
+{img alt="image394.png"}`images/01-blocks-scripts-and-sprites/image394.png`
 
 This library has the goal of recreating the Logo approach to handling text:
 A text isn’t best viewed as a string of characters, but rather as a *sentence*, made of *words*,
@@ -1579,7 +1579,7 @@ pixels library
 (sec-pixels-library)=
 The **pixels library** has one block:
 
-{img alt="image395.png" width="0.8in" class="image-2x"}`images/01-blocks-scripts-and-sprites/image395.png`
+{img alt="image395.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image395.png`
 
 Costumes are first class data in Snap<em>!</em>. Most of the processing of
 costume data is done by primitive blocks in the Looks category. (See page
@@ -1590,7 +1590,7 @@ The bar charts library has these blocks:
 :::{index} bar charts library
 :::
 
-{img alt="image396.png" width="3.43056in"}`images/01-blocks-scripts-and-sprites/image396.png`
+{img alt="image396.png"}`images/01-blocks-scripts-and-sprites/image396.png`
 
 `Bar chart of table` takes a table (typically from a CSV data set) as input and
 reports a summary of the table grouped by the field in the specified
@@ -1619,7 +1619,7 @@ Analysis" library instead.
 
 The multi-branched conditional library has these blocks:
 
-{img alt="image397.png" width="1.85in"}`images/01-blocks-scripts-and-sprites/image397.png`
+{img alt="image397.png"}`images/01-blocks-scripts-and-sprites/image397.png`
 
 The `catch` and `throw` blocks duplicate ones in the iteration library, and are
 included because they are used to implement the others. The `cases: if/then` block
@@ -1649,7 +1649,7 @@ switch in C
 
 The variadic library has these blocks:
 
-{img alt="image398.png" width="1.19653in"}`images/01-blocks-scripts-and-sprites/image398.png`
+{img alt="image398.png"}`images/01-blocks-scripts-and-sprites/image398.png`
 
 These are versions of the associative
 operators `and`, and `or` that take any number of inputs
@@ -1680,16 +1680,16 @@ on fair hues and including shades (darker colors) and grayscale. Another
 linear scale is a curated set of 100 “crayons,” explained further on the
 next page.
 
-{img alt="image412.png" width="1.13333in"}`images/01-blocks-scripts-and-sprites/image412.png`
+{img alt="image412.png"}`images/01-blocks-scripts-and-sprites/image412.png`
 
 Colors are created by the {inline alt="image414.png" width="0.95in"}`images/01-blocks-scripts-and-sprites/image414` block (for
 direct user selection), the `color from` to specify a color numerically, or by {inline alt="image413.png" width="1.13333in"}`images/01-blocks-scripts-and-sprites/image413` , which reports the color currently in use by the pen. The `from color` block
 reports names or numbers associated with a color:
 
-{img alt="image411.png" class="image-4x" width="0.95in"}`images/01-blocks-scripts-and-sprites/image411.png`
+{img alt="image411.png"}`images/01-blocks-scripts-and-sprites/image411.png`
 
 Colors can be created from other colors:
-{img alt="image415.png" width="4.83333in"}`images/01-blocks-scripts-and-sprites/image415.png`
+{img alt="image415.png"}`images/01-blocks-scripts-and-sprites/image415.png`
 :::{index} mix colors block
 :::
 
@@ -1735,16 +1735,16 @@ here are the 100 crayons:
 The `color from` block, for example, provides different pulldown menus
 depending on which scale you choose:
 
-{img alt="image410.png" width="2.41667in"}`images/01-blocks-scripts-and-sprites/image410.png`
+{img alt="image410.png"}`images/01-blocks-scripts-and-sprites/image410.png`
 
  You can also
 type the crayon name:
 
-{img alt="image420.png" width="2.41667in"}`images/01-blocks-scripts-and-sprites/image420.png`
+{img alt="image420.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image420.png`
 
 There are many scales:
 
-{img alt="image427.png" width="4.29167in"}`images/01-blocks-scripts-and-sprites/image427.png`
+{img alt="image427.png"}`images/01-blocks-scripts-and-sprites/image427.png`
 
 The white slot at the end of some of the blocks has two purposes. It can
 be used to add a transparency to a color (0=opaque,
@@ -1752,12 +1752,12 @@ be used to add a transparency to a color (0=opaque,
 :::{index} transparency
 :::
 
-{img alt="image428.png" width="4.29167in"}`images/01-blocks-scripts-and-sprites/image428.png`
+{img alt="image428.png"}`images/01-blocks-scripts-and-sprites/image428.png`
 
 or it can be expanded to enter three or four numbers for a vector
 directly into the block, so these are equivalent:
 
-{img alt="image429.png" width="4.29167in"}`images/01-blocks-scripts-and-sprites/image429.png`
+{img alt="image429.png"}`images/01-blocks-scripts-and-sprites/image429.png`
 
 But note that a transparency number in a four-number RGBA vector is on
 the scale 255=opaque, 0=transparent, so the following are *not*
@@ -1795,13 +1795,13 @@ without the rest of the colors package.
 :::{index} crayon library
 :::
 
-{img alt="image442.png" width="1.51in"}`images/01-blocks-scripts-and-sprites/image442.png`
+{img alt="image442.png"}`images/01-blocks-scripts-and-sprites/image442.png`
 
 The catch errors library has these blocks:
 :::{index} catch errors library
 :::
 
-{img alt="image444.png" width="3.04in"}`images/01-blocks-scripts-and-sprites/image444.png`
+{img alt="image444.png"}`images/01-blocks-scripts-and-sprites/image444.png`
 
 The `safely try` block
  allows you to handle errors that happen when
@@ -1809,7 +1809,7 @@ your program is run within the program, instead of stopping the script
 with a red halo and an obscure error message. The block runs the script
 in its first C-slot. If it finishes without an error, nothing else
 happens. But if an error happens, the code in the second C-slot is run.
-While that second script is running, the variable {inline alt="image443.png" width="0.43056in"}`images/01-blocks-scripts-and-sprites/image443.png` contains the text of
+While that second script is running, the variable {inline alt="image443.png"}`images/01-blocks-scripts-and-sprites/image443.png` contains the text of
 the error message that would have been displayed if you weren’t catching
 the error. The {index}`\`error\` block<`error` block>` is sort of the opposite:
 it lets your program *generate* an error message, which will be
@@ -1822,8 +1822,8 @@ blocks:
 :::{index} text costume library
 :::
 
- {img alt="image446.png" width="1.92in"}`images/01-blocks-scripts-and-sprites/image446.png`
- {inline alt="image447.png" class="image-4x" width="3.25972in"}`images/01-blocks-scripts-and-sprites/image447.png`
+ {img alt="image446.png"}`images/01-blocks-scripts-and-sprites/image446.png`
+ {inline alt="image447.png"}`images/01-blocks-scripts-and-sprites/image447.png`
 
 `Costume from text`
 reports a costume that can be used with
@@ -1842,14 +1842,14 @@ work together to make even better buttons:
 :::{index} `costume with background` block
 :::
 
-{img alt="image448.png" width="5.51in"}`images/01-blocks-scripts-and-sprites/image448.png`
+{img alt="image448.png"}`images/01-blocks-scripts-and-sprites/image448.png`
 
 The text to speech library has these
 blocks:
 :::{index} speech synthesis library
 :::
 
-{img alt="image449.png" width="2.275in"}`images/01-blocks-scripts-and-sprites/image449.png`
+{img alt="image449.png"}`images/01-blocks-scripts-and-sprites/image449.png`
 
 This library
 interfaces with a capability in up-to-date browsers, so it might not
@@ -1861,7 +1861,7 @@ the text!
 The {index}`parallelization library` contains
 these blocks:
 
-{img alt="image450.png" width="1.17986in"}`images/01-blocks-scripts-and-sprites/image450.png`
+{img alt="image450.png"}`images/01-blocks-scripts-and-sprites/image450.png`
 
 The two `do in parallel`blocks
  take any number of scripts as inputs.
@@ -1877,7 +1877,7 @@ The create variables library
 `does var exist` block
 :::
 
-{img alt="image451.png" width="1.37778in"}`images/01-blocks-scripts-and-sprites/image451.png`
+{img alt="image451.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image451.png`
 
 These blocks allow a program to perform the same operation as the
 button, making global, sprite local, or script variables, but allowing
@@ -1890,7 +1890,7 @@ blocks:
 :::{index} getter/setter library
 :::
 
-{img alt="image452.png" width="1.875in"}`images/01-blocks-scripts-and-sprites/image452.png`
+{img alt="image452.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image452.png`
 
 The purpose of this library is to allow program access to the settings controlled by user interface
 elements, such as the settings menu {inline alt="image453.png"}`images/01-blocks-scripts-and-sprites/image453.png`. The `setting` block reports a setting; the `set flag` block sets
@@ -1912,7 +1912,7 @@ The bignums, rationals, complex \#s library has these blocks:
 :::{index} library; infinite precision integers
 :::
 
-{img alt="image454.png" width="1.88in"}`images/01-blocks-scripts-and-sprites/image454.png`
+{img alt="image454.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image454.png`
 
 The `USE BIGNUMS` block takes a Boolean input, to turn
 the infinite precision feature on or off. When on, all of the arithmetic
@@ -1933,11 +1933,11 @@ The `!` block computes the factorial function, useful to test whether bignums ar
 factorial
 :::
 
-{img alt="image455.png" width="0.29167in"}`images/01-blocks-scripts-and-sprites/image455.png`
+{img alt="image455.png"}`images/01-blocks-scripts-and-sprites/image455.png`
 
 With bignums:
 
-{img alt="image456.png" width="0.29167in"}`images/01-blocks-scripts-and-sprites/image456.png`
+{img alt="image456.png"}`images/01-blocks-scripts-and-sprites/image456.png`
 
 The 375-digit value of 200! isn’t readable on this page, but if you
 right-click on the block and choose “result pic,” you can open the
@@ -1956,7 +1956,7 @@ provides these blocks:
 `case-independent comparisons` block
 :::
 
-{img alt="image463.png" width="3.9375in"}`images/01-blocks-scripts-and-sprites/image463.png`
+{img alt="image463.png"}`images/01-blocks-scripts-and-sprites/image463.png`
 
 All of these could be written in Snap<em>!</em> itself, but these are implemented
 using the corresponding JavaScript library functions directly, so they
@@ -1967,7 +1967,7 @@ a text input that can include newline characters.
 
 The {index}`animation library` has these blocks:
 
-{img alt="image464.png" width="4.0125in"}`images/01-blocks-scripts-and-sprites/image464.png`
+{img alt="image464.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image464.png`
 
 Despite the name, this isn’t only about graphics; you can animate the values
 of a variable, or anything else that’s expressed numerically.
@@ -1995,11 +1995,11 @@ The getter and setter inputs are best explained by example:
 :::{index} animate block
 :::
 
-{img alt="image466.png" width="4.63194in"}`images/01-blocks-scripts-and-sprites/image466.png`
+{img alt="image466.png"}`images/01-blocks-scripts-and-sprites/image466.png`
 
 is equivalent to
 
-{img alt="image467.png" width="3.40972in"}`images/01-blocks-scripts-and-sprites/image467.png`
+{img alt="image467.png"}`images/01-blocks-scripts-and-sprites/image467.png`
 
 The other blocks in the library are helpers for these four.
 
@@ -2008,14 +2008,14 @@ blocks:
 :::{index} serial-ports library
 :::
 
-{img alt="image468.png" width="1.73264in"}`images/01-blocks-scripts-and-sprites/image468.png`
+{img alt="image468.png"}`images/01-blocks-scripts-and-sprites/image468.png`
 
 It is used to allow hardware developers to control devices such as robots
 that are connected to your computer via a serial port.
 
 The {index}`frequency distribution analysis library` has these blocks:
 
-{img alt="image469.png" width="4.02708in"}`images/01-blocks-scripts-and-sprites/image469.png`
+{img alt="image469.png"}`images/01-blocks-scripts-and-sprites/image469.png`
 
 This is a collection of tools for analyzing large data sets and plotting
 histogram s of how often some value is found in some
@@ -2032,7 +2032,7 @@ blocks:
 :::{index} sound manipulation library
 :::
 
-{img alt="image470.png" width="3.54167in"}`images/01-blocks-scripts-and-sprites/image470.png`
+{img alt="image470.png"}`images/01-blocks-scripts-and-sprites/image470.png`
 
 This library takes a sound,
 one that you record or one from our collection of sounds, and
@@ -2050,7 +2050,7 @@ The web services library has these blocks:
 :::{index} web services library
 :::
 
-{img alt="image471.png" width="3.41in"}`images/01-blocks-scripts-and-sprites/image471.png`
+{img alt="image471.png"}`images/01-blocks-scripts-and-sprites/image471.png`
 
 The first block is a generalization of the primitive
 {index}`\`url\` block<`url` block>`, allowing more control over the various
@@ -2067,14 +2067,14 @@ single: `key\:value\:` block
 
 The {index}`database library` contains these blocks:
 
-{img alt="image472.png" width="2.26in"}`images/01-blocks-scripts-and-sprites/image472.png`
+{img alt="image472.png"}`images/01-blocks-scripts-and-sprites/image472.png`
 
 It is used to keep data that persist from one Snap<em>!</em> session
 to the next, if you use the same browser and the same login.
 
 The world {index}`map library` has these blocks:
 
-{img alt="image473.png" width="2.44236in"}`images/01-blocks-scripts-and-sprites/image473.png`
+{img alt="image473.png"}`images/01-blocks-scripts-and-sprites/image473.png`
 
 Using any of the command blocks puts a map on the screen, in a layer in front of the stage’s
 background but behind the pen trails layer (which is in turn behind all
@@ -2097,9 +2097,9 @@ allows things like satellite pictures.
 
 The {index}`APL primitives library` contains these blocks:
 
-{img alt="image474.png" width="5.73in"}`images/01-blocks-scripts-and-sprites/image474.png`
+{img alt="image474.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image474.png`
 
-{img alt="image475.png" width="6.45in"}`images/01-blocks-scripts-and-sprites/image475.png`
+{img alt="image475.png"}`images/01-blocks-scripts-and-sprites/image475.png`
 
 For more information about APL, see @sec-apl-features).
 
@@ -2107,7 +2107,7 @@ The **list comprehension library** has one block, `zip`:
 :::{index} list comprehension library
 :::
 
-{img alt="image476.png" width="1.20in"}`images/01-blocks-scripts-and-sprites/image476.png`
+{img alt="image476.png"}`images/01-blocks-scripts-and-sprites/image476.png`
 
 Its first input is a function of two inputs. The two Any-type inputs are
 deep lists (lists of lists of…) interpreted as trees, and the function
@@ -2132,7 +2132,7 @@ don’t already know what these mean, find a tutorial online.
 :::{index} bitwise library
 :::
 
-{img alt="image477.png" width="0.89in"}`images/01-blocks-scripts-and-sprites/image477.png`
+{img alt="image477.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image477.png`
 
 The **MQTT library** supports the Message Queuing
 Telemetry Transport protocol, for connecting with IOT devices. See
@@ -2140,7 +2140,7 @@ Telemetry Transport protocol, for connecting with IOT devices. See
 :::{index} MQTT library, library; MQTTqq
 :::
 
-{img alt="image487.png" width="3.55in"}`images/01-blocks-scripts-and-sprites/image487.png`
+{img alt="image487.png" scale="0.9"}`images/01-blocks-scripts-and-sprites/image487.png`
 
 The **Signada library** allows you to control a
 microBit or similar device that works with the Signada MicroBlocks
@@ -2148,7 +2148,7 @@ project.
 :::{index} Signada library
 :::
 
-{img alt="image488.png" width="1.23in"}`images/01-blocks-scripts-and-sprites/image488.png`
+{img alt="image488.png" scale="0.85"}`images/01-blocks-scripts-and-sprites/image488.png`
 
 The **menus library** provides the ability to
 display hierarchical menus on the stage, using the ask block’s ability
@@ -2164,7 +2164,7 @@ TuneScope library
 :::
 
 ### Extensions Libraries
-{img alt="image486.png" width="3.39in"}`images/01-blocks-scripts-and-sprites/image486.png`
+{img alt="image486.png"}`images/01-blocks-scripts-and-sprites/image486.png`
 
 The **SciSnap<em>!</em> library** and the
 **TuneScope library** are too big to discuss here and are

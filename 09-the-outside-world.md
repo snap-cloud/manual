@@ -46,7 +46,7 @@ Web page is typically a very long text string, and so the primitive
 manageable form, namely, as a list of lines:
 
 <!-- TODO: Shrink an image like this in the PDF so more stuff fits on the previous page... -->
-{img alt="image871.png" width="6.52in"}`images/09-the-outside-world/image871.png`
+{img alt="image871.png"}`images/09-the-outside-world/image871.png`
 
 The second input to split is the character to be used to separate the
 text string into a list of lines, or one of a set of common cases (such
@@ -124,10 +124,10 @@ out the current date or time. Each call to
 this block reports one component of the date or time,
 so you will probably combine several calls, like this:
 
-{img alt="image872.png" width="5.31in"}`images/09-the-outside-world/image872.png`
+{img alt="image872.png" scale="1.15"}`images/09-the-outside-world/image872.png`
 
 for Americans, or like this:
 
-{img alt="image873.png" width="5.31in"}`images/09-the-outside-world/image873.png`
+{img alt="image873.png" scale="1.15"}`images/09-the-outside-world/image873.png`
 
 for Europeans.

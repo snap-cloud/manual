@@ -64,14 +64,21 @@ template:
   the kernel typesets headings from these templates; `titlesec`'s
   `\titleformat` / `\titlespacing` are ignored there, so it is no
   longer used.
-- `\includegraphics` is redefined to recognize the sentinel widths the
-  [`latex-shims`](../_support/plugins/latex-shims.mjs) MyST plugin
-  emits for inline images (`{inline ...}` role with `image-inline`,
-  `image-inline-tall`, `image-1-5x`, `image-2x`, `image-3x`, or
-  `image-4x` classes), and route them through `\snapinlineimgsize`,
-  which renders them at a height proportional to the surrounding
-  `\baselineskip` and raises them onto the text baseline. Plain
-  `\includegraphics` calls (block images) fall through unchanged.
+- `\includegraphics` is redefined so that image widths — computed by
+  the `image-sizing` plugin and passed on by
+  [`latex-shims`](../_support/plugins/latex-shims.mjs) as a fraction of
+  the 7.5in text block — are resolved against the page's text width
+  (not the local `\linewidth`), then limited to the space available
+  (grid columns, lists) and the page height. The limits are handed to
+  `\includegraphics` itself (`keepaspectratio`); the image is never put
+  in a save box, which would hide it from the tagging code. Images
+  inside `\snapinlineopen` / `\snapinlineclose` are set in the line with
+  a quarter of their height below the baseline; other images are
+  centred on a line of their own. Inline images with no computed width
+  (icons, legacy `image-Nx` classes) still use the sentinel widths,
+  which route them through `\snapinlineimgsize` at a height
+  proportional to `\baselineskip`. See
+  [docs/images.md](../docs/images.md).
 - `\kbd` macro renders a framed monospace key for `<kbd>` / `keyboard`
   nodes (also wired up by the latex-shims plugin).
 - `snapgrid` + `snapgriditem` environments render `:::{grid} N`

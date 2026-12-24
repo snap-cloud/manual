@@ -129,7 +129,7 @@ in other software.
 The "`Open…`" option shows a project open dialog box in
 which you can choose a project to open:
 
-{img alt="The Open Project Dialog in Snap!" width="2.89in"}`images/12-user-interface-elements/image995.png`
+{img alt="The Open Project Dialog in Snap!" scale="0.85"}`images/12-user-interface-elements/image995.png`
 
 In this dialog, the three large buttons at the left select a source of
 projects: "`Cloud`" means your Snap<em>!</em> account’s cloud
@@ -144,12 +144,12 @@ stage when it was saved) and its project notes at the right.
 The {index}`search bar` at the top can be used to find a project by name or text in the
 project notes. So in this example:
 
-{img alt="The open dialog showing a search filter for the text \"cre\"" width="2.72in"}`images/12-user-interface-elements/image996.png`
+{img alt="The open dialog showing a search filter for the text \"cre\"" scale="0.85"}`images/12-user-interface-elements/image996.png`
 
 I was looking for my {index}`ice cream` projects and typed “crea” in
 the search bar, then wondered why “ferris” matched. But then when I clicked on ferris I saw this:
 
-{img alt="Open dialog showing a project called \"ferris\" selected" width="2.72in"}`images/12-user-interface-elements/image997.png`
+{img alt="Open dialog showing a project called \"ferris\" selected" scale="0.85"}`images/12-user-interface-elements/image997.png`
 
 My search matched the word “re*crea*te” in the project notes.
 
@@ -196,7 +196,7 @@ be logged in to save to the cloud.)
 The "`Save as…`" menu option opens a dialog box in
 which you can specify where to save the project:
 
-{img alt="The \"Save as…\" dialog in Snap!" width="3.24in"}`images/12-user-interface-elements/image998.png`
+{img alt="The \"Save as…\" dialog in Snap!" scale="0.85"}`images/12-user-interface-elements/image998.png`
 
 This is much like the "`Open`" dialog, except for the horizontal text box at
 the top, into which you type a name for the project. You can also
@@ -274,7 +274,7 @@ are also removed.
 <!-- cut:, new in Snap<em>!</em> 7.0 -->
 The next group of options concern the *scenes* feature. A scene
 is a complete project, with its own stage, sprites, and code, but
-several can be merged into one project, using the {inline alt="switch to scene block" width="1.16667in"}`images/12-user-interface-elements/image999.png` block to bring another
+several can be merged into one project, using the {inline alt="switch to scene block" scale="0.85"}`images/12-user-interface-elements/image999.png` block to bring another
 scene onscreen. The "`Scenes…`" option presents a
 menu of all the scenes in your project, where the File menu was before
 you clicked it. The "`New scene`" option creates a
@@ -289,7 +289,7 @@ scene* rather than replacing the current project.)
 The "`Libraries…`" option presents a menu of
 useful, optional block libraries:
 
-{img alt="The libraries import dialog" width="3.04in"}`images/12-user-interface-elements/image992.png`
+{img alt="The libraries import dialog"}`images/12-user-interface-elements/image992.png`
 
 **The following sections of the libraries dialog are out of date. (8/1/2025)**
 
@@ -322,7 +322,7 @@ needs. The libraries are described in detail in Section I.H, @sec-libraries.
 
 The "`Costumes…`" option opens a browser into the costume library:
 
-{img alt="image1000.png" width="4.28in"}`images/12-user-interface-elements/image1000.png`
+{img alt="image1000.png" scale="1.15"}`images/12-user-interface-elements/image1000.png`
 
 You can import a single costume by clicking it and then clicking the
 Import button. Alternatively, you can import more than one costume by
@@ -334,7 +334,7 @@ If you have the stage selected in the sprite corral, rather than a
 sprite, the `Costumes…` option changes to a `Backgrounds…` option
 , with different choices in the browser:
 
-{img alt="image1001.png" width="4.28in"}`images/12-user-interface-elements/image1001.png`
+{img alt="image1001.png" scale="1.15"}`images/12-user-interface-elements/image1001.png`
 
 The costume and background
 libraries include both bitmap (go jagged if enlarged) and
@@ -345,7 +345,7 @@ vector image, but instead convert it to bitmap.
 The `Sounds…` option opens the third kind of media
 browser:
 
-{img alt="image1002.png" width="4.28in"}`images/12-user-interface-elements/image1002.png`
+{img alt="image1002.png" scale="1.15"}`images/12-user-interface-elements/image1002.png`
 
 The Play buttons can be used to preview the sounds.
 
@@ -450,7 +450,7 @@ practical. Note that a zoom of 2 is gigantic! Don’t even try 10.
 The `Fade blocks…` option opens a dialog in
 which you can change the appearance of blocks:
 
-{img alt="image1011.png" width="7.48in"}`images/12-user-interface-elements/image1011.png`
+{img alt="image1011.png"}`images/12-user-interface-elements/image1011.png`
 
 Mostly this is a propaganda aid to use on people who think that text
 languages are somehow better or more grown up than block languages, but
@@ -482,8 +482,8 @@ uses it.
 
 The `Extension blocks` option adds two blocks to the palette:
 
-{img alt="image1021.png" width="1.19in"}`images/12-user-interface-elements/image1021.png`
-{img alt="image1022.png" width="1.23in"}`images/12-user-interface-elements/image1022.png`
+{img alt="image1021.png"}`images/12-user-interface-elements/image1021.png`
+{img alt="image1022.png"}`images/12-user-interface-elements/image1022.png`
 
 These blocks provide assorted capabilities to official libraries that
 were formerly implemented with the `JavaScript function` block. This
@@ -494,7 +494,7 @@ extensions option. Details are subject to change.
 slots; if you click in such a slot, a slider appears that you can
 control with the mouse:
 
-{img alt="image1024.png" width="1.64in"}`images/12-user-interface-elements/image1024.png`
+{img alt="image1024.png" scale="0.85"}`images/12-user-interface-elements/image1024.png`
 
 The range of the slider will be from 25 less than the input’s current
 value to 25 more than the current value. If you want to make a bigger
@@ -616,7 +616,7 @@ language. The feature doesn’t know about any particular other language;
 instead, you can provide a translation for each primitive block using
 these special blocks:
 
-{img alt="image1025.png" width="3.12in"}`images/12-user-interface-elements/image1025.png`
+{img alt="image1025.png" scale="0.9"}`images/12-user-interface-elements/image1025.png`
 
 Using these primitive blocks, you can build a block library to translate
 into any programming language. Watch for such libraries to be added to
@@ -627,7 +627,7 @@ provide translations for blocks.
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image1028.png" width="1.38in"}`images/12-user-interface-elements/image1028.png`
+{img alt="image1028.png"}`images/12-user-interface-elements/image1028.png`
 :::
 :::{grid-item}
 {img alt="image1027.png" class="image-4x" width="2.20972in"}`images/12-user-interface-elements/image1027.png`
@@ -789,7 +789,7 @@ this menu:
 
 The `help…` option displays a box with documentation about the block. Here’s an example:
 
-{img alt="image1053.png" width="3.32in"}`images/12-user-interface-elements/image1053.png`
+{img alt="image1053.png" scale="0.85"}`images/12-user-interface-elements/image1053.png`
 
 If you control-click/right-click a *custom* (user-defined) block in the
 palette, you see this menu:
@@ -800,7 +800,7 @@ The `help…` option for a custom block displays the comment, if any, attached t
 block in the Block Editor. Here is an example of a block with a comment
 and its help display:
 
-{img alt="image1054.png" width="6.76in"}`images/12-user-interface-elements/image1054.png`
+{img alt="image1054.png" scale="0.85"}`images/12-user-interface-elements/image1054.png`
 
 If the help text includes a URL, it is clickable and will open the page
 in a new tab.
@@ -846,20 +846,20 @@ as well as primitive) should be hidden. (Within that dialog box, the
 context menu of the background allows you to check or uncheck all the
 boxes at once.)
 
-{img alt="image1059.png" width="1.60in"}`images/12-user-interface-elements/image1059.png`
+{img alt="image1059.png"}`images/12-user-interface-elements/image1059.png`
 
 The `make a category…` option, which is
 intended mainly for authors of snap extensions, lets you add custom
 *categories* to the palette. It opens a small dialog window in which you
 specify a name *and a color* for the new category:
 
-{img alt="image1061.png" width="1.53in"}`images/12-user-interface-elements/image1061.png`
+{img alt="image1061.png"}`images/12-user-interface-elements/image1061.png`
 
 Pick a dark color, because it will be lightened for zebra coloring when users
 nest blocks of the same category. Custom categories are shown below the
 built-in categories in the category selector:
 
-{img alt="image1060.png" width="1.43in"}`images/12-user-interface-elements/image1060.png`
+{img alt="image1060.png"}`images/12-user-interface-elements/image1060.png`
 
 This example comes {index}`from Eckart<single: Eckart, from>` Modrow’s SciSnap<em>!</em>
 library. Note that the custom category list has its own
@@ -887,7 +887,7 @@ rightward to increase the width of the palette area. This is useful if
 you write custom blocks with very long names. You can’t reduce the width
 of the palette below its standard value.
 
-{img alt="image1063.png" width="1.42in"}`images/12-user-interface-elements/image1063.png`
+{img alt="image1063.png" scale="1.15"}`images/12-user-interface-elements/image1063.png`
 
 :::{index} current sprite
 thumbnail
@@ -1016,7 +1016,7 @@ Control-click/right-clicking a primitive block within a script
 shows a menu like this one:
 
 command block:
-{img alt="image1070.png" width="0.63in"}`images/12-user-interface-elements/image1070.png`
+{img alt="image1070.png" scale="0.85"}`images/12-user-interface-elements/image1070.png`
 
 
 reporter block:
@@ -1032,7 +1032,7 @@ When present, it allows the block to be replaced by another, similar
 block, keeping the input expressions in place. For example, here’s what
 happens when you choose `relabel…` for an arithmetic operator:
 
-{img alt="image1071.png" width="1.53in"}`images/12-user-interface-elements/image1071.png`
+{img alt="image1071.png" scale="1.15"}`images/12-user-interface-elements/image1071.png`
 
 Note that the inputs to the existing – block are displayed in the menu
 of alternatives also. Click a block in the menu to choose it, or click
@@ -1043,7 +1043,7 @@ feature to access them.
 Not every reporter has a compile option; it
 exists only for the higher order functions. When selected, a lightning
 bolt appears before the block name:
-{inline alt="image1072.png" width="1.40278in"}`images/12-user-interface-elements/image1072.png`
+{inline alt="image1072.png"}`images/12-user-interface-elements/image1072.png`
 and Snap<em>!</em> tries
 to compile the function inside the ring to JavaScript, so it runs at
 primitive speed. This works only for simple functions (but the higher
@@ -1115,7 +1115,7 @@ Clicking a *custom* block in
 a script gives a similar but different
 menu:
 
-{img alt="image1073.png" width="0.97in"}`images/12-user-interface-elements/image1073.png`
+{img alt="image1073.png" scale="0.85"}`images/12-user-interface-elements/image1073.png`
 
 The `relabel…` option for custom blocks shows a
 menu of other same-shape custom blocks with the same inputs. At present
@@ -1181,7 +1181,7 @@ expand one of them when you want to read it in full.
 If you drag a comment over a block in a script, the comment will be
 attached to the block with a yellow line:
 
-{img alt="image1081.png" width="3.33in"}`images/12-user-interface-elements/image1081.png`
+{img alt="image1081.png" scale="1.15"}`images/12-user-interface-elements/image1081.png`
 
 Comments have their own context menu, with obvious meanings:
 
@@ -1239,7 +1239,7 @@ Snap<em>!</em> permission to use the camera, and maybe only if you opened
 Snap<em>!</em> in secure (HTTPS) mode, and then only if your
 browser loves you.
 
-{img alt="image1085.png" width="3.57in"}`images/12-user-interface-elements/image1085.png`
+{img alt="image1085.png" scale="0.85"}`images/12-user-interface-elements/image1085.png`
 *Brian’s bedroom when he’s staying at Paul’s house.*
 
 Control-clicking/right-clicking on the turtle picture gives this menu:
@@ -1291,7 +1291,7 @@ If you drag a *smart picture* of a script into the Costumes tab, its
 icon will display the text “\</\>” in the corner to remind you that it
 includes code:
 
-{img alt="image1088.png" width="3.13in"}`images/12-user-interface-elements/image1088.png`
+{img alt="image1088.png"}`images/12-user-interface-elements/image1088.png`
 
 Its right-click menu will have an extra get blocks option that switches to the Scripts tab with the script ready to
 be dropped there.
@@ -1315,7 +1315,7 @@ edge color
 
 Here is a picture of a Paint Editor window:
 
-{img alt="The Paint Editor showing an Alonzo costume" width="3.94in"}`images/12-user-interface-elements/image1094.png`
+{img alt="The Paint Editor showing an Alonzo costume" scale="0.85"}`images/12-user-interface-elements/image1094.png`
 
 If you’ve used any painting program, most of this will be familiar to
 you. Currently, costumes you import can be edited only if they are in a
@@ -1388,7 +1388,7 @@ shape up (frontward) or down (rearward) relative to other shapes. There
 is a selection tool {inline alt="image1096.png" width="0.21528in"}`images/12-user-interface-elements/image1096.png`  to drag out a rectangular area and select all the
 shapes within that area.
 
-{img alt="image1095.png" width="3.84in"}`images/12-user-interface-elements/image1095.png`
+{img alt="image1095.png" scale="0.85"}`images/12-user-interface-elements/image1095.png`
 
 
 :::{index} controls in the Sounds tab
@@ -1404,7 +1404,7 @@ rename, delete, and export options, and it has a clickable button
 labeled Play or Stop as appropriate. There is a sound *recorder,* which
 appears if you click the red record button ({inline alt="image1099.png" width="0.35in"}`images/12-user-interface-elements/image1099.png` ):
 
-{img alt="image1100.png" width="2.33in"}`images/12-user-interface-elements/image1100.png`
+{img alt="image1100.png"}`images/12-user-interface-elements/image1100.png`
 
 The first, round button starts recording. The second, square button stops
 recording. The third, triangular button plays back a recorded sound. If
@@ -1444,7 +1444,7 @@ top of the scripting area.
 When the script editor is running, its position is represented by a
 blinking white bar:
 
-{img alt="image1101.png" width="2.21in"}`images/12-user-interface-elements/image1101.png`
+{img alt="image1101.png"}`images/12-user-interface-elements/image1101.png`
 
 To leave the keyboard editor, type the escape key, or just click on the background of the scripting area.
 
@@ -1473,7 +1473,7 @@ move up or down to another command block, respectively.) Here is a
 sequence of pictures showing the results of repeated right arrow keys
 starting from the position shown above:
 
-{img alt="image1101.png" width="2.21in"}`images/12-user-interface-elements/image1101.png`
+{img alt="image1101.png"}`images/12-user-interface-elements/image1101.png`
 
 You can rearrange scripts within the scripting area from the keyboard.
 Typing shift-arrow keys
@@ -1549,14 +1549,14 @@ without inserting the block. (When not in the keyboard editor, instead
 of navigating with the arrow keys, you drag the block you want into the
 script, as you would from any other palette.)
 
-{img alt="image1110.png" width="1.53in"}`images/12-user-interface-elements/image1110.png`
+{img alt="image1110.png" scale="0.85"}`images/12-user-interface-elements/image1110.png`
 
  If you type an arithmetic
 operator (+-\*/) or comparison operator (\<=\>) into the block search
 text box, you can type an arbitrarily complicated expression, and a
 collection of arithmetic operator blocks will be constructed to match:
 
-{img alt="image1111.png" width="2.83in"}`images/12-user-interface-elements/image1111.png`
+{img alt="image1111.png"}`images/12-user-interface-elements/image1111.png`
 
 As the example shows, you can also use parentheses for grouping, and
 non-numeric operands are treated as variables or primitive functions. (A
@@ -1676,7 +1676,7 @@ Right-clicking on a variable watcher shows this menu:
 The first section of the menu lets you choose one of three
 visualizations of the watcher:
 
-{img alt="image1117.png" width="2.32in"}`images/12-user-interface-elements/image1117.png`
+{img alt="image1117.png"}`images/12-user-interface-elements/image1117.png`
 
 The first (normal) visualization is for debugging.
 The second (large) is for displaying information to

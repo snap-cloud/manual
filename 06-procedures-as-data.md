@@ -4,7 +4,7 @@
 (sec-ch06)=
 # 6. Procedures as Data
 
-{img alt="Definition of `my for` block and the block created." width="7.07in"}`images/05-typed-inputs/image695.png`
+{img alt="Definition of `my for` block and the block created."}`images/05-typed-inputs/image695.png`
 
 :::{index} call block
 first class procedures
@@ -19,7 +19,7 @@ In the {index}`for block` example above, the input named <var>action</var> has b
 does the block actually tell Snap<em>!</em> to carry out the commands inside
 the C-slot? Here is a simple version of the block script:
 
-{img alt="image692.png" width="3.67in"}`images/06-procedures-as-data/image692.png`
+{img alt="image692.png"}`images/06-procedures-as-data/image692.png`
 
 This is simplified because it assumes, without checking, that the ending
 value is greater than the starting value; if not, the block should
@@ -29,7 +29,7 @@ the variable by −1 for each repetition instead of by 1.
 The important part of this script is the `run` block near
 the end. This is a Snap<em>!</em> built-in command block that takes a
 Command-type value (a script) as its input, and carries out its
-instructions. (In this example, the value of the input {inline alt="image693.png" width="0.5in"}`images/06-procedures-as-data/image693.png` is the script
+instructions. (In this example, the value of the input {inline alt="image693.png"}`images/06-procedures-as-data/image693.png` is the script
 that the user puts in the C-slot of the `my for` block.) There is a
 similar `call` reporter block for invoking a Reporter or Predicate block.
 The `call` and `run` blocks are at the heart of
@@ -41,7 +41,7 @@ program.
 Here’s another example, this time using a Reporter-type input in a `map`
 block (see @sec-map):
 
-{img alt="image743.png" width="0.97in"}`images/06-procedures-as-data/image743.png`
+{img alt="image743.png" scale="0.85"}`images/06-procedures-as-data/image743.png`
 
 Here we are calling the Reporter `multiply by (10)` three times, once with
 each item of the given list as its input, and collecting the results as
@@ -66,7 +66,7 @@ The `call` block (like the `run` block) has a right arrowhead at the end;
 clicking on it adds the phrase "`with inputs`" and then a slot into which
 an input can be inserted:
 
-{img alt="image698.png" width="1.81in"}`images/06-procedures-as-data/image698.png`
+{img alt="image698.png"}`images/06-procedures-as-data/image698.png`
 
 If the left arrowhead is used to remove the last input slot, the "`with inputs`" disappears also. The right arrowhead can be
 clicked as many times as needed for the number of inputs required by the
@@ -78,7 +78,7 @@ same as the number of empty input slots, then the empty slots are filled from le
 given input values. If `call` is given exactly one input, then *every*
 empty input slot of the called block is filled with the same value:
 
-{inline alt="image699.png" class="image-4x" width="2.72917in"}`images/06-procedures-as-data/image699.png`
+{inline alt="image699.png"}`images/06-procedures-as-data/image699.png`
 
 If the number of inputs provided is neither one nor the number of empty
 slots, then there is no automatic filling of empty slots. (Instead you
@@ -93,7 +93,7 @@ input. If you want to use a block itself in a non-Reporter-type (e.g.,
 Any-type) input slot, you can enclose it explicitly in a ring, found at
 the top of the {span .mono}`Operators` palette.
 
-{img alt="image744.png" width="1.08in"}`images/06-procedures-as-data/image744.png`
+{img alt="image744.png" scale="0.85"}`images/06-procedures-as-data/image744.png`
 
 As a shortcut, if you right-click or control-click on a block (such as
 the `( ) + ( ) ` block in this example), one of the choices in the menu that
@@ -165,7 +165,7 @@ just don’t usually think about it in those terms! We could write the
 repeat block as a custom block this way, if Snap<em>!</em>
 didn’t already have one:
 
-{img alt="image708.png" width="2.38in"}`images/06-procedures-as-data/image708.png`
+{img alt="image708.png"}`images/06-procedures-as-data/image708.png`
 
 The lambda ("`λ`") next to <var>action</var> in the prototype indicates that this is a
 C-shaped block, and that the script enclosed by
@@ -175,7 +175,7 @@ understand that its value is a script.
 
 To declare an input to be {span .mono}`Procedure-type`, open the input name dialog as usual, and click on the arrowhead:
 
-{img alt="image509.png" width="2.58in"}`images/06-procedures-as-data/image509.png`
+{img alt="image509.png"}`images/06-procedures-as-data/image509.png`
 
 Then, in the long dialog, choose the appropriate Procedure type. The
 third row of input types has a ring in the shape of each block type
@@ -191,7 +191,7 @@ block, it turns into an inline slot, as in the `repeater` block’s
 recursive call above. (Other built-in Reporters can’t report scripts, so
 they aren’t accepted in a C-shaped slot.)
 
- {img alt="image709.png" width="3.65in"}`images/06-procedures-as-data/image709.png`
+ {img alt="image709.png" scale="0.85"}`images/06-procedures-as-data/image709.png`
 
 
 Why would you ever choose an inline Command slot rather than a C shape?
@@ -200,7 +200,7 @@ case I can think of is something like the C /C++/Java `for` loop, which
 actually has *three* command script inputs (and one predicate input),
 only one of which is the “featured” loop body:
 
-{img alt="image710.png" width="2.11in"}`images/06-procedures-as-data/image710.png`
+{img alt="image710.png"}`images/06-procedures-as-data/image710.png`
 
 Okay, now that we have procedures as inputs to our blocks, how do we use
 them? We use the blocks `run` (for commands) and `call`
@@ -219,12 +219,12 @@ possible meanings:
 of inputs provided, then Snap<em>!</em> fills the empty slots from left to
 right:
 
-{img alt="image711.png" width="3.45in"}`images/06-procedures-as-data/image711.png`
+{img alt="image711.png"}`images/06-procedures-as-data/image711.png`
 
 2. If exactly one input is provided, Snap<em>!</em> will fill any number of
 empty slots with it:
 
-{img alt="image712.png" width="2.80in"}`images/06-procedures-as-data/image712.png`
+{img alt="image712.png"}`images/06-procedures-as-data/image712.png`
 
 3. Otherwise, Snap<em>!</em> won’t fill any slots, because the user’s
 intention is unclear.
@@ -258,7 +258,7 @@ drop that input list *onto the arrowheads* that indicate a
 variable-input slot, rather than onto the
 input slot:
 
-{img alt="image715.png" width="2.28in"}`images/06-procedures-as-data/image715.png`
+{img alt="image715.png"}`images/06-procedures-as-data/image715.png`
 
 
 Note that the halo you see while dragging onto the
@@ -272,7 +272,7 @@ numbers, each individual item is a number, just what `sizes` wants. This
 block will take any number of numbers as inputs, and will make the
 sprite grow and shrink accordingly:
 
-{img alt="image716.png" width="6.81in"}`images/06-procedures-as-data/image716.png`
+{img alt="image716.png"}`images/06-procedures-as-data/image716.png`
 
 The user of this block calls it with any number of *individual numbers* as
 inputs. But inside the definition of the block, all of those numbers
@@ -282,7 +282,7 @@ it processes the ﬁrst input (`item (1) of ( )`the list), then it wants to make
 a recursive call with all but the ﬁrst number (`all but first of ( )`). But `sizes` doesn’t take a
 list as input; it takes numbers as inputs! So this would be wrong:
 
-{img alt="image722.png" width="2.96in"}`images/06-procedures-as-data/image722.png`
+{img alt="image722.png"}`images/06-procedures-as-data/image722.png`
 
 :::{index} name, input
 `#1`
@@ -303,7 +303,7 @@ arrowhead at the right. Clicking the arrowhead allows you to give the
 inputs to a block or script explicit names, instead
 of using empty input slots as we’ve done until now.
 
-{img alt="image730.png" width="4.32292in"}`images/06-procedures-as-data/image730.png`
+{img alt="image730.png"}`images/06-procedures-as-data/image730.png`
 
 The names <var>\#1</var>, <var>\#2</var>, etc. are provided by default, but you
 can change a name by clicking on its orange oval in the "`input names`"
@@ -317,7 +317,7 @@ example using explicit names to control which input goes where inside
 the `ring`:
 
 
-{img alt="image731.png" width="4.32in"}`images/06-procedures-as-data/image731.png`
+{img alt="image731.png"}`images/06-procedures-as-data/image731.png`
 
 Here we just want to put one of the inputs into two different slots. If
 we left all three slots empty, Snap<em>!</em> would not fill any of them,
@@ -326,9 +326,9 @@ empty slots (3).
 
 Here is a more realistic, much more advanced example:
 
-{img alt="image733.png" width="4.34722in"}`images/06-procedures-as-data/image733.png`
+{img alt="image733.png"}`images/06-procedures-as-data/image733.png`
 
-{img alt="image732.png" width="4.68in"}`images/06-procedures-as-data/image732.png`
+{img alt="image732.png"}`images/06-procedures-as-data/image732.png`
 
 This is the definition of a block that takes any number of lists, and
 reports the list of all possible combinations of one item from each
@@ -359,7 +359,7 @@ an example of a situation in which a procedure must be explicitly marked
 as data by pulling a `ring` from the {span .mono}`Operators` palette and putting the
 procedure (block or script) inside it:
 
-{img alt="image734.png" width="5.19in"}`images/06-procedures-as-data/image734.png`
+{img alt="image734.png"}`images/06-procedures-as-data/image734.png`
 
 Here, we are making a list of procedures.
 But the `list` block accepts inputs of any type, so its input slots are
@@ -373,7 +373,7 @@ are `set ( ) to ( )` (to set the value of a variable to a procedure), `say ( )`a
 (to display a procedure to the user), and `report ( )`(for a reporter that
 reports a procedure):
 
-{img alt="image735.png" width="3.83in"}`images/06-procedures-as-data/image735.png`
+{img alt="image735.png"}`images/06-procedures-as-data/image735.png`
 
 :::{index} `if else` block
 factorial
@@ -397,19 +397,19 @@ write our own:
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image736.png" width="2.50in"}`images/06-procedures-as-data/image736.png`
+{img alt="image736.png"}`images/06-procedures-as-data/image736.png`
 
-{img alt="image739.png" width="3.82in"}`images/06-procedures-as-data/image739.png`
+{img alt="image739.png" scale="0.9"}`images/06-procedures-as-data/image739.png`
 :::
 :::{grid-item}
-{img alt="image737.png" width="2.40in"}`images/06-procedures-as-data/image737.png`
+{img alt="image737.png"}`images/06-procedures-as-data/image737.png`
 :::
 ::::
 
 Our block works for these simple examples, but if we try to use it in writing a
 {index}`recursive operator`, it’ll fail:
 
-{img alt="image738.png" width="4.29in"}`images/06-procedures-as-data/image738.png`
+{img alt="image738.png" scale="0.9"}`images/06-procedures-as-data/image738.png`
 
 The problem is that when any block is called, all of its inputs are
 computed (evaluated) before the block itself runs. The block itself
@@ -427,13 +427,13 @@ themselves, rather than their values, become the inputs:
 
 ::::{grid} 3
 :::{grid-item}
-{img alt="image740.png" width="1.11in"}`images/06-procedures-as-data/image740.png`
+{img alt="image740.png"}`images/06-procedures-as-data/image740.png`
 :::
 :::{grid-item}
-{img alt="image742.png" width="2.62in"}`images/06-procedures-as-data/image742.png`
+{img alt="image742.png"}`images/06-procedures-as-data/image742.png`
 :::
 :::{grid-item}
-{img alt="image741.png" width="4.52in"}`images/06-procedures-as-data/image741.png`
+{img alt="image741.png"}`images/06-procedures-as-data/image741.png`
 :::
 ::::
 

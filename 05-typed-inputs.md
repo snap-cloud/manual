@@ -33,11 +33,11 @@ Number type
 
 In the {index}`Block Editor` input name dialog, there is a right-facing arrowhead after the "`Input name`" option:
 
-{img alt="image692.png" width="3.67in"}`images/05-typed-inputs/image692.png`
+{img alt="image692.png"}`images/05-typed-inputs/image692.png`
 
 Clicking that arrowhead opens the “long” input name dialog:
 
-{img alt="image657.png" width="5.17in"}`images/05-typed-inputs/image657.png`
+{img alt="image657.png"}`images/05-typed-inputs/image657.png`
 
 There are twelve input type shapes, plus three mutually exclusive modifiers,
 listed in addition to the basic choice between title text and
@@ -53,7 +53,7 @@ each row of types is a category, and parts of each column form a
 category. Understanding the arrangement will make it a little easier to
 find the type you want.
 
-{img alt="image659.png" width="6.82in"}`images/05-typed-inputs/image659.png`
+{img alt="image659.png" scale="0.85"}`images/05-typed-inputs/image659.png`
 
 The second row of input types
 contains the ones found in Scratch: {span .mono}`Number`, {span .mono}`Any`, and {span .mono}`Boolean`. (The
@@ -111,7 +111,7 @@ this isn’t quite right for the C-shaped command input type, since
 commands don’t report values. But you’ll see
 later that it’s true in spirit.)
 
-{img alt="image660.png" width="3.65in"}`images/05-typed-inputs/image660.png`
+{img alt="image660.png" scale="0.85"}`images/05-typed-inputs/image660.png`
 
 :::{index} pulldown input
 read-only pulldown input
@@ -126,11 +126,11 @@ Certain primitive blocks have *pulldown* inputs,
 either *read-only*, like the input
 to the <code>is ( ) touching</code> block:
 
-{img alt="image661.png" width="1.68in"}`images/05-typed-inputs/image661.png`
+{img alt="image661.png" scale="0.85"}`images/05-typed-inputs/image661.png`
 
 (indicated by the input slot being the same (cyan, in this case) color as the body of the block), or *writeable*, like the input to the <code>point in direction ( )</code> block:
 
-{img alt="image662.png" width="1.90in"}`images/05-typed-inputs/image662.png`
+{img alt="image662.png" scale="0.85"}`images/05-typed-inputs/image662.png`
 
 (indicated by the white input slot), which means that the user can type
 in an arbitrary input instead of using the pulldown menu.
@@ -147,7 +147,7 @@ Click
 the "`read-only`" checkbox if you want a read-only pulldown input. Then from
 the same menu, choose "`options…`" to get this dialog box:
 
-{img alt="image664.png" width="3.08in"}`images/05-typed-inputs/image664.png`
+{img alt="image664.png"}`images/05-typed-inputs/image664.png`
 
 Each line in the text box represents one menu item. If the line does not
 contain any of the characters "`=`", "`~`", or "`{}`" then the text is both what’s shown in
@@ -172,7 +172,7 @@ hovering the mouse over it displays the submenu next to the original
 menu. A line containing a close brace "`}`" ends the submenu; nothing else
 should be on that line. Submenus may be nested to arbitrary depth.
 
-{img alt="image693.png" width="0.50in"}`images/05-typed-inputs/image693.png`
+{img alt="image693.png"}`images/05-typed-inputs/image693.png`
 
 Alternatively, instead of giving a menu listing as described above, you
 can put a `JavaScript function` that returns the desired menu in the
@@ -191,9 +191,9 @@ If the input type is something other than text, then clicking the {inline alt="i
 
 {img alt="image669.png" width="0.60in"}`images/05-typed-inputs/image669.png`
 
-As an example, we want to make this block: {inline alt="image671.png" class="image-inline" width="0.60417in"}`images/05-typed-inputs/image671.png`  The second input must be a read-only object menu:
+As an example, we want to make this block: {inline alt="image671.png" class="image-inline"}`images/05-typed-inputs/image671.png`  The second input must be a read-only object menu:
 
-{inline alt="image694.png" class="image-4x" width="0.60417in"}`images/05-typed-inputs/image694.png`
+{inline alt="image694.png"}`images/05-typed-inputs/image694.png`
 
 :::{index} arrowheads
 ellipsis
@@ -217,9 +217,9 @@ slot in the palette, like the “10” in the <code>move (10) steps block</code>
 prototype block at the top of the script in the Block editor, an an input with
 name “size” and default value 10 looks like this:
 
-{img alt="image678.png" width="1.64in"}`images/05-typed-inputs/image678.png`
+{img alt="image678.png"}`images/05-typed-inputs/image678.png`
 
-{img alt="image679.png" width="1.76in"}`images/05-typed-inputs/image679.png`
+{img alt="image679.png" scale="1.15"}`images/05-typed-inputs/image679.png`
 
 The "`Multiple inputs`" option:
 The <code>list</code> block introduced earlier accepts any number of inputs to
@@ -244,7 +244,7 @@ than as an input slot. Here’s an example; the uparrow (**↑**)
 in the prototype indicates this kind of internal variable name:
 
 <!-- Referred to at the top of chapter 6. -->
-{img alt="Definition of `my for` block and the block created." width="7.07in"}`images/05-typed-inputs/image695.png`
+{img alt="Definition of `my for` block and the block created."}`images/05-typed-inputs/image695.png`
 
 The variable <var>i</var> (in the block on the right above) can be dragged from the
 {index}`for block` into the blocks used in its C-shaped command
@@ -283,13 +283,13 @@ new line character
 
 ### Title Text and Symbols
 
-Some primitive blocks have symbols as part of the block name: {inline alt="image687.png" class="image-inline" width="1.21875in"}`images/05-typed-inputs/image687.png`
+Some primitive blocks have symbols as part of the block name: {inline alt="image687.png" class="image-inline" scale="0.85"}`images/05-typed-inputs/image687.png`
 Custom blocks can use symbols too. In the Block Editor, click the plus sign in
 the prototype at the point where you want to insert the symbol. Then
 click the "`title text`" picture below the text box that’s expecting an
 input slot name. The dialog will then change to look like this:
 
-{img alt="image689.png" width="2.03in"}`images/05-typed-inputs/image689.png`
+{img alt="image689.png" scale="0.85"}`images/05-typed-inputs/image689.png`
 
 The important part to notice is the arrowhead that has appeared at the right
 end of the text box. Click it to see the menu shown here at the left.
@@ -300,13 +300,13 @@ icons.
 
 But I’d like the arrow symbol bigger, and yellow, so I edit its name:
 
-{img alt="image690.png" width="2.03in"}`images/05-typed-inputs/image690.png`
+{img alt="image690.png"}`images/05-typed-inputs/image690.png`
 
 This makes the symbol `1.5` times as big as the letters in the block text, using a color with
 red-green-blue values of `255-255-150` (each between 0 and 255). Here’s
 the result:
 
-{img alt="image691.png" width="1.20in"}`images/05-typed-inputs/image691.png`
+{img alt="image691.png"}`images/05-typed-inputs/image691.png`
 
 The size and color controls can also be used with text: <code>$foo-8-255-120-0</code>
 will make a huge orange <code>foo</code>.

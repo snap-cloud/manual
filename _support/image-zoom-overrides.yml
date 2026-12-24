@@ -1,0 +1,17 @@
+# Manual corrections to the zoom estimates in image-sizes.json.
+#
+#   path/from/repo/root.png: <zoom>   capture zoom (block label font px / 10)
+#   path/from/repo/root.png: none     no block text; don't auto-size
+#
+# `*` matches within a path segment, `**` across segments. Exact paths
+# win over patterns. See docs/images.md.
+
+# Block palette pictures for the reference pages are all exported at 3x.
+blocks/images/block_*.png: 3
+
+# Zoomed-in crops and menus where the estimate latched onto the wrong text.
+images/01-blocks-scripts-and-sprites/image150.png: 3
+images/01-blocks-scripts-and-sprites/image306.png: 3.8
+images/01-blocks-scripts-and-sprites/image411.png: 2.6
+images/07-object-oriented-programming-with-sprites/image766.png: 4.2
+images/10-continuations/image884.png: 1.2

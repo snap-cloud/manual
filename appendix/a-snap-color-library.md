@@ -14,7 +14,7 @@ provides several tools for manipulating color. Although its main purpose
 is controlling a sprite’s pen color, it also establishes colors as a
 first class data type:
 
-{img alt="image401.png" width="7.28in"}`images/a-snap-color-library/image401.png`
+{img alt="image401.png"}`images/a-snap-color-library/image401.png`
 
 For people who just want colors in their projects without having to be color experts, we
 provide two simple mechanisms: a *color number*
@@ -22,12 +22,12 @@ scale with a broad range of continuous color variation and a set of 100
 *crayons* organized by color family (ten reds, ten oranges, etc.) The
 crayons include the block colors:
 
-{img alt="image1135.png" width="3.13in"}`images/a-snap-color-library/image1135.png`
+{img alt="image1135.png"}`images/a-snap-color-library/image1135.png`
 
 
 For experts, we provide color selection by RGB, HSL, HSV, X11/W3C names, and variants on those scales.
 
-{img alt="image1136.png" width="7.17in"}`images/a-snap-color-library/image1136.png`
+{img alt="image1136.png"}`images/a-snap-color-library/image1136.png`
 
 :::{index} RGB
 CMY
@@ -120,9 +120,9 @@ really old-fashioned photo” and so you’d find sepia {inline alt="image1144.p
 crayon number 33. You don’t have to memorize the numbers! You can find
 them in a menu with a submenu for each family.
 
-{img alt="image1140.png" width="5.79306in"}`images/a-snap-color-library/image1140.png`
+{img alt="image1140.png"}`images/a-snap-color-library/image1140.png`
 
-Or, if you know the crayon name, just {inline alt="image1147.png" width="2.15972in"}`images/a-snap-color-library/image1147.png`.
+Or, if you know the crayon name, just {inline alt="image1147.png"}`images/a-snap-color-library/image1147.png`.
 
 The crayon numbers are chosen so that skipping by 10 gives a sensible box of ten crayons:
 
@@ -139,7 +139,7 @@ for each family. {index}`Color numbers` range from 0 to 99,
 like crayon numbers, but you can use fractional numbers to get as tiny a
 step as you like:
 
-{img alt="image1141.png" width="6.00in"}`images/a-snap-color-library/image1141.png`
+{img alt="image1141.png"}`images/a-snap-color-library/image1141.png`
 
 (“As tiny as you like” isn’t *quite* true because in the end, your color
 has to be rounded to integer RGB values for display.)
@@ -162,7 +162,7 @@ data type.
 There are three library blocks specifically about controlling the pen.
 They have the same names as three of the primitive Pen blocks:
 
-{img alt="image1156.png" width="6.25in"}`images/a-snap-color-library/image1156.png`
+{img alt="image1156.png"}`images/a-snap-color-library/image1156.png`
 
 The first (Pen block-colored) input slot is used to select which color
 scale you want to use. (These blocks also allow reading or setting two
@@ -171,7 +171,7 @@ transparency.) The {index}`pen reporter` requires no other
 inputs; it reports the state of the pen in whatever dimension you
 choose.
 
-{img alt="image1157.png" width="5.79306in"}`images/a-snap-color-library/image1157.png`
+{img alt="image1157.png"}`images/a-snap-color-library/image1157.png`
 
 As the last example shows, you can’t ask for the pen color in a scale
 incompatible with how you set it, unless the block can deduce what you
@@ -186,7 +186,7 @@ The set pen block changes the pen color to the
 value(s) you specify. The meaning of the white input slots depends on
 which attribute of the pen you’re setting:
 
-{img alt="image1158.png" width="6.07in"}`images/a-snap-color-library/image1158.png`
+{img alt="image1158.png"}`images/a-snap-color-library/image1158.png`
 
 In the last example, the number 37 sets the *transparency,* on the scale
 0=opaque, 100=invisible. (All color attributes are on a 0–100 scale
@@ -197,7 +197,7 @@ scales.
 The library also includes two constructors and a selector for colors as
 a data type:
 
-{img alt="image1159.png" width="6.07in"}`images/a-snap-color-library/image1159.png`
+{img alt="image1159.png"}`images/a-snap-color-library/image1159.png`
 
 The latter two
 are inverses of each other, translating between colors and their
@@ -213,12 +213,12 @@ small subset of the millions of colors your computer can generate.) If
 you have a color and want another color that’s the same except for one
 number, as in the Red example, you can use this block:
 
-{img alt="image402.png" width="7.28in"}`images/a-snap-color-library/image402.png`
+{img alt="image402.png"}`images/a-snap-color-library/image402.png`
 
 Finally, the library includes the {index}`mix block` and a
 helper:
 
-{img alt="image1160.png" width="5.79306in"}`images/a-snap-color-library/image1160.png`
+{img alt="image1160.png"}`images/a-snap-color-library/image1160.png`
 
 We’ll have more to say about these after a detour through color theory.
 
@@ -302,7 +302,7 @@ color numbers by 5
 
 color numbers by 10
 
-{img alt="image1197.png" width="0.23611in"}`images/a-snap-color-library/image1197.png`
+{img alt="image1197.png"}`images/a-snap-color-library/image1197.png`
 
 This chart shows how the {index}`color scales` discussed so
 far are related. Note that all scales range from 0 to 100; the fair hues
@@ -518,7 +518,7 @@ then *all three* values must be reduced by half, so the result is (255,
 128, 0), which is orange. (Half of 255 is 127.5, but each RGB value must
 be an integer.)
 
-{img alt="image1207.png" width="4.35in"}`images/a-snap-color-library/image1207.png`
+{img alt="image1207.png" scale="0.85"}`images/a-snap-color-library/image1207.png`
 
 A different kind of color mixing based on light is done when different
 colored transparent plastic sheets are held in front of a white light,
@@ -531,7 +531,7 @@ But there isn’t any green light for the yellow filter to pass; it was
 filtered out by the red filter. Each filter can only remove light, not
 add light, so this is called *subtractive* mixing:
 
-{img alt="image1208.png" width="4.35in"}`images/a-snap-color-library/image1208.png`
+{img alt="image1208.png" scale="0.85"}`images/a-snap-color-library/image1208.png`
 
 Perhaps confusingly, the numerical computation of subtractive mixing
 is done by *multiplying* the RGB values,
@@ -554,7 +554,7 @@ component also.
 The proper mathematical abstraction to describe a paint is a
 *reflectance* graph, like this:
 
-{img alt="image1209.png" width="0.20278in"}`images/a-snap-color-library/image1209.png`
+{img alt="image1209.png"}`images/a-snap-color-library/image1209.png`
 
 (These aren’t paints, but minerals, and one software-generated spectrum,
 from the US Geological Survey’s [Spectral
@@ -569,7 +569,7 @@ inputs and converts them into what we hope are *typical* paint
 reflectance spectra that would look like those colors, and then mixes
 those spectra and converts back to RGB.
 
-{img alt="image1230.png" width="4.34028in"}`images/a-snap-color-library/image1230.png`
+{img alt="image1230.png"}`images/a-snap-color-library/image1230.png`
 
 But unlike the other two kinds of mixing, in this case we can’t say that
 these colors are “the right answer”; what would happen with real paints
@@ -583,13 +583,13 @@ accept any number of colors, and will mix them in equal proportion. If
 the color at weight block to make a
 “weighted color”:
 
-{img alt="image1232.png" width="5.17in"}`images/a-snap-color-library/image1232.png`
+{img alt="image1232.png"}`images/a-snap-color-library/image1232.png`
 
 This mixes four
 parts red paint to one part green paint. All colors in a mixture can be
 weighted:
 
-{img alt="image1231.png" width="4.34in"}`images/a-snap-color-library/image1231.png`
+{img alt="image1231.png"}`images/a-snap-color-library/image1231.png`
 
 (Thanks to [{index}`Scott Burns<single: Burns, Scott>`
 ](http://scottburns.us/subtractive-color-mixture/) for his help in
@@ -612,7 +612,7 @@ the latter two. We recommend “{index}`fair HSL` ” for zeroing in on a desire
 <!-- {img alt="image1241.png"}`images/a-snap-color-library/image1241.png` -->
 
 (sec-spirals)=
-{img alt="image1242.png" width="2.21in"}`images/a-snap-color-library/image1242.png`
+{img alt="image1242.png"}`images/a-snap-color-library/image1242.png`
 
 :::{index} fair hue
 fair value
@@ -621,7 +621,7 @@ fair hue table
 
 ### Subappendix: Geeky details on fair hue
 
-{img alt="image1243.png" width="2.21in"}`images/a-snap-color-library/image1243.png`
+{img alt="image1243.png"}`images/a-snap-color-library/image1243.png`
 
 The left graph shows that, unsurprisingly, all of the brown fair hue
 s make essentially no progress in real hue, with the
@@ -669,11 +669,11 @@ so on.
 
 For the extra-geeky, here are the exact table lookup points (fair hue, \[0,100\]):
 
-{img alt="image1258.png" width="5.99in"}`images/a-snap-color-library/image1258.png`
+{img alt="image1258.png"}`images/a-snap-color-library/image1258.png`
 
 and here are the RGB settings at those points:
 
-{img alt="image1259.png" width="5.98in"}`images/a-snap-color-library/image1259.png`
+{img alt="image1259.png"}`images/a-snap-color-library/image1259.png`
 
 ### Subappendix: Geeky details on color numbers
 
@@ -756,7 +756,7 @@ color number 87.5 is the darkest one that’s still unambiguously purple.
 Here are the reference points for color numbers that are multiples of
 five, except for item 4, which is used for color 14, not color 15:
 
-{img alt="image1262.png" width="4.58in"}`images/a-snap-color-library/image1262.png`
+{img alt="image1262.png"}`images/a-snap-color-library/image1262.png`
 
 The very pale three-input list blocks are for color numbers that are odd
 multiples of five, generally the “darkest” members of each color family.

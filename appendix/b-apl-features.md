@@ -128,13 +128,13 @@ left, a=b reports an array of Booleans (represented in APL as 0 for
 False, 1 for True); the comma operator turns the shape of the array into
 a simple vector; and **∧**/ means “reduce with and”; “reduce” is our
 combine function. That six-character program is much less effort than
-the equivalent {inline alt="image1263.png" width="4.45139in"}`images/b-apl-features/image1263.png` in Snap<em>!</em>. Note in passing
+the equivalent {inline alt="image1263.png"}`images/b-apl-features/image1263.png` in Snap<em>!</em>. Note in passing
 that if you wanted to know *how many* corresponding elements of the two
 arrays are equal, you’d just use +/ instead of **∧**/. Note also that
 our APLish blocks are a little verbose, because they include up to three
 notations for the function: the usual Snap<em>!</em> name (e.g., flatten), the
 name APL programmers use when talking about it (ravel), and, in yellow type, the symbol used in actual APL code (,).
-We’re not consistent about it; {inline alt="image1264.png" width="0.99306in"}`images/b-apl-features/image1264.png`  seems self-documenting. And LCM (and) is
+We’re not consistent about it; {inline alt="image1264.png"}`images/b-apl-features/image1264.png`  seems self-documenting. And LCM (and) is
 different even though it has two names; it turns out that if you
 represent Boolean values as 0 and 1, then the algorithm to compute the
 least common multiple of two integers computes the and function if the
@@ -214,7 +214,7 @@ predicate functions.
 
 ### Scalar functions
 
-{img alt="image1265.png" width="5.73in"}`images/b-apl-features/image1265.png`
+{img alt="image1265.png" scale="0.85"}`images/b-apl-features/image1265.png`
 
 These are the
 {index}`scalar functions` in the APL library. Most of
@@ -223,7 +223,7 @@ hyperblock that extends termwise to arrays. Join, the only non-predicate
 non-hyper scalar primitive, has its own scalar join block. 7 deal 52 reports a random vector of
 seven numbers from 1 to 52 with no repetitions, as in dealing a hand of
 cards. Signum of a number reports 1 if the number
-is positive, 0 if it’s zero, or -1 if it’s negative. Roll 6 reports a random roll of a six-sided die. To roll 8 dice, use {inline alt="image1266.png" width="2.56667in"}`images/b-apl-features/image1266.png` ,
+is positive, 0 if it’s zero, or -1 if it’s negative. Roll 6 reports a random roll of a six-sided die. To roll 8 dice, use {inline alt="image1266.png" scale="0.85"}`images/b-apl-features/image1266.png` ,
 which would look much more pleasant as ?8⍴6. But perhaps our version is
 more instantly readable by someone who didn’t grow up with APL. All the
 library functions have help messages available.
@@ -256,7 +256,7 @@ list in that input slot as an implicit map, as for scalar functions.
 This means you have to learn the rule for each mixed function
 individually.
 
-{img alt="image1268.png" width="1.06667in"}`images/b-apl-features/image1268.png`
+{img alt="image1268.png"}`images/b-apl-features/image1268.png`
 
 The shape of function takes any input and reports a vector of the
 maximum size of the structure along each dimension. For a vector, it
@@ -266,9 +266,9 @@ columns of the input. And so on for higher dimensions. If the input
 isn’t a list at all, then it has zero dimensions, and shape of reports
 an empty vector. Equivalent to the dimensions of primitive, as of 6.6.
 
-{img alt="image1267.png" width="4.28in"}`images/b-apl-features/image1267.png`
+{img alt="image1267.png"}`images/b-apl-features/image1267.png`
 
-{inline alt="image1269.png" width="1.04167in"}`images/b-apl-features/image1269.png`
+{inline alt="image1269.png"}`images/b-apl-features/image1269.png`
 `Rank of` isn’t an actual APL primitive, but the composition `⍴⍴`
 (shape of shape of a structure), which reports the number of dimensions
 of the structure (the length of its shape vector), is too useful to
@@ -276,7 +276,7 @@ omit. (It’s very easy to type the same character twice on the APL
 keyboard, but less easy to drag blocks together.) Equivalent to the `rank
 of` primitive, as of 6.6.
 
-{img alt="image1270.png" width="2.03in"}`images/b-apl-features/image1270.png`
+{img alt="image1270.png"}`images/b-apl-features/image1270.png`
 
 Reshape takes a shape vector (such as shape might report)
 on the left and any structure on the right. It ignores the shape of the
@@ -286,7 +286,7 @@ second row, etc.). (The primitive reshape takes the inputs in the other
 order.) It then reports an array with the shape specified by the first
 input containing the items of the second:
 
-{img alt="image1271.png" width="7.33in"}`images/b-apl-features/image1271.png`
+{img alt="image1271.png"}`images/b-apl-features/image1271.png`
 
 If the right input has more atomic elements than are required by the left-input shape
 vector, the excess are ignored without reporting an error. If the right
@@ -296,11 +296,11 @@ specific case of an atomic right input, which produces an array of any
 desired shape all of whose atomic elements are equal. But other cases
 are sometimes useful too:
 
-{img alt="image1272.png" width="6.58in"}`images/b-apl-features/image1272.png`
+{img alt="image1272.png"}`images/b-apl-features/image1272.png`
 
-{img alt="image1273.png" width="5.51in"}`images/b-apl-features/image1273.png`
+{img alt="image1273.png"}`images/b-apl-features/image1273.png`
 
-{img alt="image1275.png" width="1.43333in"}`images/b-apl-features/image1275.png` Flatten takes an arbitrary structure as input and reports a vector of its
+{img alt="image1275.png"}`images/b-apl-features/image1275.png` Flatten takes an arbitrary structure as input and reports a vector of its
 atomic elements in row-major order. Lispians call this flattening the
 structure, but APLers call it “ravel” because of the metaphor of pulling
 on a ball of yarn, so what they really mean is “unravel.” (But the
@@ -310,7 +310,7 @@ to apply this to a scalar in order to turn it into a one-element vector,
 but we can’t use it that way because you can’t type a scalar value into
 the List-type input slot. Equivalent to the primitive flatten of block.
 
-{img alt="image1276.png" width="3.36in"}`images/b-apl-features/image1276.png`
+{img alt="image1276.png"}`images/b-apl-features/image1276.png`
 
 Catenate
 is like our primitive append, with two
@@ -318,7 +318,7 @@ differences: First, if either input is a scalar, it is treated like a
 one-item vector. Second, if the two inputs are of different rank, the
 catenate function is recursively mapped over the higher-rank input:
 
-{img alt="image1280.png" width="7.20in"}`images/b-apl-features/image1280.png`
+{img alt="image1280.png" scale="0.85"}`images/b-apl-features/image1280.png`
 
 Catenate vertically
 is similar, but it adds new rows
@@ -335,7 +335,7 @@ range. The difference between this block and the primitive numbers from
 block is in its treatment of lists as inputs. Numbers from is a
 hyperblock, applying itself to each item of its input list:
 
-{img alt="image1282.png" width="6.34in"}`images/b-apl-features/image1282.png`
+{img alt="image1282.png"}`images/b-apl-features/image1282.png`
 
  Iota has a special meaning for list inputs: The input must be a shape
 vector; the result is an array with that shape in which each item is a
@@ -344,9 +344,9 @@ list of the indices of the cell along each dimension. A picture is worth
 with more than two dimensions, so here we reduce each cell’s index list
 to a string:
 
-{img alt="image1283.png" width="6.03in"}`images/b-apl-features/image1283.png`
+{img alt="image1283.png"}`images/b-apl-features/image1283.png`
 
-{img alt="image1284.png" width="1.475in"}`images/b-apl-features/image1284.png`
+{img alt="image1284.png"}`images/b-apl-features/image1284.png`
 
 Dyadic iota is like the index of primitive except for its
 handling of multi-dimensional arrays. It looks only for atomic elements,
@@ -357,7 +357,7 @@ locations of each item. If the first input is a multi-dimensional array,
 then the location of an item is a vector with the indices along each
 row.
 
-{img alt="image1285.png" width="5.95in"}`images/b-apl-features/image1285.png`
+{img alt="image1285.png"}`images/b-apl-features/image1285.png`
 
 In this example, the 4 is in the second row, second column. (This is
 actually an extension of APL iota, which is more like a hyperized index
@@ -368,7 +368,7 @@ equal to the difference between the two ranks. If the rank of the second
 input is one less than the rank of the first, the reported value is a
 scalar, the index of the entire second input in the first.
 
-{img alt="image1286.png" width="5.84in"}`images/b-apl-features/image1286.png`
+{img alt="image1286.png"}`images/b-apl-features/image1286.png`
 
 However, if the two ranks are equal, then the block is hyperized; each
 item of the second input is located in the first input. As the next
@@ -377,13 +377,13 @@ example shows, only the first instance of each item is found (e.g., the
 the left input, what is reported is one more than the length of the left
 input (here, 8).
 
-{img alt="image1287.png" width="5.38in"}`images/b-apl-features/image1287.png`
+{img alt="image1287.png"}`images/b-apl-features/image1287.png`
 
 Why the strange design decision to report length+1 when something isn’t
 found, instead of a more obvious flag value such as 0 or false? Here’s
 why:
 
-{img alt="image1288.png" width="5.38in"}`images/b-apl-features/image1288.png`
+{img alt="image1288.png"}`images/b-apl-features/image1288.png`
 
 Note that code has
 27 items, not 26. The asterisk at the end is the ciphertext is the
@@ -395,7 +395,7 @@ spaces in the message so obvious. But despite being silly, the example
 shows the benefit of reporting length+1 as the position of items not
 found.
 
-{img alt="image1292.png" width="2.17in"}`images/b-apl-features/image1292.png`
+{img alt="image1292.png"}`images/b-apl-features/image1292.png`
 
 The contained in
 block is like a hyperized contains with the
@@ -403,16 +403,16 @@ input order reversed. It reports an array of Booleans the same shape as
 the left input. The shape of the right input doesn’t matter; the block
 looks only for atomic elements.
 
-{img alt="image1293.png" width="7.49in"}`images/b-apl-features/image1293.png`
+{img alt="image1293.png" scale="0.85"}`images/b-apl-features/image1293.png`
 
-{img alt="image1294.png" width="7.48542in"}`images/b-apl-features/image1294.png`
+{img alt="image1294.png"}`images/b-apl-features/image1294.png`
 
 The blocks grade up and grade down are used for sorting data. Given an array as input, it
 reports a vector of the indices in which the items (the rows, if a
 matrix) should be rearranged in order to be sorted. This will be clearer
 with an example:
 
-{img alt="image1295.png" width="2.66in"}`images/b-apl-features/image1295.png`
+{img alt="image1295.png"}`images/b-apl-features/image1295.png`
 
 The result from grade up tells us that item 3 of **foo** comes first in
 sorted order, then item 4, then 2, then 1. When we actually select items
@@ -426,7 +426,7 @@ Why this two-step process? Why not just have a sort primitive in APL?
 One answer is that in a database application you might want to sort one
 array based on the order of another array:
 
-{img alt="image1304.png" width="5.48in"}`images/b-apl-features/image1304.png`
+{img alt="image1304.png"}`images/b-apl-features/image1304.png`
 
 This is the list of employees of a small company. (Taken from *Structure
 and Interpretation of Computer Programs* by Abelson and Sussman.
@@ -436,30 +436,30 @@ We would like to sort
 the employees’ names in big-to-small order of salary. First we extract
 column 3 of the database, the salaries:
 
-{img alt="image1305.png" width="3.56in"}`images/b-apl-features/image1305.png`
+{img alt="image1305.png" scale="0.9"}`images/b-apl-features/image1305.png`
 
 Then we use grade down to get the reordering indices:
 
-{img alt="image1307.png" width="4.98in"}`images/b-apl-features/image1307.png`
+{img alt="image1307.png"}`images/b-apl-features/image1307.png`
 
 At this point we *could* use
 the index vector to sort the salaries:
 
-{img alt="image1306.png" width="5.33in"}`images/b-apl-features/image1306.png`
+{img alt="image1306.png"}`images/b-apl-features/image1306.png`
 
 But
 what we actually want is a list of *names,* sorted by salary:
 
-{img alt="image1308.png" width="5.59in"}`images/b-apl-features/image1308.png`
+{img alt="image1308.png"}`images/b-apl-features/image1308.png`
 
 By taking the
 index vector from grade down of column 3 and telling item to apply it to
 column 1, we get what we set out to find. As usual the code is more
 elegant in APL: database\[⍒database\[;3\];1\].
 
-In case you’ve forgotten, {inline alt="image1309.png" width="2.30833in"}`images/b-apl-features/image1309.png` or {inline alt="image1310.png" width="2.91667in"}`images/b-apl-features/image1310.png` would select the third *row* of the database; we need the list 3 in the second input slot of the outer list to select by columns rather than by rows.
+In case you’ve forgotten, {inline alt="image1309.png"}`images/b-apl-features/image1309.png` or {inline alt="image1310.png"}`images/b-apl-features/image1310.png` would select the third *row* of the database; we need the list 3 in the second input slot of the outer list to select by columns rather than by rows.
 
-{img alt="image1311.png" width="2.95in"}`images/b-apl-features/image1311.png`
+{img alt="image1311.png"}`images/b-apl-features/image1311.png`
 
 Select ({index}`if take`) or select all but (if drop
 ) the first (if *n*\>0) or last (if *n*\<0) |*n*|
@@ -467,7 +467,7 @@ items from a vector, or rows from a matrix. Alternatively, if the left
 input is a two-item vector, select rows with the first item and columns
 with the second.
 
-{img alt="image1312.png" width="2.95in"}`images/b-apl-features/image1312.png`
+{img alt="image1312.png"}`images/b-apl-features/image1312.png`
 
 The {index}`compress block` selects a subset of its right
 input based on the Boolean values in its left input, which must be a
@@ -511,9 +511,9 @@ although in different ways.
 :::
 (sec-apl-reverse-blocks)=
 
-{img alt="image1320.png" width="2.99in"}`images/b-apl-features/image1320.png`
-{img alt="image1319.png" width="3.17in"}`images/b-apl-features/image1319.png`
-{img alt="image1321.png" width="1.11181in"}`images/b-apl-features/image1321.png`
+{img alt="image1320.png"}`images/b-apl-features/image1320.png`
+{img alt="image1319.png"}`images/b-apl-features/image1319.png`
+{img alt="image1321.png"}`images/b-apl-features/image1321.png`
 
 The `reverse row order`, `reverse column order`, and `transpose` blocks form a group:
 the group of reflections of a matrix. The APL
@@ -523,7 +523,7 @@ which row is where; the reverse column order block reverses which column
 is where; and the transpose block turns rows into columns and vice
 versa:
 
-{img alt="image1322.png" width="5.88in"}`images/b-apl-features/image1322.png`
+{img alt="image1322.png"}`images/b-apl-features/image1322.png`
 
 Except for reverse row order, these work only on full arrays, not
 ragged-right lists of lists, because the result of the other two would
@@ -555,7 +555,7 @@ applying the function to the array you want to compress.
 
 But APL does have a higher order version of combine:
 
-{img alt="image1323.png" width="5.88in"}`images/b-apl-features/image1323.png`
+{img alt="image1323.png"}`images/b-apl-features/image1323.png`
 
 The `reduce` block works just like combine, taking a dyadic function
 and a list. The / version translates each row to a single value; the
@@ -567,21 +567,21 @@ matrix as made up of vectors, either row vectors or column vectors. And
 if you think of what these blocks do as adding vectors, rather than
 adding individual numbers, it’s clear that in
 
-{img alt="image1332.png" width="6.68in"}`images/b-apl-features/image1332.png`
+{img alt="image1332.png"}`images/b-apl-features/image1332.png`
 
-{img alt="image1333.png" width="5.83in"}`images/b-apl-features/image1333.png`
+{img alt="image1333.png"}`images/b-apl-features/image1333.png`
 
  the *vector*
 (10, 26, 42) is the sum of *column vectors* (1, 5, 9)+(2, 6, 10)+(3, 7,
 11)+(4, 8, 12). In pre-6.0 Snap<em>!</em>, we’d get the same result this way:
 
-{img alt="image1334.png" width="4.81in"}`images/b-apl-features/image1334.png`
+{img alt="image1334.png"}`images/b-apl-features/image1334.png`
 
 mapping over the *rows* of the matrix, applying combine to each row.
 Combining rows, reducing column vectors.
 
 
-{img alt="image1336.png" width="2.17in"}`images/b-apl-features/image1336.png`
+{img alt="image1336.png"}`images/b-apl-features/image1336.png`
 The outer product block takes two arrays
 (vectors, typically) and a dyadic scalar function as inputs. It reports
 an array whose rank is the sum of the ranks of the inputs (so, typically
@@ -592,9 +592,9 @@ of the left input and the third element of the right input. (The APL
 symbol ◦. is pronounced “jot dot.”) The way to think about this block is
 “multiplication table ” from elementary school:
 
-{img alt="image1335.png" width="7.24in"}`images/b-apl-features/image1335.png`
+{img alt="image1335.png" scale="0.85"}`images/b-apl-features/image1335.png`
 
-{img alt="image1337.png" width="2.61667in"}`images/b-apl-features/image1337.png`
+{img alt="image1337.png"}`images/b-apl-features/image1337.png`
 
 The inner product block takes two matrices and two operations
 as input. The number of columns in the left matrix must equal the number
@@ -602,18 +602,18 @@ of rows in the right matrix. When the two operations are + and ×, this
 is the {index}`matrix multiplication<single: multiplication, matrix>` familiar to
 mathematicians:
 
-{img alt="image1338.png" width="7.34in"}`images/b-apl-features/image1338.png`
+{img alt="image1338.png"}`images/b-apl-features/image1338.png`
 
 But other operations can be used. One common inner product is ∨.∧ (“or
 dot and”) applied to Boolean matrices, to find rows and columns that
 have corresponding items in common.
 
-{img alt="image1339.png" width="0.95833in"}`images/b-apl-features/image1339.png`
+{img alt="image1339.png"}`images/b-apl-features/image1339.png`
 
 The `printable` block isn’t an APL function; it’s an aid to exploring
 APL-in-Snap<em>!</em>. It transforms arrays to a compact representation that
 still makes the structure clear:
 
-{img alt="image1340.png" width="6.00in"}`images/b-apl-features/image1340.png`
+{img alt="image1340.png"}`images/b-apl-features/image1340.png`
 
 Experts will recognize this as the Lisp representation of list structure.

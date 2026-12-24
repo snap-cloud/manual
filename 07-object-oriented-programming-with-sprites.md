@@ -81,16 +81,16 @@ attributes (e.g., <code>x position</code>).
 The fundamental means by which programs get access to sprites is the <code>my ( )</code> reporter
 block. It has a dropdown-menu input slot that, when clicked,
 gives access to all the sprites, plus the stage.
-{inline alt="my self" class="image-inline"}`images/07-object-oriented-programming-with-sprites/image745.png` reports a
-single sprite, the one asking the question. {inline alt="image744.png" width="1.08333in"}`images/07-object-oriented-programming-with-sprites/image744.png` reports a list of all
-sprites other than the one asking the question. {inline alt="image743.png" width="0.96528in"}`images/07-object-oriented-programming-with-sprites/image743.png` reports a list of all
+{inline alt="my self" class="image-inline" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image745.png` reports a
+single sprite, the one asking the question. {inline alt="image744.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image744.png` reports a list of all
+sprites other than the one asking the question. {inline alt="image743.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image743.png` reports a list of all
 sprites that are *near* the one asking—the ones that are candidates for
 having collided with this one, for example. The <code>my ( )</code> block has many other options, discussed below. If you know the name of
 a particular sprite, the object reporter will report the sprite itself.
 
 ::::{grid} 2
 ::::{grid-item}
-{img alt="image746.png" width="3.55208in"}`images/07-object-oriented-programming-with-sprites/image746.png`
+{img alt="image746.png"}`images/07-object-oriented-programming-with-sprites/image746.png`
 :::
 ::::{grid-item}
 {img alt="image747.png" width="2.69143in"}`images/07-object-oriented-programming-with-sprites/image747.png`
@@ -102,7 +102,7 @@ block that accepts any input type, such as set’s (<code>set ( ) to ( )</code>)
 <code>say ( )</code> an object, the resulting speech balloon will contain a smaller image
 of the object’s costume or (for the stage) background.
 
-{img alt="image742.png" width="2.62in"}`images/07-object-oriented-programming-with-sprites/image742.png`
+{img alt="image742.png"}`images/07-object-oriented-programming-with-sprites/image742.png`
 
 :::{index} temporary clone
 clone; temporary
@@ -113,7 +113,7 @@ clone; permanent
 (sec-permanent-and-temporary-clones)=
 ## Permanent and Temporary Clones
 
-The {inline alt="image748.png" width="1.51389in"}`images/07-object-oriented-programming-with-sprites/image748.png` block is
+The {inline alt="image748.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image748.png` block is
 used to create and report an instance (a clone) of any sprite. (There is
 also a command version, for historical reasons.) There are two different
 kinds of situations in which clones are used. One is that you’ve made an
@@ -151,7 +151,7 @@ have a lot of them. (If you’re curious, one reason is that permanent
 clones appear in the sprite corral, where their pictures have to be
 updated to reflect the clone’s current costume, direction, and so on.)
 We have tried to anticipate your needs, as follows: When you make a
-clone in a script, using the {inline alt="image748.png" width="1.51389in"}`images/07-object-oriented-programming-with-sprites/image748.png` block, it is “born” temporary. But when you
+clone in a script, using the {inline alt="image748.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image748.png` block, it is “born” temporary. But when you
 make a clone from the user interface, for example by right-clicking on a
 sprite and choosing "`clone`", it is born permanent. The reason this makes
 sense is that you don’t create 100 *kinds* of dogs automatically. Each
@@ -164,7 +164,7 @@ You can change a temporary sprite to permanent by right-clicking it and choosing
 the scripting area to reflect that sprite, as if you’d pressed its
 button in the sprite corral.) You can change a permanent sprite to
 temporary by right-clicking it and choosing "`release.`" You can also
-change the status of a clone in your program with {inline alt="image749.png" width="1.51389in"}`images/07-object-oriented-programming-with-sprites/image749.png` with true or false as
+change the status of a clone in your program with {inline alt="image749.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image749.png` with true or false as
 the second input.
 
 ## Sending Messages to Sprites
@@ -177,9 +177,9 @@ Editor.)
 The way to send a message to a sprite (or the stage) is with the <code>tell ( ) to ( )</code>
 block (for command messages) or the <code>say ( )</code> block (for reporter messages).
 
-{img alt="image749.png" width="1.51in"}`images/07-object-oriented-programming-with-sprites/image749.png`
+{img alt="image749.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image749.png`
 
-{img alt="image750.png" width="5.70in"}`images/07-object-oriented-programming-with-sprites/image750.png`
+{img alt="image750.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image750.png`
 
 A small point to note in the examples above: all dropdown menus include
 an empty entry at the top, which can be selected for use in higher order
@@ -188,7 +188,7 @@ procedures like the <code>for each</code> and <code>map</code> examples. Each of
 By the way, if you want a list of *all* the sprites, including this
 sprite, you can use either of these:
 
-{img alt="image751.png" width="5.70in"}`images/07-object-oriented-programming-with-sprites/image751.png`
+{img alt="image751.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image751.png`
 
 <code>Tell ( )</code> and <code>ask ( ) and wait</code> wait until the
 other sprite has carried out its method before this sprite’s script
@@ -198,7 +198,7 @@ and wait</code>. Sometimes the other sprite’s method may take a long time, or
 may even be a forever loop, so you want the originating script to
 continue without waiting. For this purpose we have the <code>launch ( )</code> block:
 
-{img alt="image762.png" width="3.55in"}`images/07-object-oriented-programming-with-sprites/image762.png`
+{img alt="image762.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image762.png`
 
 <code>Launch ( )</code> is analogous to <code>broadcast</code> without the “wait.”
 
@@ -221,7 +221,7 @@ Suppose you have a {span .mono}`Dog` sprite
 with two clones CockerSpaniel and PitBull. In the {span .mono}`Dog` sprite you define
 this method ("`For this sprite only`" block):
 
-{img alt="image763.png" width="1.67in"}`images/07-object-oriented-programming-with-sprites/image763.png`
+{img alt="image763.png"}`images/07-object-oriented-programming-with-sprites/image763.png`
 
 Note the *loca*tion ({span .mono}`map-pin`) symbol before the
 block’s name. The symbol is not part of the block title; it’s a visual
@@ -230,11 +230,11 @@ similarly marked.
 
 But you don’t define <code>greet ( ) as friend</code> or <code>greet ( ) as enemy</code> in Dog. Each kind of dog has a different behavior. Here’s what a CockerSpaniel does:
 
-{img alt="image764.png" width="4.07in"}`images/07-object-oriented-programming-with-sprites/image764.png`
+{img alt="image764.png"}`images/07-object-oriented-programming-with-sprites/image764.png`
 
 And here’s what a PitBull does:
 
-{img alt="image765.png" width="4.05in"}`images/07-object-oriented-programming-with-sprites/image765.png`
+{img alt="image765.png"}`images/07-object-oriented-programming-with-sprites/image765.png`
 
 <code>Greet ( )</code> is defined in the {span .mono}`Dog` sprite.
 If Fido is a particular cocker
@@ -291,7 +291,7 @@ in a nesting arrangement (see
 @nesting-sprites-anchors-and-parts). Similarly, the same <code>set ( ) to ( )</code> block
 used to set variable values allows setting some sprite attributes.
 
-{img alt="image766.png" width="1.67361in"}`images/07-object-oriented-programming-with-sprites/image766.png`
+{img alt="image766.png"}`images/07-object-oriented-programming-with-sprites/image766.png`
 
 :::{index} prototyping
 class/instance
@@ -350,7 +350,7 @@ sprites have a “parent” attribute that can be
 set, like any attribute, thereby *changing* the parent of an existing
 sprite.
 
-{img alt="image766.png" width="1.67361in"}`images/07-object-oriented-programming-with-sprites/image766.png`
+{img alt="image766.png"}`images/07-object-oriented-programming-with-sprites/image766.png`
 
 :::{index} inherit block
 :::
@@ -388,7 +388,7 @@ in the parent (and therefore in itself and all its siblings)? Remember
 that in this system any object can <code>tell</code> any other object to do
 something:
 
-{img alt="image779.png" width="5.07in"}`images/07-object-oriented-programming-with-sprites/image779.png`
+{img alt="image779.png" scale="1.15"}`images/07-object-oriented-programming-with-sprites/image779.png`
 
 When a sprite gets a message
 for which it doesn’t have a corresponding block, the message is
@@ -434,7 +434,7 @@ the message was delegated.
 
 At the right is a picture of the dropdown menu of attributes in the <code>my ( )</code> block.
 
-{img alt="image770.png" width="2.24in"}`images/07-object-oriented-programming-with-sprites/image770.png`
+{img alt="image770.png" scale="1.15"}`images/07-object-oriented-programming-with-sprites/image770.png`
 
 Several of these are not real attributes, but things related to
 attributes:
@@ -501,7 +501,7 @@ jaggies
 ### Media Computation with Costumes
 
 The components of a costume are its name, width, height, and pixels.
-The {inline alt="image783.png" width="1.63194in"}`images/07-object-oriented-programming-with-sprites/image783.png` block gives access
+The {inline alt="image783.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image783.png` block gives access
 to these components using its left menu. From
 its right menu you can choose the current costume, the Turtle costume,
 or any costume in the sprite’s wardrobe. Since costumes are first class,
@@ -540,7 +540,7 @@ reflects the way bitmaps are stored in the computer’s hardware and
 operating system, but also makes it easy to produce transformations of a
 costume with <code>map</code>:
 
-{img alt="image784.png" width="6.10in"}`images/07-object-oriented-programming-with-sprites/image784.png`
+{img alt="image784.png"}`images/07-object-oriented-programming-with-sprites/image784.png`
 
 In this simplest possible transformation, the red value of all the
 pixels have been changed to a constant 150. Colors that were red in the
@@ -569,20 +569,20 @@ computed costume to the sprite’s wardrobe; to do that, say
 
 Here’s a more interesting example of color manipulation:
 
-{img alt="image791.png" width="7.51in"}`images/07-object-oriented-programming-with-sprites/image791.png`
+{img alt="image791.png"}`images/07-object-oriented-programming-with-sprites/image791.png`
 
 Each
 color value is constrained to be 0, 80, 160, or 240. This gives the
 picture a more cartoonish look. Alternatively, you can do the
 computation taking advantage of hyperblocks:
 
-{img alt="image797.png" width="4.56in"}`images/07-object-oriented-programming-with-sprites/image797.png`
+{img alt="image797.png" scale="0.9"}`images/07-object-oriented-programming-with-sprites/image797.png`
 
 Here’s one way to exchange red and green values:
 
-{img alt="image798.png" width="7.50in"}`images/07-object-oriented-programming-with-sprites/image798.png`
+{img alt="image798.png"}`images/07-object-oriented-programming-with-sprites/image798.png`
 
-It’s the {inline alt="image804.png" width="0.95833in"}`images/07-object-oriented-programming-with-sprites/image804.png` list that
+It’s the {inline alt="image804.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image804.png` list that
 determines the rearrangement of colors: green➔red, red➔green, and the
 other two unchanged. That <code>list</code> is inside another <code>list</code> because otherwise
 it would be selecting *rows* of the pixel array, and we want to select
@@ -593,11 +593,11 @@ get stuck turning it green, instead of alternating colors.
 The <code>stretch</code> block
 takes a costume as its first input, either by
 selecting a costume from the menu or by dropping a costume-valued
-expression such as {inline alt="image809.png" width="1.72222in"}`images/07-object-oriented-programming-with-sprites/image809.png`  onto it. The other two inputs are percents of the
+expression such as {inline alt="image809.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image809.png`  onto it. The other two inputs are percents of the
 original width and height, as advertised, so you can make fun house
 mirror versions of costumes:
 
-{img alt="image805.png" width="5.57in"}`images/07-object-oriented-programming-with-sprites/image805.png`
+{img alt="image805.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image805.png`
 
 The resulting costumes can be used with <code>switch to costume ( )</code> and so on.
 
@@ -608,8 +608,8 @@ projects using these blocks:
 Using the <code>video (motion) on (myself)</code> block turns on the camera and displays
 what it sees on the stage, regardless of the inputs given. The camera
 remains on until you click the red stop button, your program runs the
-<code>stop all</code> block, or you turn it off explicitly with the `{img alt="image814.png" width="1.40278in"}`images/07-object-oriented-programming-with-sprites/image814.png` block. The video
-image on the stage is partly ghosted, to an extent determined by the {inline alt="image813.png" width="1.47in"}`images/07-object-oriented-programming-with-sprites/image813.png` <code>set
+<code>stop all</code> block, or you turn it off explicitly with the `{img alt="image814.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image814.png` block. The video
+image on the stage is partly ghosted, to an extent determined by the {inline alt="image813.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image813.png` <code>set
 video transparency to ( )</code> block, whose input really is transparency and not
 opacity. (Small numbers make the video more visible.) By default, the
 video image is mirrored, like the selfie camera on your cell phone: When
@@ -628,7 +628,7 @@ The “Video Capture” project in the Examples collection repeatedly takes such
 trimmed snapshots and has the Alonzo sprite use the current snapshot as
 its costume, so it looks like this:
 
-{img alt="image816.png" width="2.67in"}`images/07-object-oriented-programming-with-sprites/image816.png`
+{img alt="image816.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image816.png`
 
 {img alt="image818.png" width="3.33in"}`images/07-object-oriented-programming-with-sprites/image818.png`
 
@@ -647,7 +647,7 @@ to do this, but perhaps it’s helpful for explanatory purposes.)
 
 What you *would* want to do is push the sprite around the stage:
 
-{img alt="image819.png" width="7.38in"}`images/07-object-oriented-programming-with-sprites/image819.png`
+{img alt="image819.png"}`images/07-object-oriented-programming-with-sprites/image819.png`
 
 <!-- Remove this? -->
 (Really these should be Jens’s picture; it’s his project. But he’s vacationing. ☺)
@@ -679,11 +679,11 @@ brief burst of sound from your microphone. (How
 brief? On my computer, 0.010667 seconds, but you’ll see shortly how to
 ﬁnd out or control the sample size on your computer.)
 
-{img alt="image825.png" width="3.09in"}`images/07-object-oriented-programming-with-sprites/image825.png`
+{img alt="image825.png" scale="1.15"}`images/07-object-oriented-programming-with-sprites/image825.png`
 
 Just as the *pixel* is
 the smallest piece of a picture, the *sample* is the smallest piece of a
-sound {inline alt="image826.png" width="1.96528in"}`images/07-object-oriented-programming-with-sprites/image826.png`. It says here: that on my computer, 48,000 samples are recorded
+sound {inline alt="image826.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image826.png`. It says here: that on my computer, 48,000 samples are recorded
 per second, so each sample is 1/48,000 of a second. The
 value of a sample is between -1 and 1, and represents the sound pressure
 on the microphone—how hard the air is pushing—at that instant. (You can
@@ -787,6 +787,6 @@ sound. But the <code>microphone ( )</code> block has other, simpler options also
 of the array in which data are collected (typically 512, must be a power
 of 2).
 
-The block for sounds that corresponds to <code>new picture</code> for pictures is {inline alt="image258.png"}`images/07-object-oriented-programming-with-sprites/image258.png`. <!--  width="2.91667in" -->
+The block for sounds that corresponds to <code>new picture</code> for pictures is {inline alt="image258.png" scale="1.15"}`images/07-object-oriented-programming-with-sprites/image258.png`. <!--  width="2.91667in" -->
 Its first input is a list of samples, and its second input specifies how
 many samples occupy one second.
