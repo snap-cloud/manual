@@ -38,50 +38,54 @@
 }
 
 
-// JupyterBook 2 top navigation. The book-theme uses Tailwind utilities
-// (bg-white/80, backdrop-blur, shadow) on a `.myst-top-nav` div; we override
-// them here rather than forking the theme. !important is needed to defeat
-// the Tailwind utility classes also targeting these elements.
-.myst-top-nav.bg-white\/80,
-.myst-top-nav.dark\:bg-stone-900\/80:is(.dark *) {
+// JupyterBook 2 top navigation. The book-theme styles a `.myst-top-nav` div
+// with utility classes (myst-bg-translucent, backdrop-blur, shadow); we
+// override them here rather than forking the theme. Only the stable
+// `myst-*` component class names are targeted -- the utility classes have
+// been renamed between theme releases, which silently dropped the navy bar.
+.myst-top-nav {
   background-color: var(--berkeley-blue);
   backdrop-filter: none;
   box-shadow: none;
-}
+  color: #FFF;
 
-// Light mode search bar and light mode toggle.
-.myst-top-nav.bg-white\/80 {
-  &, a, button, svg path {
+  // Links (logo, Home, Run Snap!), the mobile menu button, and the
+  // light/dark toggle all sit directly on navy in both color modes.
+  a,
+  .myst-top-nav-menu-button,
+  .myst-theme-button {
     color: #FFF;
     border-color: #FFF;
-
-    // // Reset the color of the placeholder text in the search input
-    // & span, & path {
-    //   color: rgb(75 85 99/var(--tw-text-opacity,1));;
-    // }
   }
 
-  & button.myst-search-bar {
-    // Reset the color of the placeholder text in the search input
-    & span, & path {
-      color: rgb(75 85 99/var(--tw-text-opacity,1));
-    }
+  a:hover,
+  a:focus-visible {
+    color: var(--california-gold);
+  }
+
+  .myst-top-nav-menu-button:hover,
+  .myst-theme-button:hover {
+    color: var(--berkeley-blue);
+    background-color: #FFF;
+  }
+
+  // The little "puzzle piece" connector hanging below the bar, as on
+  // snap.berkeley.edu. Drawn as a pseudo-element since we can't add markup
+  // to the theme's nav.
+  &::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 60px;
+    width: 64px;
+    height: 0;
+    border-top: 14px solid var(--berkeley-blue);
+    border-left: 9px solid transparent;
+    border-right: 9px solid transparent;
+    box-sizing: border-box;
+    pointer-events: none;
   }
 }
-
-// Dark mode search bar and dark mode toggle.
-.myst-top-nav.dark\:bg-stone-900\/80:is(.dark *) {
-  &, a, button.myst-search-bar, svg {
-    color: #FFF;
-  }
-  & button.myst-search-bar {
-  // Reset the color of the placeholder text in the search input
-  & span, & path {
-    color: #FFF;
-  }
-  }
-}
-
 
 /* Designed to be the last element in a section / nav
 / Makes a little "puzzle piece" connector. */
