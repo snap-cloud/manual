@@ -16,7 +16,7 @@ created by the program itself.
 
 ## Reading a block
 
-{img alt="image375.png" width="1.15in"}`images/11-metaprogramming/image375.png`
+{img alt="image375.png"}`images/11-metaprogramming/image375.png`
 
 The `definition of` block takes a custom block
 (in a ring, since it’s the block itself that’s the input, not the result
@@ -31,12 +31,12 @@ expression or script as input (ringed) and reports a list representing a
 block with no inputs and the remaining items are the input values, which
 may themselves be syntax trees.
 
-{img alt="image377.png" width="0.88in"}`images/11-metaprogramming/image377.png`
+{img alt="image377.png"}`images/11-metaprogramming/image377.png`
 
 Using `split by blocks` to select custom blocks whose definitions contain
 another block gives us this debugging aid:
 
-{img alt="image378.png" width="1.15in"}`images/11-metaprogramming/image378.png`
+{img alt="image378.png"}`images/11-metaprogramming/image378.png`
 
 Note in passing the `my blocks` block, which
 reports a list of all visible blocks, primitive and custom. (There’s
@@ -58,7 +58,7 @@ The inverse function to `split by blocks` is provided by the `join` block,
 which when given a syntax tree as input reports the
 corresponding expression or script.
 
-{img alt="image379.png" width="1.15in"}`images/11-metaprogramming/image379.png`
+{img alt="image379.png"}`images/11-metaprogramming/image379.png`
 
 Here we are taking the definition of square, modifying the repetition
 count (to 6), modifying the turning angle (to 60), using join to turn
@@ -86,7 +86,7 @@ Note that the underscores are separated from the block text by spaces.
 Note in the case of the `for` block’s label that the upvar (the `i`) and the
 C-slot both count as inputs. Note also that the label is not meant to be
 a unique symbol that represents only this block. For example,
-{inline alt="image628.png" width="0.86111in"}`images/11-metaprogramming/image628.png` and {inline alt="image376.png" width="1.22in"}`images/11-metaprogramming/image376.png` both have the label `_ of _`. The label does not give the input slots names (that’s done in the body, coming next) or types (that’s done in the `set _ of` block `_ to _` block, coming in two paragraphs).
+{inline alt="image628.png"}`images/11-metaprogramming/image628.png` and {inline alt="image376.png"}`images/11-metaprogramming/image376.png` both have the label `_ of _`. The label does not give the input slots names (that’s done in the body, coming next) or types (that’s done in the `set _ of` block `_ to _` block, coming in two paragraphs).
 
 The third slot is for the *definition* of
 the new block. This is a (ringed) script whose input names (formal
@@ -99,7 +99,7 @@ upvar is to allow that. In the example on the previous page, there are
 four set
 `_ of block _ to _` blocks, reproduced below for your convenience:
 
-{img alt="image951.png" width="2.83in"}`images/11-metaprogramming/image951.png`
+{img alt="image951.png"}`images/11-metaprogramming/image951.png`
 
 The category of the block can be set to any primitive or custom
 category. The default is other. The type is command, reporter, or
@@ -116,12 +116,12 @@ It's very important that these set blocks appear in the same script as the
 define that creates the block, because the block upvar is local to that
 script. You can’t later say, for example,
 
-{img alt="image952.png" width="4.31in"}`images/11-metaprogramming/image952.png`
+{img alt="image952.png"}`images/11-metaprogramming/image952.png`
 
 because the copy of the hexagon block in this instruction counts as
 “using” it.
 
-{img alt="image953.png" width="2.60in"}`images/11-metaprogramming/image953.png`
+{img alt="image953.png"}`images/11-metaprogramming/image953.png`
 
 The of block reporter is useful to copy attributes from one block to another,
 as we copied the definition of square, modified it, and used it to
@@ -138,37 +138,37 @@ these numbers as an alternative to the names.
 
 There are a few more attributes of a block, less commonly used.
 
-{inline alt="image954.png" width="3.37986in"}`images/11-metaprogramming/image954.png` {inline alt="image955.png" width="1.02in"}`images/11-metaprogramming/image955.png`
+{inline alt="image954.png"}`images/11-metaprogramming/image954.png` {inline alt="image955.png"}`images/11-metaprogramming/image955.png`
 
 The list input is just like the one for `set slots` except for default values
 instead of types. Now for a block with a menu input:
 
-{img alt="image961.png" width="3.29in"}`images/11-metaprogramming/image961.png`
+{img alt="image961.png"}`images/11-metaprogramming/image961.png`
 
-{img alt="image962.png" width="2.35in"}`images/11-metaprogramming/image962.png`
+{img alt="image962.png"}`images/11-metaprogramming/image962.png`
 
-{img alt="image965.png" width="4.69in"}`images/11-metaprogramming/image965.png`
+{img alt="image965.png"}`images/11-metaprogramming/image965.png`
 
 Prefer a read-only menu?
 
-{img alt="image956.png" width="3.52in"}`images/11-metaprogramming/image956.png`
+{img alt="image956.png"}`images/11-metaprogramming/image956.png`
 
-{img alt="image963.png" width="1.67in"}`images/11-metaprogramming/image963.png`
+{img alt="image963.png"}`images/11-metaprogramming/image963.png`
 
 We passed too quickly over how the script turned the square block into a
 hexagon block:
 
-{img alt="image964.png" width="4.17in"}`images/11-metaprogramming/image964.png`
+{img alt="image964.png"}`images/11-metaprogramming/image964.png`
 
 Those `replace item` blocks aren’t very elegant. I had to look at foo by
 hand to figure out where the numbers I wanted to change are. This
 situation can be improved with a little programming:
 
-{img alt="image966.png" width="1.45in"}`images/11-metaprogramming/image966.png`
+{img alt="image966.png"}`images/11-metaprogramming/image966.png`
 
 Exercise for the reader: Implement this:
 
-{img alt="image971.png" width="3.11in"}`images/11-metaprogramming/image971.png`
+{img alt="image971.png"}`images/11-metaprogramming/image971.png`
 
 Returning to the define block, there’s another reason for the block
 upvar: It’s helpful in defining a recursive procedure using define
@@ -177,14 +177,14 @@ itself, it needs a name for itself. But in the definition input to the
 define block, define itself hasn’t been called yet, so the new block
 isn’t in the palette yet. So you do this:
 
-{img alt="image972.png" width="3.57in"}`images/11-metaprogramming/image972.png`
+{img alt="image972.png"}`images/11-metaprogramming/image972.png`
 
 Yes, you put block in the define, but it gets changed into this script
 in the resulting definition.
 
-{img alt="image973.png" width="3.60in"}`images/11-metaprogramming/image973.png`
+{img alt="image973.png"}`images/11-metaprogramming/image973.png`
 
-{img alt="image974.png" width="1.77in"}`images/11-metaprogramming/image974.png`
+{img alt="image974.png"}`images/11-metaprogramming/image974.png`
 
 {img alt="image975.png" width="3.11in"}`images/11-metaprogramming/image975.png`
 
@@ -213,7 +213,7 @@ of block (sensing)
 
 ## Macros
 
-{img alt="image976.png" width="3.11in"}`images/11-metaprogramming/image976.png`
+{img alt="image976.png"}`images/11-metaprogramming/image976.png`
 
 Users of languages in the C family have learned to think of macros as
 entirely about text strings, with no relation to the syntax of the
@@ -245,7 +245,7 @@ the real game.) It doesn’t just report out of the entire toplevel
 script; you can see that map is able to prepend “The answer is” to each
 reported value.
 
-{img alt="image992.png" width="3.04in"}`images/11-metaprogramming/image992.png`
+{img alt="image992.png"}`images/11-metaprogramming/image992.png`
 
 This macro capability isn’t fully implemented. First, we shouldn’t have
 to use the calling script as an explicit input to the macro. In a later

@@ -27,38 +27,32 @@
 
 ## Images
 
-Using default markdown syntax for images doesn't work well for the manual, because we want move control over the LaTeX output. Instead, we use [MyST roles][myst_roles] to control the image formatting in HTML and LaTeX, `{img ...}` for block images and `{inline ...}` for inline images.
-
-[myst_roles]: https://myst-parser.readthedocs.io/en/latest/syntax/roles-and-directives.html
-
-* We have a few classes: `.image-4x`, `.image-2x`, `.image-3x`, and `.image-inline`
-  * `.image-inline` rarely needs to be called explicitly, since the `{inline ...}` role implies it.
-* The `-2x` class should be used for most retina-sized images.
-
-Write markdown like this:
+Reference images with the `{img}` (block) and `{inline}` (in a sentence)
+roles and **no size**:
 
 ```md
-{inline alt="alt text" class="image-4x"}`filename.png`
-{img alt="alt text" class="image-2x"}`filename.png`
-# or with some additional styling:
-{img alt="alt text" class="image-2x" width="1.5in"}`filename.png`
+{img alt="alt text"}`images/chapter/filename.png`
+Click the {inline alt="alt text"}`images/chapter/filename.png` block.
 ```
 
-### Paper-output sizing for PDF/LaTeX
+Pictures of blocks are sized automatically so that the text inside the
+blocks is about 12px on the web and 10px in the PDFs, whatever resolution the
+image was captured at. After adding or replacing images, run
+`python3 _support/scripts/measure-images.py --report` and check the page.
 
-The `.image-Nx` classes only control HTML scaling. To pass an explicit
-paper-output size to LaTeX (and to MyST's HTML renderer), add a `width`
-attribute in the same braces:
+When the automatic size is wrong, in order of preference:
 
-```md
-{img alt="alt text" width="2.84in"}`filename.png`
-{inline alt="alt text" class="image-4x" width="3in"}`filename.png`
-```
+* pin the image's capture zoom in `_support/image-zoom-overrides.yml`;
+* nudge one use of it with `scale="0.8"`;
+* give non-block images (photos, diagrams, dialogs) an explicit
+  `width="2.5in"` (or `px`, `%`).
 
-MyST forwards `width=Xin` to `\includegraphics[width=Xin]{...}`, so the
-chapter sources can carry the same dimensions the Word/PDF originals used.
-Prefer `in` units rounded to two decimals; height follows the aspect ratio
-automatically.
+New or replacement pictures of scripts should be generated with
+`_support/scripts/snap-pics.mjs` from the page's file in `snap/`; see
+[snap-pics.md](snap-pics.md) for naming, alt text, and the workflow.
+
+The `.image-2x` / `.image-3x` / `.image-4x` classes are legacy and should
+not be used for new images. See [images.md](images.md) for the details.
 
 ### Linkining to Images
 

@@ -9,6 +9,7 @@ _support/styles/*.map
 
 # Basic Python-y things
 env/
+__pycache__/
 
 # JupyterBook
 _build

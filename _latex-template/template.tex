@@ -246,7 +246,10 @@
 % The `latex-shims` MyST plugin tags inline images with sentinel widths
 % (0.001\linewidth and 0.002\linewidth) so that the standard
 % `\includegraphics[width=...]{...}` myst-to-tex emits can be intercepted
-% here and rendered as height-scaled, raisebox'd inline images.
+% here and rendered as height-scaled, raisebox'd inline images. Those are
+% the inline images with no measured size (icons, buttons); images whose
+% width was computed by the `image-sizing` plugin are handled by
+% \snap@sizedgraphics below. See docs/images.md.
 %
 % Note: jtex block-tag delimiters collide with LaTeX's
 % argument-pass-through brackets, so any literal occurrence of the
@@ -269,9 +272,39 @@
 % serializer emits right after \includegraphics (the following text node
 % carries its own leading space when one belongs there). A real paragraph
 % end is serialized after \snapinlineclose, so it still breaks normally.
-\newcommand{\snapinlineopen}{\begingroup\let\par\relax}
-\newcommand{\snapinlineclose}{\unskip\endgroup}
 \makeatletter
+\newif\ifsnap@inline
+\newcommand{\snapinlineopen}{\begingroup\let\par\relax\snap@inlinetrue}
+\newcommand{\snapinlineclose}{\unskip\endgroup}
+% Images sized by the image-sizing plugin arrive as
+% `width=<fraction>\linewidth`, where the fraction is of the page's text
+% block (7.5in) and makes the text inside the blocks about 7.5pt (10px).
+% \linewidth is smaller than that inside grid columns and lists, so the
+% fraction is applied to the real text width, saved here, and the result
+% is then limited to the space actually available and to the page
+% height. The limits are passed to \includegraphics itself
+% (keepaspectratio) rather than measured with a save box: boxing and
+% re-using the image would hide it from the tagging code.
+\newlength{\snap@textwidth}
+\AtBeginDocument{\setlength{\snap@textwidth}{\textwidth}}
+\newlength{\snap@imgwidth}
+\def\snap@parsewidth#1width=#2\linewidth#3\@nil{\def\snap@pre{#1}\def\snap@frac{#2}}
+\def\snap@sizedgraphics#1#2{%
+  \expandafter\snap@parsewidth\snap@opts width=\linewidth\@nil
+  \ifx\snap@pre\@empty\else\let\snap@frac\@empty\fi
+  \ifx\snap@frac\@empty
+    \snaporigincludegraphics[-"[#1]"-]{#2}%
+  \else
+    \setlength{\snap@imgwidth}{\snap@frac\snap@textwidth}%
+    \ifdim\snap@imgwidth>\linewidth \setlength{\snap@imgwidth}{\linewidth}\fi
+    \snaporigincludegraphics[width=\snap@imgwidth,height=0.88\textheight,keepaspectratio]{#2}%
+  \fi
+}
+% A sized image flowing with the text. As with \snapinlineimgsize, a
+% quarter of it hangs below the baseline.
+\def\snap@inline@sized#1#2{%
+  \leavevmode\raisebox{-0.25\height}{\snap@sizedgraphics{#1}{#2}}%
+}
 % The multipliers are in units of \baselineskip (~15.8pt). A plain inline
 % block comes out about 18pt tall, the size inline blocks have in the
 % original manual, so it barely disturbs the line spacing around it.
@@ -289,8 +322,9 @@
   \else\ifx\snap@opts\snap@inline@d\snapinlineimgsize{1.55}{#2}%
   \else\ifx\snap@opts\snap@inline@e\snapinlineimgsize{1.9}{#2}%
   \else\ifx\snap@opts\snap@inline@f\snapinlineimgsize{2.3}{#2}%
+  \else\ifsnap@inline\snap@inline@sized{#1}{#2}%
   \else\snap@fallback@includegraphics{#1}{#2}%
-  \fi\fi\fi\fi\fi\fi
+  \fi\fi\fi\fi\fi\fi\fi
 }
 % Block images go through the fallback. Wrap with \centerline so the
 % image is horizontally centered (myst-to-tex emits a bare
@@ -299,7 +333,7 @@
 % each so the layout stays a touch tighter without crowding.
 \def\snap@fallback@includegraphics#1#2{%
   % \par\vspace{-0.1\baselineskip}%
-  \centerline{\snaporigincludegraphics[-"[#1]"-]{#2}}%
+  \centerline{\snap@sizedgraphics{#1}{#2}}%
   \par\vspace{-0.1\baselineskip}%
 }
 \makeatother

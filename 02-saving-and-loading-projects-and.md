@@ -18,7 +18,7 @@ like if you save locally. This is why we have multiple ways to save.
 In either case, if you choose "`Save as…`" from the File menu. You’ll see something like this:
 
 (fig-saveas)=
-{img alt="image487.png" width="3.55in"}`images/02-saving-and-loading-projects-and/image487.png`
+{img alt="image487.png" scale="0.9"}`images/02-saving-and-loading-projects-and/image487.png`
 <!--  width="3.54861in" / -->
 
 (If you are not logged in to your Snap<em>!</em> cloud account, Computer will
@@ -50,7 +50,7 @@ us. Click on the {index}`Cloud button` ({inline alt="image489.png"}`images/02-sa
 Choose the “`Signup…`” option. This will show you a window that looks like
 the picture below:
 
-{img alt="image488.png" width="1.23in"}`images/02-saving-and-loading-projects-and/image488.png`
+{img alt="image488.png" scale="0.85"}`images/02-saving-and-loading-projects-and/image488.png`
 
 You must choose a {index}`user name` that will identify you on
 the web site, such as `Jens`. If you’re a Scratch user, you can use
@@ -92,7 +92,7 @@ us say this.)
 Once you’ve created your account, you can log into it using the "`Login…`"
 option from the Cloud menu:
 
-{img alt="image490.png" width="1.69in"}`images/02-saving-and-loading-projects-and/image490.png`
+{img alt="image490.png"}`images/02-saving-and-loading-projects-and/image490.png`
 
 Use the user name and password that you set up earlier. If you check the
 "`Stay signed in`" box, then you will be logged in automatically the next
@@ -171,7 +171,7 @@ To help you remember to save your projects, when you’ve edited the
 project and haven’t yet saved it, Snap<em>!</em> displays a pencil icon to the
 left of the project name on the toolbar at the top of the window:
 
-{img alt="Pencil next to project name" width="0.31944in"}`images/02-saving-and-loading-projects-and/edited-project-icon.png`
+{img alt="Pencil next to project name"}`images/02-saving-and-loading-projects-and/edited-project-icon.png`
 
 ## Private and Public Projects
 

@@ -22,29 +22,29 @@ multithreading.
 continuation of a command block may just be the part of the script after
 the block. For example, in the script
 
-{img alt="image874.png" width="1.41in"}`images/10-continuations/image874.png`
+{img alt="image874.png"}`images/10-continuations/image874.png`
 
 the continuation of the `move 100 steps` block is
 
-{img alt="image875.png" width="1.59in"}`images/10-continuations/image875.png`
+{img alt="image875.png"}`images/10-continuations/image875.png`
 
  But some situations are more
 complicated. For example, what is the continuation of `move 100 steps` in
 the following script?
 
-{img alt="image876.png" width="1.48in"}`images/10-continuations/image876.png`
+{img alt="image876.png"}`images/10-continuations/image876.png`
 
  That’s a trick question; the
 move block is run four times, and it has a different continuation each
 time. The first time, its continuation is
 
-{img alt="image877.png" width="1.67in"}`images/10-continuations/image877.png`
+{img alt="image877.png"}`images/10-continuations/image877.png`
 
 Note that there is no `repeat 3` block in the actual script, but the
 continuation has to represent the fact that there are three more times
 through the loop to go. The fourth time, the continuation is just
 
-{img alt="image878.png" width="1.59in"}`images/10-continuations/image878.png`
+{img alt="image878.png"}`images/10-continuations/image878.png`
 
 What counts is not what’s
 physically below the block in the script, but what computational work
@@ -60,15 +60,15 @@ represent what work the process still has left to do.)
 When a block is used inside a custom block, its continuation may include
 parts of more than one script. For example, if we make a custom square
 block
-{img alt="image879.png" width="1.48in"}`images/10-continuations/image879.png`
+{img alt="image879.png"}`images/10-continuations/image879.png`
 
 and then use that block in a script:
 
-{img alt="image880.png" width="0.73in"}`images/10-continuations/image880.png`
+{img alt="image880.png"}`images/10-continuations/image880.png`
 
 then the continuation of the first use of `move 100 steps` is
 
-{img alt="image881.png" width="1.67in"}`images/10-continuations/image881.png`
+{img alt="image881.png"}`images/10-continuations/image881.png`
 
 in which part comes from inside the square block and part comes from the call to square.
 Nevertheless, ordinarily when we *display* a continuation we show only
@@ -79,11 +79,11 @@ no input slots. But the continuation of a *reporter* block has to do
 something with the value reported by the block, so it takes that value
 as input. For example, in the script
 
-{img alt="image882.png" width="2.19in"}`images/10-continuations/image882.png`
+{img alt="image882.png"}`images/10-continuations/image882.png`
 
 the continuation of the `3+4` block is
 
-{img alt="image883.png" width="3.57in"}`images/10-continuations/image883.png`
+{img alt="image883.png"}`images/10-continuations/image883.png`
 
 Of course the name result in
 that picture is arbitrary; any name could be used, or no name at all by
@@ -98,7 +98,7 @@ CPS
 
 Like all programming languages,
 Snap<em>!</em> evaluates compositions of nested reporters from the inside out.
-For example, in the expression {inline alt="image884.png" width="1.3125in"}`images/10-continuations/image884.png` Snap<em>!</em>
+For example, in the expression {inline alt="image884.png"}`images/10-continuations/image884.png` Snap<em>!</em>
 first adds 4 and 5, then multiplies 3 by that sum. This often means that
 the order in which the operations are done is backwards from the order
 in which they appear in the expression: When reading the above
@@ -112,12 +112,12 @@ they’re actually performed.
 That may seem like overkill in a simple expression, but suppose you’re trying
 to convey the expression
 
-{img alt="image885.png" width="3.19in"}`images/10-continuations/image885.png`
+{img alt="image885.png"}`images/10-continuations/image885.png`
 
 to a friend over the phone. If you say “factorial of three times
 factorial of two plus two plus five” you might mean any of these:
 
-{img alt="image886.png" width="3.19in"}`images/10-continuations/image886.png`
+{img alt="image886.png"}`images/10-continuations/image886.png`
 
 Wouldn’t it be better to say, “Add two and two, take the factorial of
 that, add five to that, multiply three by that, and take the factorial
@@ -126,16 +126,16 @@ first define versions of all the reporters that take their continuation
 as an explicit input. In the following picture, notice that the new
 blocks are *commands*, not reporters.
 
-{img alt="image887.png" width="3.19in"}`images/10-continuations/image887.png`
+{img alt="image887.png"}`images/10-continuations/image887.png`
 
 We can check that these blocks give the results we want:
 
-{img alt="image888.png" width="3.19in"}`images/10-continuations/image888.png`
+{img alt="image888.png"}`images/10-continuations/image888.png`
 
 
 The original expression can now be represented as
 
-{img alt="image908.png" width="5.53in"}`images/10-continuations/image908.png`
+{img alt="image908.png"}`images/10-continuations/image908.png`
 
 If you read this top to
 bottom, don’t you get “Add two and two, take the factorial of that, add
@@ -196,20 +196,20 @@ Here’s the classic example. We want to write a recursive block that
 takes a list of numbers as input, and reports the product of all the
 numbers:
 
-{img alt="image911.png" width="3.90in"}`images/10-continuations/image911.png`
+{img alt="image911.png"}`images/10-continuations/image911.png`
 
 But we can improve the
 efficiency of this block, in the case of a list that includes a zero; as
 soon as we see the zero, we know that the entire product is zero.
 
-{img alt="image910.png" width="3.90in"}`images/10-continuations/image910.png`
+{img alt="image910.png"}`images/10-continuations/image910.png`
 
 But this is not as efficient as it might seem. Consider, as an example,
 the list 1,2,3,0,4,5. We find the zero on the third recursive call (the
 fourth call altogether), as the first item of the sublist 0,4,5. What is
 the continuation of the report 0 block? It’s
 
-{img alt="image912.png" width="4.33in"}`images/10-continuations/image912.png`
+{img alt="image912.png"}`images/10-continuations/image912.png`
 
 Even though we already know
 that result is zero, we’re going to do three unnecessary multiplications
@@ -219,19 +219,19 @@ We can improve upon this by capturing the continuation of the top-level call to 
 
 ::::{grid} 2
 :::{grid-item}
-{img alt="image913.png" width="4.03819in"}`images/10-continuations/image913.png`
+{img alt="image913.png" scale="0.85"}`images/10-continuations/image913.png`
 :::
 :::{grid-item}
-{img alt="image914.png" width="3.94514in"}`images/10-continuations/image914.png`
+{img alt="image914.png" scale="0.9"}`images/10-continuations/image914.png`
 :::
 ::::
 
-The {inline alt="image916.png" width="1.59125in"}`images/10-continuations/image916.png` block takes as its input a
+The {inline alt="image916.png" scale="0.9"}`images/10-continuations/image916.png` block takes as its input a
 one-input script, as shown in the product example. It calls that script
 with *the continuation of the* `call-with-continuation` *block itself* as
 its input. In this case, that continuation is
 
-{img alt="image915.png" width="2.71in"}`images/10-continuations/image915.png`
+{img alt="image915.png"}`images/10-continuations/image915.png`
 
 reporting to whichever script called product. If the input list doesn’t include a zero, then nothing
 is ever done with that continuation, and this version works just like
@@ -241,7 +241,7 @@ continuation,* with an input of 0. The continuation immediately reports
 that 0 to the caller of product, *without* unwinding all the recursive
 calls and without the unnecessary multiplications.
 
-{img alt="image917.png" width="4.41in"}`images/10-continuations/image917.png`
+{img alt="image917.png"}`images/10-continuations/image917.png`
 
 I could have written product a little more simply using a Reporter ring instead of a Command ring:
 
@@ -275,14 +275,14 @@ we can generalize this mechanism to allow nonlocal exit even within a
 block called from inside a loop, or through several levels of nested
 loops:
 
-{img alt="image920.png" width="6.27in"}`images/10-continuations/image920.png`
+{img alt="image920.png"}`images/10-continuations/image920.png`
 
 The upvar break has as its value a continuation that can be called from
 anywhere in the program to jump immediately to whatever comes after the
 catch block in its script. Here’s an example with two nested invocations
 of catch, with the upvar renamed in the outer one:
 
-{img alt="image923.png" width="1.85in"}`images/10-continuations/image923.png`
+{img alt="image923.png"}`images/10-continuations/image923.png`
 
 As shown, this will say 1, then 2, then 3, then exit both nested catches
 and think “Hmm.” If in the run block the variable break is used instead
@@ -296,7 +296,7 @@ value to its own continuation, but instead reports a value (which it
 takes as an additional input, in addition to the catch tag) to *the
 corresponding `catch` block*’s continuation:
 
-{img alt="image924.png" width="4.35in"}`images/10-continuations/image924.png`
+{img alt="image924.png"}`images/10-continuations/image924.png`
 
 Without the `throw`, the inner call reports 5, the + block reports 8, so
 the `catch` block reports 8, and the × block reports 80. With the `throw`,
@@ -330,7 +330,7 @@ it to the task list, and then runs the first waiting task. The
 end** **thread block (which is automatically added at the end of every
 thread’s script by the thread block) just runs the next waiting task.
 
-{img alt="image925.png" width="4.35in"}`images/10-continuations/image925.png`
+{img alt="image925.png"}`images/10-continuations/image925.png`
 
 Here is a sample script using the thread system. One thread says
 numbers; the other says letters. The number thread yields after every
@@ -340,7 +340,7 @@ sequence of speech balloons is
 1,2,a,3,b,c,d,e,4,5,f,g,h,i,6,7,j,k,l,m,n,o,8,9,10,11,
 p,q,r,s,t,u,12,13,v,w,x,y,z,14,15,16,17,18,…30.
 
-{img alt="image928.png" width="2.95in"}`images/10-continuations/image928.png`
+{img alt="image928.png"}`images/10-continuations/image928.png`
 
 If we wanted this to behave exactly like Snap<em>!</em>’s own threads, we’d
 define new versions of repeat and so on that run yield after each

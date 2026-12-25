@@ -1,0 +1,204 @@
+<scriptsonly app="Snap! 12.4.6, https://snap.berkeley.edu" version="2">
+<script x="20" y="20" image="blocks/images/block_bounceOffEdge.png" alt="if on edge, bounce block"><block s="bounceOffEdge"></block></script>
+<script x="20" y="53" image="blocks/images/block_bubble.png" alt="say _ block"><block s="bubble"><l>Hello!</l></block></script>
+<script x="20" y="89" image="blocks/images/block_changeEffect.png" alt="change _ effect by _ block"><block s="changeEffect"><l><option>ghost</option></l><l>25</l></block></script>
+<script x="20" y="126" image="blocks/images/block_changePan.png" alt="change balance by _ block"><block s="changePan"><l>10</l></block></script>
+<script x="20" y="162" image="blocks/images/block_changePenColorDimension.png" alt="change pen _ by _ block"><block s="changePenColorDimension"><l><option>hue</option></l><l>10</l></block></script>
+<script x="20" y="199" image="blocks/images/block_changeScale.png" alt="change size by _ block"><block s="changeScale"><l>10</l></block></script>
+<script x="20" y="235" image="blocks/images/block_changeSize.png" alt="change pen size by _ block"><block s="changeSize"><l>1</l></block></script>
+<script x="20" y="271" image="blocks/images/block_changeVolume.png" alt="change volume by _ block"><block s="changeVolume"><l>10</l></block></script>
+<script x="20" y="307" image="blocks/images/block_changeXPosition.png" alt="change x by _ block"><block s="changeXPosition"><l>10</l></block></script>
+<script x="20" y="343" image="blocks/images/block_changeYPosition.png" alt="change y by _ block"><block s="changeYPosition"><l>10</l></block></script>
+<script x="20" y="379" image="blocks/images/block_clear.png" alt="clear block"><block s="clear"></block></script>
+<script x="20" y="412" image="blocks/images/block_clearEffects.png" alt="clear graphic effects block"><block s="clearEffects"></block></script>
+<script x="20" y="445" image="blocks/images/block_createClone.png" alt="create a clone of _ block"><block s="createClone"><l><option>myself</option></l></block></script>
+<script x="20" y="482" image="blocks/images/block_direction.png" alt="direction block"><block s="direction"></block></script>
+<script x="20" y="509" image="blocks/images/block_doAddToList.png" alt="add _ to _ block"><block s="doAddToList"><l>thing</l><l/></block></script>
+<script x="20" y="545" image="blocks/images/block_doApplyExtension.png" alt="doApplyExtension block"><block s="doApplyExtension"><l></l><list><l></l></list></block></script>
+<script x="20" y="582" image="blocks/images/block_doAsk.png" alt="ask _ and wait block"><block s="doAsk"><l>what&apos;s your name?</l></block></script>
+<script x="20" y="618" image="blocks/images/block_doBroadcast.png" alt="broadcast _ _ block"><block s="doBroadcast"><l></l><list></list></block></script>
+<script x="20" y="655" image="blocks/images/block_doBroadcastAndWait.png" alt="broadcast _ _ and wait block"><block s="doBroadcastAndWait"><l></l><list></list></block></script>
+<script x="20" y="692" image="blocks/images/block_doChangeTempo.png" alt="change tempo by _ block"><block s="doChangeTempo"><l>20</l></block></script>
+<script x="20" y="728" image="blocks/images/block_doChangeVar.png" alt="change _ by _ block"><block s="doChangeVar"><l></l><l>1</l></block></script>
+<script x="20" y="765" image="blocks/images/block_doCutFrom.png" alt="cut from _ block"><block s="doCutFrom"><l></l></block></script>
+<script x="20" y="802" image="blocks/images/block_doDeclareVariables.png" alt="doDeclareVariables block"><block s="doDeclareVariables"><list><l>a</l></list></block></script>
+<script x="20" y="842" image="blocks/images/block_doDefineBlock.png" alt="define _ _ _ block"><block s="doDefineBlock"><l>block</l><l></l><block s="reifyReporter"><script></script><list></list></block></block></script>
+<script x="20" y="882" image="blocks/images/block_doDeleteAttr.png" alt="inherit _ block"><block s="doDeleteAttr"><l></l></block></script>
+<script x="20" y="919" image="blocks/images/block_doDeleteBlock.png" alt="delete block _ block"><block s="doDeleteBlock"><block s="reifyReporter"><script></script><list></list></block></block></script>
+<script x="20" y="957" image="blocks/images/block_doDeleteFromList.png" alt="delete _ of _ block"><block s="doDeleteFromList"><l>1</l><l/></block></script>
+<script x="20" y="993" image="blocks/images/block_doFaceTowards.png" alt="point towards _ block"><block s="doFaceTowards"><l><option>mouse-pointer</option></l></block></script>
+<script x="20" y="1030" image="blocks/images/block_doFor.png" alt="for _ = _ to _ _ block"><block s="doFor"><l>i</l><l>1</l><l>10</l><script></script></block></script>
+<script x="20" y="1089" image="blocks/images/block_doForEach.png" alt="for each _ in _ _ block"><block s="doForEach"><l>item</l><l/><script></script></block></script>
+<script x="20" y="1148" image="blocks/images/block_doForever.png" alt="forever _ block"><block s="doForever"><script></script></block></script>
+<script x="20" y="1200" image="blocks/images/block_doGlide.png" alt="glide _ secs to x: _ y: _ block"><block s="doGlide"><l>1</l><l>0</l><l>0</l></block></script>
+<script x="20" y="1236" image="blocks/images/block_doGotoObject.png" alt="go to _ block"><block s="doGotoObject"><l><option>random position</option></l></block></script>
+<script x="20" y="1273" image="blocks/images/block_doHideVar.png" alt="hide variable _ block"><block s="doHideVar"><l></l></block></script>
+<script x="20" y="1310" image="blocks/images/block_doIf.png" alt="if _ _ _ block"><block s="doIf"><l/><script></script><list></list></block></script>
+<script x="20" y="1370" image="blocks/images/block_doIfElse.png" alt="if _ _ else _ block"><block s="doIfElse"><l/><script></script><script></script></block></script>
+<script x="20" y="1450" image="blocks/images/block_doInsertInList.png" alt="insert _ at _ of _ block"><block s="doInsertInList"><l>thing</l><l>1</l><l/></block></script>
+<script x="20" y="1486" image="blocks/images/block_doPasteOn.png" alt="paste on _ block"><block s="doPasteOn"><l></l></block></script>
+<script x="20" y="1523" image="blocks/images/block_doPauseAll.png" alt="pause all pause block"><block s="doPauseAll"></block></script>
+<script x="20" y="1556" image="blocks/images/block_doPlayNote.png" alt="play note _ for _ beats block"><block s="doPlayNote"><l>60</l><l>0.5</l></block></script>
+<script x="20" y="1592" image="blocks/images/block_doPlaySoundAtRate.png" alt="play sound _ at _ Hz block"><block s="doPlaySoundAtRate"><l></l><l>44100</l></block></script>
+<script x="20" y="1629" image="blocks/images/block_doPlaySoundUntilDone.png" alt="play sound _ until done block"><block s="doPlaySoundUntilDone"><l></l></block></script>
+<script x="20" y="1666" image="blocks/images/block_doPrimitive.png" alt="doPrimitive block"><block s="doPrimitive"><l><bool>true</bool></l><l></l></block></script>
+<script x="20" y="1703" image="blocks/images/block_doRepeat.png" alt="repeat _ _ block"><block s="doRepeat"><l>10</l><script></script></block></script>
+<script x="20" y="1758" image="blocks/images/block_doReplaceInList.png" alt="replace item _ of _ with _ block"><block s="doReplaceInList"><l>1</l><l/><l>thing</l></block></script>
+<script x="20" y="1794" image="blocks/images/block_doReport.png" alt="report _ block"><block s="doReport"><l></l></block></script>
+<script x="20" y="1830" image="blocks/images/block_doResetTimer.png" alt="reset timer block"><block s="doResetTimer"></block></script>
+<script x="20" y="1863" image="blocks/images/block_doRest.png" alt="rest for _ beats block"><block s="doRest"><l>0.2</l></block></script>
+<script x="20" y="1899" image="blocks/images/block_doRun.png" alt="run _ _ block"><block s="doRun"><block s="reifyScript"><script></script><list></list></block><list></list></block></script>
+<script x="20" y="1937" image="blocks/images/block_doSayFor.png" alt="say _ for _ secs block"><block s="doSayFor"><l>Hello!</l><l>2</l></block></script>
+<script x="20" y="1973" image="blocks/images/block_doSetBlockAttribute.png" alt="set _ of block _ to _ block"><block s="doSetBlockAttribute"><l><option>label</option></l><block s="reifyReporter"><script></script><list></list></block><l></l></block></script>
+<script x="20" y="2011" image="blocks/images/block_doSetGlobalFlag.png" alt="set _ to _ block"><block s="doSetGlobalFlag"><l><option>video capture</option></l><l/></block></script>
+<script x="20" y="2048" image="blocks/images/block_doSetInstrument.png" alt="set instrument to _ block"><block s="doSetInstrument"><l>1</l></block></script>
+<script x="20" y="2084" image="blocks/images/block_doSetSlot.png" alt="set slot _ to _ block"><block s="doSetSlot"><l></l><l></l></block></script>
+<script x="20" y="2121" image="blocks/images/block_doSetTempo.png" alt="set tempo to _ bpm block"><block s="doSetTempo"><l>60</l></block></script>
+<script x="20" y="2157" image="blocks/images/block_doSetVar.png" alt="set _ to _ block"><block s="doSetVar"><l></l><l>0</l></block></script>
+<script x="20" y="2194" image="blocks/images/block_doSetVideoTransparency.png" alt="set video transparency to _ block"><block s="doSetVideoTransparency"><l>50</l></block></script>
+<script x="20" y="2230" image="blocks/images/block_doShowVar.png" alt="show variable _ block"><block s="doShowVar"><l></l></block></script>
+<script x="20" y="2267" image="blocks/images/block_doStamp.png" alt="stamp block"><block s="doStamp"></block></script>
+<script x="20" y="2300" image="blocks/images/block_doStopAllSounds.png" alt="stop all sounds block"><block s="doStopAllSounds"></block></script>
+<script x="20" y="2333" image="blocks/images/block_doStopThis.png" alt="stop _ block"><block s="doStopThis"><l><option>all</option></l></block></script>
+<script x="20" y="2370" image="blocks/images/block_doSwitchToCostume.png" alt="switch to costume _ block"><block s="doSwitchToCostume"><l></l></block></script>
+<script x="20" y="2407" image="blocks/images/block_doSwitchToScene.png" alt="switch to scene _ _ block"><block s="doSwitchToScene"><l><option>next</option></l><list></list></block></script>
+<script x="20" y="2444" image="blocks/images/block_doTellTo.png" alt="tell _ to _ _ block"><block s="doTellTo"><l></l><block s="reifyScript"><script></script><list></list></block><list></list></block></script>
+<script x="20" y="2482" image="blocks/images/block_doThink.png" alt="think _ block"><block s="doThink"><l>Hmm...</l></block></script>
+<script x="20" y="2518" image="blocks/images/block_doThinkFor.png" alt="think _ for _ secs block"><block s="doThinkFor"><l>Hmm...</l><l>2</l></block></script>
+<script x="20" y="2554" image="blocks/images/block_doUntil.png" alt="repeat until _ _ block"><block s="doUntil"><l/><script></script></block></script>
+<script x="20" y="2607" image="blocks/images/block_doWait.png" alt="wait _ secs block"><block s="doWait"><l>1</l></block></script>
+<script x="20" y="2643" image="blocks/images/block_doWaitUntil.png" alt="wait until _ block"><block s="doWaitUntil"><l/></block></script>
+<script x="20" y="2677" image="blocks/images/block_doWarp.png" alt="doWarp block"><block s="doWarp"><script></script></block></script>
+<script x="20" y="2729" image="blocks/images/block_doWearNextCostume.png" alt="next costume block"><block s="doWearNextCostume"></block></script>
+<script x="20" y="2762" image="blocks/images/block_down.png" alt="pen down block"><block s="down"></block></script>
+<script x="20" y="2795" image="blocks/images/block_evaluate.png" alt="call _ _ block"><block s="evaluate"><block s="reifyReporter"><script></script><list></list></block><list></list></block></script>
+<script x="20" y="2827" image="blocks/images/block_floodFill.png" alt="fill block"><block s="floodFill"></block></script>
+<script x="20" y="2860" image="blocks/images/block_fork.png" alt="launch _ _ block"><block s="fork"><block s="reifyScript"><script></script><list></list></block><list></list></block></script>
+<script x="20" y="2898" image="blocks/images/block_forward.png" alt="move _ steps block"><block s="forward"><l>10</l></block></script>
+<script x="20" y="2934" image="blocks/images/block_getCostumeIdx.png" alt="costume # block"><block s="getCostumeIdx"></block></script>
+<script x="20" y="2961" image="blocks/images/block_getEffect.png" alt="_ effect block"><block s="getEffect"><l><option>ghost</option></l></block></script>
+<script x="20" y="2992" image="blocks/images/block_getLastAnswer.png" alt="answer block"><block s="getLastAnswer"></block></script>
+<script x="20" y="3019" image="blocks/images/block_getPan.png" alt="balance block"><block s="getPan"></block></script>
+<script x="20" y="3046" image="blocks/images/block_getPenAttribute.png" alt="pen _ block"><block s="getPenAttribute"><l><option>hue</option></l></block></script>
+<script x="20" y="3077" image="blocks/images/block_getPenDown.png" alt="pen down? block"><block s="getPenDown"></block></script>
+<script x="20" y="3104" image="blocks/images/block_getPosition.png" alt="position block"><block s="getPosition"></block></script>
+<script x="20" y="3131" image="blocks/images/block_getScale.png" alt="size block"><block s="getScale"></block></script>
+<script x="20" y="3158" image="blocks/images/block_getTempo.png" alt="tempo block"><block s="getTempo"></block></script>
+<script x="20" y="3185" image="blocks/images/block_getTimer.png" alt="timer block"><block s="getTimer"></block></script>
+<script x="20" y="3212" image="blocks/images/block_getVolume.png" alt="volume block"><block s="getVolume"></block></script>
+<script x="20" y="3239" image="blocks/images/block_goBack.png" alt="go back _ layers block"><block s="goBack"><l>1</l></block></script>
+<script x="20" y="3275" image="blocks/images/block_goToLayer.png" alt="go to _ layer block"><block s="goToLayer"><l><option>front</option></l></block></script>
+<script x="20" y="3312" image="blocks/images/block_gotoXY.png" alt="go to x: _ y: _ block"><block s="gotoXY"><l>0</l><l>0</l></block></script>
+<script x="20" y="3348" image="blocks/images/block_hide.png" alt="hide block"><block s="hide"></block></script>
+<script x="20" y="3381" image="blocks/images/block_newClone.png" alt="a new clone of _ block"><block s="newClone"><l><option>myself</option></l></block></script>
+<script x="20" y="3412" image="blocks/images/block_playFreq.png" alt="play frequency _ Hz block"><block s="playFreq"><l>440</l></block></script>
+<script x="20" y="3448" image="blocks/images/block_playSound.png" alt="play sound _ block"><block s="playSound"><l></l></block></script>
+<script x="20" y="3485" image="blocks/images/block_receiveConditionEvent.png" alt="when _ block"><block s="receiveConditionEvent"><l/></block></script>
+<script x="20" y="3531" image="blocks/images/block_receiveGo.png" alt="when greenflag clicked block"><block s="receiveGo"></block></script>
+<script x="20" y="3581" image="blocks/images/block_receiveInteraction.png" alt="when I am _ block"><block s="receiveInteraction"><l><option>clicked</option></l></block></script>
+<script x="20" y="3630" image="blocks/images/block_receiveKey.png" alt="when _ key pressed _ block"><block s="receiveKey"><l><option>space</option></l><list></list></block></script>
+<script x="20" y="3679" image="blocks/images/block_receiveMessage.png" alt="when I receive _ _ block"><block s="receiveMessage"><l><option></option></l><list></list></block></script>
+<script x="20" y="3728" image="blocks/images/block_receiveOnClone.png" alt="when I start as a clone block"><block s="receiveOnClone"></block></script>
+<script x="20" y="3773" image="blocks/images/block_receiveUserEdit.png" alt="when _ is edited _ block"><block s="receiveUserEdit"><l><option>anything</option></l><list></list></block></script>
+<script x="20" y="3822" image="blocks/images/block_reifyPredicate.png" alt="reifyPredicate block"><block s="reifyPredicate"><script></script><list></list></block></script>
+<script x="20" y="3850" image="blocks/images/block_reifyReporter.png" alt="reifyReporter block"><block s="reifyReporter"><script></script><list></list></block></script>
+<script x="20" y="3878" image="blocks/images/block_reifyScript.png" alt="reifyScript block"><block s="reifyScript"><script></script><list></list></block></script>
+<script x="20" y="3906" image="blocks/images/block_removeClone.png" alt="delete this clone block"><block s="removeClone"></block></script>
+<script x="20" y="3939" image="blocks/images/block_reportApplyExtension.png" alt="reportApplyExtension block"><block s="reportApplyExtension"><l></l><list><l></l></list></block></script>
+<script x="20" y="3970" image="blocks/images/block_reportAskFor.png" alt="ask _ for _ _ block"><block s="reportAskFor"><l></l><block s="reifyReporter"><script></script><list></list></block><list></list></block></script>
+<script x="20" y="4002" image="blocks/images/block_reportAspect.png" alt="_ at _ block"><block s="reportAspect"><l><option>hue</option></l><l><option>mouse-pointer</option></l></block></script>
+<script x="20" y="4033" image="blocks/images/block_reportAtan2.png" alt="atan2 _ ÷ _ block"><block s="reportAtan2"><l></l><l></l></block></script>
+<script x="20" y="4063" image="blocks/images/block_reportAttributeOf.png" alt="_ of _ block"><block s="reportAttributeOf"><l><option>costume #</option></l><l></l></block></script>
+<script x="20" y="4094" image="blocks/images/block_reportAudio.png" alt="microphone _ block"><block s="reportAudio"><l><option>volume</option></l></block></script>
+<script x="20" y="4125" image="blocks/images/block_reportBlockAttribute.png" alt="_ of block _ block"><block s="reportBlockAttribute"><l><option>definition</option></l><block s="reifyReporter"><script></script><list></list></block></block></script>
+<script x="20" y="4157" image="blocks/images/block_reportBoolean.png" alt="_ block"><block s="reportBoolean"><l><bool>true</bool></l></block></script>
+<script x="20" y="4188" image="blocks/images/block_reportCDR.png" alt="all but first of _ block"><block s="reportCDR"><l/></block></script>
+<script x="20" y="4215" image="blocks/images/block_reportCONS.png" alt="_ in front of _ block"><block s="reportCONS"><l></l><l/></block></script>
+<script x="20" y="4245" image="blocks/images/block_reportColor.png" alt="color _ block"><block s="reportColor"><color>145,26,68,1</color></block></script>
+<script x="20" y="4275" image="blocks/images/block_reportColorAttribute.png" alt="_ of color _ block"><block s="reportColorAttribute"><l><option>hue</option></l><color>145,26,68,1</color></block></script>
+<script x="20" y="4306" image="blocks/images/block_reportColorIsTouchingColor.png" alt="color _ is touching _ ? block"><block s="reportColorIsTouchingColor"><color>145,26,68,1</color><color>255,230,0,1</color></block></script>
+<script x="20" y="4336" image="blocks/images/block_reportCombine.png" alt="combine _ using _ block"><block s="reportCombine"><l/><block s="reifyReporter"><script></script><list></list></block></block></script>
+<script x="20" y="4368" image="blocks/images/block_reportConcatenatedLists.png" alt="append _ block"><block s="reportConcatenatedLists"><list><l/><l/></list></block></script>
+<script x="20" y="4396" image="blocks/images/block_reportCrossproduct.png" alt="combinations _ block"><block s="reportCrossproduct"><list><l/><l/></list></block></script>
+<script x="20" y="4424" image="blocks/images/block_reportDate.png" alt="current _ block"><block s="reportDate"><l><option>date</option></l></block></script>
+<script x="20" y="4455" image="blocks/images/block_reportDifference.png" alt="_ − _ block"><block s="reportDifference"><l></l><l></l></block></script>
+<script x="20" y="4485" image="blocks/images/block_reportEnvironment.png" alt="this _ block"><block s="reportEnvironment"><l><option>script</option></l></block></script>
+<script x="20" y="4516" image="blocks/images/block_reportFindFirst.png" alt="find first item _ in _ block"><block s="reportFindFirst"><block s="reifyPredicate"><script></script><list></list></block><l/></block></script>
+<script x="20" y="4548" image="blocks/images/block_reportGet.png" alt="my _ block"><block s="reportGet"><l><option>neighbors</option></l></block></script>
+<script x="20" y="4579" image="blocks/images/block_reportGetImageAttribute.png" alt="_ of costume _ block"><block s="reportGetImageAttribute"><l><option>width</option></l><l><option>current</option></l></block></script>
+<script x="20" y="4610" image="blocks/images/block_reportGetSoundAttribute.png" alt="_ of sound _ block"><block s="reportGetSoundAttribute"><l><option>duration</option></l><l></l></block></script>
+<script x="20" y="4641" image="blocks/images/block_reportGlobalFlag.png" alt="is _ on? block"><block s="reportGlobalFlag"><l><option>turbo mode</option></l></block></script>
+<script x="20" y="4672" image="blocks/images/block_reportIfElse.png" alt="if _ then _ else _ block"><block s="reportIfElse"><l/><l></l><l></l></block></script>
+<script x="20" y="4702" image="blocks/images/block_reportIsA.png" alt="is _ a _ ? block"><block s="reportIsA"><l>5</l><l><option>number</option></l></block></script>
+<script x="20" y="4732" image="blocks/images/block_reportJSFunction.png" alt="JavaScript function ( _ ) { _ } block"><block s="reportJSFunction"><list><l></l></list><l></l></block></script>
+<script x="20" y="4762" image="blocks/images/block_reportJoinWords.png" alt="join _ block"><block s="reportJoinWords"><list><l>hello </l><l>world</l></list></block></script>
+<script x="20" y="4792" image="blocks/images/block_reportKeep.png" alt="keep items _ from _ block"><block s="reportKeep"><block s="reifyPredicate"><script></script><list></list></block><l/></block></script>
+<script x="20" y="4824" image="blocks/images/block_reportKeyPressed.png" alt="key _ pressed? block"><block s="reportKeyPressed"><l><option>space</option></l></block></script>
+<script x="20" y="4855" image="blocks/images/block_reportLetter.png" alt="letter _ of _ block"><block s="reportLetter"><l>1</l><l>world</l></block></script>
+<script x="20" y="4885" image="blocks/images/block_reportListAttribute.png" alt="_ of _ block"><block s="reportListAttribute"><l><option>length</option></l><l/></block></script>
+<script x="20" y="4916" image="blocks/images/block_reportListContainsItem.png" alt="_ contains _ block"><block s="reportListContainsItem"><l/><l>thing</l></block></script>
+<script x="20" y="4946" image="blocks/images/block_reportListIndex.png" alt="index of _ in _ block"><block s="reportListIndex"><l>thing</l><l/></block></script>
+<script x="20" y="4976" image="blocks/images/block_reportListIsEmpty.png" alt="is _ empty? block"><block s="reportListIsEmpty"><l/></block></script>
+<script x="20" y="5003" image="blocks/images/block_reportListItem.png" alt="item _ of _ block"><block s="reportListItem"><l>1</l><l/></block></script>
+<script x="20" y="5033" image="blocks/images/block_reportMap.png" alt="map _ over _ block"><block s="reportMap"><block s="reifyReporter"><script></script><list></list></block><l/></block></script>
+<script x="20" y="5065" image="blocks/images/block_reportModulus.png" alt="_ mod _ block"><block s="reportModulus"><l></l><l></l></block></script>
+<script x="20" y="5095" image="blocks/images/block_reportMonadic.png" alt="_ of _ block"><block s="reportMonadic"><l><option>sqrt</option></l><l>10</l></block></script>
+<script x="20" y="5126" image="blocks/images/block_reportMouseDown.png" alt="mouse down? block"><block s="reportMouseDown"></block></script>
+<script x="20" y="5153" image="blocks/images/block_reportMousePosition.png" alt="mouse position block"><block s="reportMousePosition"></block></script>
+<script x="20" y="5180" image="blocks/images/block_reportMouseX.png" alt="mouse x block"><block s="reportMouseX"></block></script>
+<script x="20" y="5207" image="blocks/images/block_reportMouseY.png" alt="mouse y block"><block s="reportMouseY"></block></script>
+<script x="20" y="5234" image="blocks/images/block_reportNewColor.png" alt="new color _ block"><block s="reportNewColor"><list><l>0</l></list></block></script>
+<script x="20" y="5264" image="blocks/images/block_reportNewCostume.png" alt="new costume _ width _ height _ block"><block s="reportNewCostume"><l/><l></l><l></l></block></script>
+<script x="20" y="5294" image="blocks/images/block_reportNewCostumeSkewed.png" alt="skew _ to _ degrees _ % block"><block s="reportNewCostumeSkewed"><l><option>current</option></l><l>0</l><l>50</l></block></script>
+<script x="20" y="5325" image="blocks/images/block_reportNewCostumeStretched.png" alt="stretch _ x: _ y: _ % block"><block s="reportNewCostumeStretched"><l><option>current</option></l><l>100</l><l>50</l></block></script>
+<script x="20" y="5356" image="blocks/images/block_reportNewList.png" alt="list _ block"><block s="reportNewList"><list><l></l></list></block></script>
+<script x="20" y="5386" image="blocks/images/block_reportNewSoundFromSamples.png" alt="new sound _ rate _ Hz block"><block s="reportNewSoundFromSamples"><l/><l>44100</l></block></script>
+<script x="20" y="5416" image="blocks/images/block_reportNot.png" alt="not _ block"><block s="reportNot"><l/></block></script>
+<script x="20" y="5444" image="blocks/images/block_reportNumbers.png" alt="numbers from _ to _ block"><block s="reportNumbers"><l>1</l><l>10</l></block></script>
+<script x="20" y="5474" image="blocks/images/block_reportObject.png" alt="object _ block"><block s="reportObject"><l><option>myself</option></l></block></script>
+<script x="20" y="5505" image="blocks/images/block_reportPenTrailsAsCostume.png" alt="pen trails block"><block s="reportPenTrailsAsCostume"></block></script>
+<script x="20" y="5532" image="blocks/images/block_reportPipe.png" alt="pipe _ arrowRight _ block"><block s="reportPipe"><l></l><list><block s="reifyReporter"><script></script><list></list></block></list></block></script>
+<script x="20" y="5564" image="blocks/images/block_reportPower.png" alt="_ ^ _ block"><block s="reportPower"><l></l><l></l></block></script>
+<script x="20" y="5594" image="blocks/images/block_reportQuotient.png" alt="_ / _ block"><block s="reportQuotient"><l></l><l></l></block></script>
+<script x="20" y="5624" image="blocks/images/block_reportRandom.png" alt="pick random _ to _ block"><block s="reportRandom"><l>1</l><l>10</l></block></script>
+<script x="20" y="5654" image="blocks/images/block_reportRelationTo.png" alt="_ to _ block"><block s="reportRelationTo"><l><option>distance</option></l><l><option>mouse-pointer</option></l></block></script>
+<script x="20" y="5685" image="blocks/images/block_reportReshape.png" alt="reshape _ to _ block"><block s="reportReshape"><l></l><list><l>4</l><l>3</l></list></block></script>
+<script x="20" y="5715" image="blocks/images/block_reportRound.png" alt="round _ block"><block s="reportRound"><l></l></block></script>
+<script x="20" y="5745" image="blocks/images/block_reportShown.png" alt="shown? block"><block s="reportShown"></block></script>
+<script x="20" y="5772" image="blocks/images/block_reportTextAttribute.png" alt="_ of text _ block"><block s="reportTextAttribute"><l><option>length</option></l><l>world</l></block></script>
+<script x="20" y="5803" image="blocks/images/block_reportTextSplit.png" alt="split _ by _ block"><block s="reportTextSplit"><l>hello world</l><l> </l></block></script>
+<script x="20" y="5833" image="blocks/images/block_reportTouchingColor.png" alt="touching _ ? block"><block s="reportTouchingColor"><color>145,26,68,1</color></block></script>
+<script x="20" y="5863" image="blocks/images/block_reportTouchingObject.png" alt="touching _ ? block"><block s="reportTouchingObject"><l><option>mouse-pointer</option></l></block></script>
+<script x="20" y="5894" image="blocks/images/block_reportURL.png" alt="url _ block"><block s="reportURL"><l>snap.berkeley.edu</l></block></script>
+<script x="20" y="5924" image="blocks/images/block_reportUnicode.png" alt="unicode of _ block"><block s="reportUnicode"><l>a</l></block></script>
+<script x="20" y="5954" image="blocks/images/block_reportUnicodeAsLetter.png" alt="unicode _ as letter block"><block s="reportUnicodeAsLetter"><l>65</l></block></script>
+<script x="20" y="5984" image="blocks/images/block_reportVariadicAnd.png" alt="_ block"><block s="reportVariadicAnd"><list><l/><l/></list></block></script>
+<script x="20" y="6012" image="blocks/images/block_reportVariadicEquals.png" alt="_ block"><block s="reportVariadicEquals"><list><l></l><l></l></list></block></script>
+<script x="20" y="6042" image="blocks/images/block_reportVariadicGreaterThan.png" alt="_ block"><block s="reportVariadicGreaterThan"><list><l></l><l></l></list></block></script>
+<script x="20" y="6072" image="blocks/images/block_reportVariadicIsIdentical.png" alt="is _ ? block"><block s="reportVariadicIsIdentical"><list><l></l><l></l></list></block></script>
+<script x="20" y="6102" image="blocks/images/block_reportVariadicLessThan.png" alt="_ block"><block s="reportVariadicLessThan"><list><l></l><l></l></list></block></script>
+<script x="20" y="6132" image="blocks/images/block_reportVariadicMax.png" alt="_ block"><block s="reportVariadicMax"><list><l></l><l></l></list></block></script>
+<script x="20" y="6162" image="blocks/images/block_reportVariadicMin.png" alt="_ block"><block s="reportVariadicMin"><list><l></l><l></l></list></block></script>
+<script x="20" y="6192" image="blocks/images/block_reportVariadicOr.png" alt="_ block"><block s="reportVariadicOr"><list><l/><l/></list></block></script>
+<script x="20" y="6220" image="blocks/images/block_reportVariadicProduct.png" alt="_ block"><block s="reportVariadicProduct"><list><l></l><l></l></list></block></script>
+<script x="20" y="6250" image="blocks/images/block_reportVariadicSum.png" alt="_ block"><block s="reportVariadicSum"><list><l></l><l></l></list></block></script>
+<script x="20" y="6280" image="blocks/images/block_reportVideo.png" alt="video _ on _ block"><block s="reportVideo"><l><option>motion</option></l><l><option>myself</option></l></block></script>
+<script x="20" y="6311" image="blocks/images/block_setColor.png" alt="set pen color to _ block"><block s="setColor"><color>145,26,68,1</color></block></script>
+<script x="20" y="6347" image="blocks/images/block_setEffect.png" alt="set _ effect to _ block"><block s="setEffect"><l><option>ghost</option></l><l>0</l></block></script>
+<script x="20" y="6384" image="blocks/images/block_setHeading.png" alt="point in direction _ block"><block s="setHeading"><l>90</l></block></script>
+<script x="20" y="6420" image="blocks/images/block_setPan.png" alt="set balance to _ block"><block s="setPan"><l>0</l></block></script>
+<script x="20" y="6456" image="blocks/images/block_setPenColorDimension.png" alt="set pen _ to _ block"><block s="setPenColorDimension"><l><option>hue</option></l><l>50</l></block></script>
+<script x="20" y="6493" image="blocks/images/block_setScale.png" alt="set size to _ % block"><block s="setScale"><l>100</l></block></script>
+<script x="20" y="6529" image="blocks/images/block_setSize.png" alt="set pen size to _ block"><block s="setSize"><l>1</l></block></script>
+<script x="20" y="6565" image="blocks/images/block_setVolume.png" alt="set volume to _ % block"><block s="setVolume"><l>100</l></block></script>
+<script x="20" y="6601" image="blocks/images/block_setXPosition.png" alt="set x to _ block"><block s="setXPosition"><l>0</l></block></script>
+<script x="20" y="6637" image="blocks/images/block_setYPosition.png" alt="set y to _ block"><block s="setYPosition"><l>0</l></block></script>
+<script x="20" y="6673" image="blocks/images/block_show.png" alt="show block"><block s="show"></block></script>
+<script x="20" y="6706" image="blocks/images/block_stopFreq.png" alt="stop frequency block"><block s="stopFreq"></block></script>
+<script x="20" y="6739" image="blocks/images/block_turn.png" alt="turn clockwise _ degrees block"><block s="turn"><l>15</l></block></script>
+<script x="20" y="6777" image="blocks/images/block_turnLeft.png" alt="turn counterclockwise _ degrees block"><block s="turnLeft"><l>15</l></block></script>
+<script x="20" y="6815" image="blocks/images/block_up.png" alt="pen up block"><block s="up"></block></script>
+<script x="20" y="6848" image="blocks/images/block_write.png" alt="write _ size _ block"><block s="write"><l>Hello!</l><l>12</l></block></script>
+<script x="20" y="6884" image="blocks/images/block_xPosition.png" alt="x position block"><block s="xPosition"></block></script>
+<script x="20" y="6911" image="blocks/images/block_yPosition.png" alt="y position block"><block s="yPosition"></block></script>
+</scriptsonly>

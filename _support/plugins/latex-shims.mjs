@@ -19,6 +19,8 @@
 // for `--pdf`, `--tex`, `--typst`, or `--all`. HTML / site / docx
 // builds see the AST untouched.
 
+import { SIZED_CLASS, isInlineImage, sizeImages, widthToPx } from './image-sizing.mjs';
+
 const TEX_BUILD_FLAGS = new Set(['--pdf', '--tex', '-a', '--all']);
 const isLatexBuild = process.argv.some((arg) => TEX_BUILD_FLAGS.has(arg));
 
@@ -27,45 +29,34 @@ const isLatexBuild = process.argv.some((arg) => TEX_BUILD_FLAGS.has(arg));
 // are unlikely to occur as real image widths and the preamble decodes
 // them into the right \snapinline*img macro.
 const SENTINEL_WIDTHS = {
-  'image-inline':       0.001,  // ~1.5 baseline (default inline icon)
-  'image-inline-tall':  0.002,  // ~2.4 baselines (taller hat blocks etc.)
-  'image-1-5x':         0.003,  // ~1.7 baselines
-  'image-2x':           0.004,  // ~2.0 baselines
-  'image-3x':           0.005,  // ~2.5 baselines
-  'image-4x':           0.006,  // ~3.0 baselines
+  'image-inline':       0.001,  // 1.15 baselines (default inline icon)
+  'image-inline-tall':  0.002,  // 1.85 baselines (taller hat blocks etc.)
+  'image-1-5x':         0.003,  // 1.3 baselines
+  'image-2x':           0.004,  // 1.55 baselines
+  'image-3x':           0.005,  // 1.9 baselines
+  'image-4x':           0.006,  // 2.3 baselines
 };
 
-// Block images that don't carry their own `width` attribute default to
-// 30% of \linewidth. Per-image overrides can be set in markdown:
-//
-//     ![alt](path){width=1.5in}
-//     ![alt](path){width=30%}
-//
-// Inch widths are converted to a percentage of the assumed text width
-// below (BLOCK_LINEWIDTH_INCHES) so they fall through the standard
-// myst-to-tex `width=N\linewidth` path.
+// Image widths normally arrive here already resolved to CSS px by the
+// image-sizing plugin (see image-sizing.mjs and docs/images.md). The few
+// block images it can't size (SVGs, remote images) default to 30% of
+// the text width.
 const BLOCK_DEFAULT_WIDTH = '30%';
 
-// Linewidth in inches assumed when converting `Xin` widths to a
-// percentage of \linewidth. With 8.5"-wide US Letter and 0.5" margins
-// (see template.tex's `\usepackage{geometry}`), \linewidth ≈ 7.5in.
-const BLOCK_LINEWIDTH_INCHES = 7.5;
+// Text width assumed when converting absolute widths to the fraction of
+// the text block that myst-to-tex can express. With 8.5"-wide US Letter
+// and 0.5" margins (see template.tex's `\usepackage{geometry}`) the
+// text block is 7.5in = 720 CSS px wide. template.tex resolves these
+// fractions against \textwidth, not the local \linewidth, so an image
+// keeps its size inside grid columns, lists, and quotes.
+const TEXT_WIDTH_PX = 7.5 * 96;
 
-// Convert a width attribute that ends in `in` (inches) to a percentage
-// string. Anything else passes through unchanged.
-//
-// `fraction` is the share of \linewidth the image's container takes up
-// (1 for the page, the column fraction inside a grid cell, where
-// \linewidth is the cell's width). The result is capped at 100% so an
-// image never overflows its container.
-function normalizeWidth(width, fraction = 1) {
-  if (typeof width !== 'string') return width;
-  const m = width.match(/^([\d.]+)\s*in$/i);
-  if (!m) return width;
-  const inches = parseFloat(m[1]);
-  if (!Number.isFinite(inches)) return width;
-  const pct = Math.min(100, (inches / (BLOCK_LINEWIDTH_INCHES * fraction)) * 100);
-  return `${pct.toFixed(2)}%`;
+// Convert an absolute width (px, in, pt, cm, mm) to a percentage of the
+// text width. Percentages and anything unrecognised pass through.
+function normalizeWidth(width, printScale = 1) {
+  const px = widthToPx(width);
+  if (px == null) return width;
+  return `${(((px * printScale) / TEXT_WIDTH_PX) * 100).toFixed(2)}%`;
 }
 
 // Minimal LaTeX special-character escaping for plain text (used by kbd).
@@ -108,6 +99,26 @@ function inlineSentinel(node) {
     if (cls.includes(className)) return SENTINEL_WIDTHS[className];
   }
   return null;
+}
+
+// Images the image-sizing plugin gave a real width to. These are laid
+// out at that width (inline or block, by class) instead of going
+// through the line-height sentinels above.
+function isSized(node) {
+  return classList(node).includes(SIZED_CLASS);
+}
+
+// Should this image flow with the surrounding text in the PDF?
+// A percentage width written in the markdown. It is relative to the
+// image's container, so the sizing plugin leaves it alone.
+function percentWidth(node) {
+  const match = typeof node.width === 'string' && node.width.trim().match(/^([\d.]+)%$/);
+  return match ? parseFloat(match[1]) : null;
+}
+
+function rendersInline(node) {
+  if (isSized(node) || percentWidth(node) != null) return isInlineImage(node);
+  return inlineSentinel(node) != null;
 }
 
 // Walk a subtree and apply `fn` to every image node found.
@@ -279,11 +290,15 @@ function rewriteSymbolsInChildren(parent) {
 const latexShimsTransform = {
   name: 'latex-shims',
   stage: 'document',
-  plugin: (_options, utils) => (tree) => {
+  plugin: (_options, utils) => (tree, vfile) => {
     // Skip transforms entirely on non-LaTeX builds: the mutations below
     // (sentinel widths, raw-tex grid/kbd nodes) would degrade the HTML
     // and Typst renders.
     if (!isLatexBuild) return;
+    // Make sure automatic image widths are in place before we translate
+    // them for LaTeX, regardless of plugin order (this is a no-op if the
+    // image-sizing plugin already ran).
+    sizeImages(tree, vfile);
     // 1. <kbd> -> \kbd{...} (defined in the LaTeX preamble).
     utils.selectAll('keyboard', tree).forEach((node) => {
       const keyText = escapeLatex(gatherText(node));
@@ -318,19 +333,19 @@ const latexShimsTransform = {
       // whatever follows. Use explicit `\n` instead.
       const newChildren = [{ type: 'raw', lang: 'tex', tex: '\n\\begin{snapgrid}\n' }];
       items.forEach((item, idx) => {
-        // Within a grid, an image keeps the width it was given in the
-        // markdown (inch widths are the sizes from the original manual),
-        // measured against the cell rather than the page. Images without
-        // a width fill the column rather than shrinking to
-        // BLOCK_DEFAULT_WIDTH. Either way, flag them so step 5 leaves
-        // the width alone.
+        // Within a grid, images without a size of their own fill the
+        // column rather than shrinking to BLOCK_DEFAULT_WIDTH, and a
+        // percentage width is a share of the column. template.tex
+        // resolves every fraction against the page's text width and
+        // then clamps it to the column, so a column-relative percentage
+        // is converted to a page-relative one here. (Sized images need
+        // nothing: they are clamped to the column in TeX.)
         walkImages(item, (img) => {
-          if (inlineSentinel(img) == null) {
-            img.width = img.width == null
-              ? '100%'
-              : normalizeWidth(img.width, parseFloat(colWidth));
-            img._snapInGrid = true;
-          }
+          if (isSized(img) || isInlineImage(img)) return;
+          const percent = percentWidth(img);
+          if (img.width == null) img.width = '100%';
+          else if (percent != null) img.width = `${(percent * parseFloat(colWidth)).toFixed(2)}%`;
+          img._snapInGrid = true;
         });
         newChildren.push({
           type: 'raw',
@@ -376,14 +391,24 @@ const latexShimsTransform = {
     walkAll(tree, (node) => rewriteSymbolsInChildren(node));
 
     // 5. Image sizing.
-    //    Inline images get a sentinel width that the custom \includegraphics
-    //    redefinition in the preamble decodes back into a height-based,
-    //    raisebox'd \includegraphics. Block images that have no explicit
-    //    width get our reduced default (BLOCK_DEFAULT_WIDTH); explicit
-    //    `Xin` widths from markdown attrs are converted to percentages.
+    //    Images sized by the image-sizing plugin carry a px width, which
+    //    becomes a fraction of the text width. Other inline images (icons
+    //    and buttons with no measurable block text) get a sentinel width
+    //    that the custom \includegraphics redefinition in the preamble
+    //    decodes back into a height-based, raisebox'd \includegraphics.
+    //    Block images with no width at all get BLOCK_DEFAULT_WIDTH.
     utils.selectAll('image', tree).forEach((imageNode) => {
       const sentinel = inlineSentinel(imageNode);
-      if (sentinel != null) {
+      if (isSized(imageNode)) {
+        // Block text prints smaller than it is shown on the web; the
+        // sizing plugin records the ratio for widths it computed.
+        imageNode.width = normalizeWidth(imageNode.width, imageNode.printScale ?? 1);
+        if (isInlineImage(imageNode)) imageNode.align = undefined;
+      } else if (isInlineImage(imageNode) && percentWidth(imageNode) != null) {
+        // An inline image with its own percentage width stays in the
+        // text at that share of the text width.
+        imageNode.align = undefined;
+      } else if (sentinel != null) {
         imageNode.width = sentinel;
         imageNode.align = undefined;
       } else if (imageNode._snapInGrid) {
@@ -411,7 +436,7 @@ const latexShimsTransform = {
       for (let i = 0; i < node.children.length; i++) {
         const child = node.children[i];
         if (child?.type !== 'image' || child._snapInlineWrapped) continue;
-        if (inlineSentinel(child) == null) continue;
+        if (!rendersInline(child)) continue;
         child._snapInlineWrapped = true;
         node.children.splice(i, 0, {
           type: 'raw',
