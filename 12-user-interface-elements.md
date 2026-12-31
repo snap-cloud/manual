@@ -311,8 +311,8 @@ The cloud icon
 {inline alt="image1004.png" width="0.3in"}`images/12-user-interface-elements/image1004.png` shows a
 menu of options relating to your Snap<em>!</em> cloud account. If you are not logged in, you see the
 outline icon
-{img alt="image1004.png" width="0.3in"}`images/12-user-interface-elements/image1004.png` and get
-this menu:
+{inline alt="outline cloud icon" width="0.3in"}`images/12-user-interface-elements/image1004.png` and
+get this menu:
 
 {img alt="image1003.png" width="1.44in"}`images/12-user-interface-elements/image1003.png`
 
@@ -585,7 +585,7 @@ presentation mode button
 
 Still in the tool bar, but above the left edge of the stage, are two buttons that change the size of
 the stage. The first is the `shrink/grow` button. Normally it looks like this:
-{inline alt="image1033.png" width="0.37917in"}`images/12-user-interface-elements/image1033.png`
+{inline alt="image1033.png" width="0.37917in"}`images/12-user-interface-elements/image1033.png`.
 Clicking the button displays the stage at half-normal size horizontally and vertically (so it takes
 up ¼ of its usual area). When the stage is half size the button looks like this:
 {inline alt="image1036.png" width="0.37917in"}`images/12-user-interface-elements/image1036.png` and
@@ -593,12 +593,12 @@ clicking it returns the stage to normal size. The main reason you’d want a hal
 the development process, when you’re assembling scripts with wide input expressions and the normal
 scripting area isn’t wide enough to show the complete script. You’d typically then switch back to
 normal size to try out the project. The next presentation mode button normally looks like this:
-{inline alt="image1035.png" width="0.37917in"}`images/12-user-interface-elements/image1035.png`
+{inline alt="image1035.png" width="0.37917in"}`images/12-user-interface-elements/image1035.png`.
 Clicking the button makes the stage double size in both dimensions and eliminates most of the other
 user interface elements (the palette, the scripting area, the sprite corral, and most of the tool
 bar). When you open a shared project using a link someone has sent you, the project starts in
 presentation mode. While in presentation mode, the button looks like this:
-{inline alt="image1034.png" width="0.37917in"}`images/12-user-interface-elements/image1034.png`
+{inline alt="image1034.png" width="0.37917in"}`images/12-user-interface-elements/image1034.png`.
 Clicking it returns to normal (project development) mode.
 
 :::{index} project control buttons
@@ -1001,7 +1001,9 @@ done in this sprite’s scripting area (that is, other sprites have their own se
 and undoes the most recent, returning the block to its former position, and restoring the previous
 value in the relevant input slot, if any. Once you’ve undropped something, the `redrop` option
 appears, and allows you to repeat the operation you just undid. These menu options are equivalent to
-the and buttons described earlier.
+the {inline alt="undo button" width="0.33333in"}`images/12-user-interface-elements/image1066.png`
+and {inline alt="redo button"}`images/12-user-interface-elements/image1068.png` buttons described
+earlier.
 
 The `clean up` option rearranges the position of scripts so that they are in a single column, with
 the same left margin, and with uniform spacing between scripts. This is a good idea if you can’t
@@ -1277,7 +1279,7 @@ are no more editable items within the current command block will move up or down
 block, respectively.) Here is a sequence of pictures showing the results of repeated right arrow
 keys starting from the position shown above:
 
-{img alt="image1101.png"}`images/12-user-interface-elements/image1101.png`
+{img alt="Four screenshots of the keyboard editor focus moving right through the inputs of move (zot + 4) steps"}`images/12-user-interface-elements/image1102.png`
 
 You can rearrange scripts within the scripting area from the keyboard. Typing shift-arrow keys
 (left, right, up, or down) will move the current script. If you move it onto another script, the two
