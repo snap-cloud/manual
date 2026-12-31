@@ -1,12 +1,12 @@
 import { readFileSync } from 'node:fs';
-import yaml from 'js-yaml';
+import { load as loadYaml } from 'js-yaml';
 
 const blockHelp = {
   name: "block-help",
   arg: { type: String },
   run(data, vfile, ctx) {
     const yamlPath = vfile?.path?.replace(/\.md$/, '.yml');
-    const partial = yaml.load(readFileSync(yamlPath, 'utf8')) ?? {};
+    const partial = loadYaml(readFileSync(yamlPath, 'utf8')) ?? {};
     const {
       block_description = "No description",
       label = "Unknown block",
