@@ -643,7 +643,7 @@ periods are added together.
 
 It turns out to be more useful to measure the reciprocal of the period, in our case, 48000/14 or
 about 3429 *cycles per second.* Another name for “cycles per second” is “Hertz,” abbreviated Hz, so
-our sound has a component at 3249 Hz. As a musical note, that’s about an A (a little flat), four
+our sound has a component at 3429 Hz. As a musical note, that’s about an A (a little flat), four
 octaves above middle C. (Don’t worry too much about the note being a little off; remember that the
 14-sample period was just eyeballed and is unlikely to be exactly right.)
 

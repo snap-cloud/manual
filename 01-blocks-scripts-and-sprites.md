@@ -83,7 +83,8 @@ used only at the top of the script; its distinctive shape is meant to remind you
     loaded, this block doesn’t test whether the condition in its hexagonal input slot is true, so
     the script beneath it will not run, until some *other* script in the project runs (because, for
     example, you click the green flag). When {index}`generic when` blocks are disabled, the stop
-    sign {index}`stop sign, square` will be {index}`square <square stop sign>` instead of octagonal.
+    {index}`sign <stop sign; square>` will be {index}`square <square stop sign>` instead of
+    octagonal.
 
 The other blocks in our example script are *command* blocks. Each {index}`command block` corresponds
 to an action that Snap<em>!</em> already knows how to carry out. For example, the block
@@ -1488,8 +1489,8 @@ The **pixels library** has one block:
 
 Costumes are first class data in Snap<em>!</em>. Most of the processing of costume data is done by
 primitive blocks in the Looks category. (See page @sec-media-computation-with-costumes.) This
-library provides Snap<em>!</em>, which takes a picture using your computer’s camera and reports it
-as a costume.
+library provides `snap`, which takes a picture using your computer’s camera and reports it as a
+costume.
 
 The bar charts library has these blocks:
 :::{index} bar charts library

@@ -405,7 +405,7 @@ The `Stage size…` option lets you set the size of the *full-size* stage in pix
 in half-size or double-size (presentation mode), the stage size values don’t change; they always
 reflect the full-size stage.
 
-The `Microphone resolution…` option sets the buffer size used by the microphone block in Settings.
+The `Microphone resolution…` option sets the buffer size used by the microphone block in Sensing.
 “Resolution” is an accurate name if you are getting frequency domain samples; the more samples, the
 narrower the range of frequencies in each sample. In the time domain, the buffer size determines the
 length of time over which samples are collected.
