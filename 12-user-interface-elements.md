@@ -266,7 +266,7 @@ interfaces, replacing specific hardware libraries in versions before 7.0.
 
 When you click on the one-line description of a library, you are shown the actual blocks in the
 library and a longer explanation of its purpose. You can browse the libraries to find one that will
-satisfy your needs. The libraries are described in detail in Section I.H, @sec-libraries.
+satisfy your needs. The libraries are described in detail in @sec-libraries.
 
 The "`Costumes…`" option opens a browser into the costume library:
 
@@ -456,10 +456,10 @@ of 𝜋, so that you don’t need to see anything until the final result. While 
 that normally shows a green flag instead shows a green lightning bolt. (But when ⚑ clicked hat
 blocks still activate when the button is clicked.)
 
-Visible stepping enables the slowed-down script evaluation described in Chapter I. Checking this
-option is equivalent to clicking the footprint button above the scripting area. You don’t want this
-on except when you’re actively debugging, because even the fastest setting of the slider is still
-slowed a lot.
+Visible stepping enables the slowed-down script evaluation described in @sec-visible-stepping.
+Checking this option is equivalent to clicking the footprint button above the scripting area. You
+don’t want this on except when you’re actively debugging, because even the fastest setting of the
+slider is still slowed a lot.
 
 (sec-para-log-pen-vectors)=
 `Log pen vectors` tells Snap<em>!</em> to remember lines drawn by sprites as exact vectors, rather
@@ -494,7 +494,7 @@ than the shaded, somewhat 3D-looking normal blocks). The monochrome blocks are t
 “flat” in the name of this option. The only thing to be said for this option is that, because of the
 white background, it may blend in better with the rest of a web page when a Snap<em>!</em> project
 is run in a frame in a larger page. (I confess I used it to make the picture of blocks faded all the
-way to just text two pages ago, though.)
+way to just text in the description of the `Fade blocks…` option above, though.)
 
 The final group of settings change the way Snap<em>!</em> interprets your program; they are saved
 with the project, so anyone who runs your project will experience the same behavior.
@@ -556,8 +556,8 @@ buttons in the palette.
 
 The `HSL pen color model` option changes the `set pen`, `change pen`, and `pen` blocks to provide
 menu options hue, saturation, and lightness instead of hue, saturation, and brightness (a/k/a
-value). Note: the name “saturation” means something different in HSL from in HSV! See Appendix A for
-all the information you need about colors.
+value). Note: the name “saturation” means something different in HSL from in HSV! See [Appendix
+A](#sec-appendix-a-colors) for all the information you need about colors.
 
 The `Disable click-to-run` option tells Snap<em>!</em> to ignore user mouse clicks on blocks and
 scripts if it would ordinarily run the block or script. (Right-clicking and dragging still work, and
@@ -641,7 +641,7 @@ become a play button:
 Clicking it while in this form resumes the suspended scripts. There is also a pause all block in the
 Control palette that can be inserted in a script to suspend all scripts; this provides the essence
 of a breakpoint debugging capability. The use of the pause button is slightly different in visible
-stepping mode, described in Chapter I.
+stepping mode, described in @sec-visible-stepping.
 
 The stop button
 {inline alt="image1047.png" width="0.37917in"}`images/12-user-interface-elements/image1047.png`
@@ -964,7 +964,7 @@ If the script does *not* start with a hat block, or you clicked on a reporter, t
 option: ringify (and, if there is already a grey ring around the block or script, unringify).
 Ringify surrounds the block (reporter) or the entire script (command) with a grey ring, meaning that
 the block(s) inside the ring are themselves data, as an input to a higher order procedure, rather
-than something to be evaluated within the script. See Chapter VI, Procedures as Data.
+than something to be evaluated within the script. See [Chapter 6, Procedures as Data](#sec-ch06).
 
 Clicking a *custom* block in a script gives a similar but different menu:
 
@@ -1029,8 +1029,7 @@ Comments have their own context menu, with obvious meanings:
 
 {img alt="image1080.png" width="1.49in"}`images/12-user-interface-elements/image1080.png`
 
-Back to the options in the menu for the background of the scripting area (picture on the previous
-page):
+Back to the options in the menu for the background of the scripting area (pictured above):
 
 The `scripts pic…` option saves, or opens a new browser tab with, a picture of *all* scripts in the
 scripting area, just as they appear, but without the grey striped background. Note that “all scripts

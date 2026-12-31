@@ -84,8 +84,8 @@ The third slot is for the *definition* of the new block. This is a (ringed) scri
 script.
 
 So far we know the block’s label, parameters, and script. There are other things to specify about
-the block, and one purpose of the block upvar is to allow that. In the example on the previous page,
-there are four set `_ of block _ to _` blocks, reproduced below for your convenience:
+the block, and one purpose of the block upvar is to allow that. In the example above, there are four
+set `_ of block _ to _` blocks, reproduced below for your convenience:
 
 {img alt="image951.png"}`images/11-metaprogramming/image951.png`
 
@@ -173,10 +173,10 @@ It’s analogous to using explicit formal parameters when you nest calls to high
 
 Note: Ordinarily, when you call a function that reports a (ringed) procedure, that procedure was
 created in some specific environment, and has access to that environment’s variables. This is how
-instance variables (fields) work in object oriented programming (Chapter VIII). But the procedures
-made by join of a syntax tree have no associated environment, not even the one containing global
-variables. That doesn’t matter if the procedure will use only its own input variables, but for
-access to other variables, use
+instance variables (fields) work in object oriented programming ([Chapter 8](#sec-ch08)). But the
+procedures made by join of a syntax tree have no associated environment, not even the one containing
+global variables. That doesn’t matter if the procedure will use only its own input variables, but
+for access to other variables, use
 
 :::{index} macros
 of block (sensing)
@@ -203,8 +203,8 @@ implicitly, its continuation.
 
 Snap<em>!</em> has long had the first part of this, the ability to make inputs unevaluated. In
 version 8.0 we add the ability to run code in the context of another procedure, just as we can run
-code in the context of another sprite, using the same mechanism: the of block. In the example on the
-previous page, the if \_ report \_ caller \_ block runs a report block, but not in its own context;
+code in the context of another sprite, using the same mechanism: the of block. In the `fizzbuzz`
+example above, the if \_ report \_ caller \_ block runs a report block, but not in its own context;
 it causes *the `fizzbuzz` block* to report “fizz” or “buzz” as appropriate. (Yes, we know that the
 rules implemented here are simplified compared to the real game.) It doesn’t just report out of the
 entire toplevel script; you can see that map is able to prepend “The answer is” to each reported

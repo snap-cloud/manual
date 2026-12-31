@@ -74,7 +74,7 @@ called block is filled with the same value:
 
 If the number of inputs provided is neither one nor the number of empty slots, then there is no
 automatic filling of empty slots. (Instead you must use explicit parameters in the ring, as
-discussed in Section C below.)
+discussed in @sec-formal-parameters below.)
 
 An even more important thing to notice about these examples is the *`ring`* around the Reporter-type
 input slots in `call` and `map` above. This notation indicates that *the block itself,* not the
@@ -158,11 +158,12 @@ Then, in the long dialog, choose the appropriate Procedure type. The third row o
 ring in the shape of each block type (jigsaw for Commands, oval for Reporters, and hexagonal for
 Predicates). In practice, though, in the case of Commands it’s more common to choose the C-shaped
 slot on the fourth row, because this “container” for command scripts is familiar to Scratch users.
-Technically the C-shaped slot is an *unevaluated* procedure type, something discussed in Section E
-below. The two Command-related input types (inline and C-shaped) are connected by the fact that if a
-variable, an `item ( ) of ( )` block, or a custom Reporter block is dropped onto a C-shaped slot of
-a custom block, it turns into an inline slot, as in the `repeater` block’s recursive call above.
-(Other built-in Reporters can’t report scripts, so they aren’t accepted in a C-shaped slot.)
+Technically the C-shaped slot is an *unevaluated* procedure type, something discussed in
+@sec-special-forms below. The two Command-related input types (inline and C-shaped) are connected by
+the fact that if a variable, an `item ( ) of ( )` block, or a custom Reporter block is dropped onto
+a C-shaped slot of a custom block, it turns into an inline slot, as in the `repeater` block’s
+recursive call above. (Other built-in Reporters can’t report scripts, so they aren’t accepted in a
+C-shaped slot.)
 
 {img alt="image709.png" scale="0.85"}`images/06-procedures-as-data/image709.png`
 
@@ -329,6 +330,7 @@ Procedure type
 sophistication
 :::
 
+(sec-special-forms)=
 ## Special Forms
 
 The primitive `if else` block has two C-shaped command slots and chooses one or the other depending

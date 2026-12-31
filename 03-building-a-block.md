@@ -207,11 +207,11 @@ For more on recursion, see *Thinking Recursively* by {index}`Eric Roberts<single
 
 ## Block Libraries
 
-When you save a project (see Chapter II above), any custom blocks you’ve made are saved with it. But
-sometimes you’d like to save a collection of blocks that you expect to be useful in more than one
-project. Perhaps your blocks implement a particular data structure (a stack, or a dictionary, etc.),
-or they’re the framework for building a multilevel game. Such a collection of blocks is called a
-*block library.*
+When you save a project (see [Chapter 2](#sec-ch02)), any custom blocks you’ve made are saved with
+it. But sometimes you’d like to save a collection of blocks that you expect to be useful in more
+than one project. Perhaps your blocks implement a particular data structure (a stack, or a
+dictionary, etc.), or they’re the framework for building a multilevel game. Such a collection of
+blocks is called a *block library.*
 
 To create a block library, choose "`Export blocks…`" from the "`File`" menu. You then see a window
 like this:
