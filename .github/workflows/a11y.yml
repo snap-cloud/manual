@@ -7,13 +7,13 @@ jobs:
   check-a11y:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # - name: Run Accessibility Checks
       #   uses: berkeley-cdss/myst-a11y@v1
       # using: "composite"
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
 
@@ -26,8 +26,9 @@ jobs:
       - name: Install Dependencies
         shell: bash
         run: |
-          # Global tools needed for the action logic
-          npm install -g mystmd @axe-core/cli http-server wait-on
+          # Global tools needed for the action logic. MyST itself comes
+          # from package-lock.json (below) so it matches local builds.
+          npm install -g @axe-core/cli http-server wait-on
           npx browser-driver-manager install chrome
 
           # Handle dependencies being aware of environment
@@ -54,7 +55,7 @@ jobs:
           npm run styles:build
 
           # Run the build
-          myst build --html
+          npx myst build --html
 
           mkdir -p staging
           cp -r _build/html/* staging/
@@ -90,7 +91,7 @@ jobs:
 
       - name: Upload Accessibility Report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: axe-report
           path: |

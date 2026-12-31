@@ -39,7 +39,7 @@
 
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
-import yaml from 'js-yaml';
+import { load as loadYaml } from 'js-yaml';
 
 // Keep in sync with _support/scripts/measure-images.py.
 export const TARGET_TEXT_PX = 12; // what block labels should render at on the web
@@ -111,7 +111,7 @@ function loadOverrides(root) {
   const exact = new Map();
   const globs = [];
   if (!existsSync(file)) return { exact, globs };
-  const data = yaml.load(readFileSync(file, 'utf8')) ?? {};
+  const data = loadYaml(readFileSync(file, 'utf8')) ?? {};
   for (const [key, raw] of Object.entries(data)) {
     // `none` (or 0) means "this image has no meaningful zoom; don't
     // auto-size it", which is different from having no override at all.

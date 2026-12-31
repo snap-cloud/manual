@@ -29,6 +29,7 @@ project:
       title: Download Blocks Reference
   plugins:
     - https://github.com/choldgraf/myst-substitutions/releases/download/v0.1/index.mjs
+    - _support/plugins/html-comments.mjs
     - _support/plugins/inline-image.mjs
     - _support/plugins/block-help.mjs
     - _support/plugins/snap-role.mjs

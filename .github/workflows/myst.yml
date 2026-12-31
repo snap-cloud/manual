@@ -15,20 +15,22 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
 
+      # MyST, Jupyter Book and Sass are pinned in package-lock.json, so CI
+      # and local builds use exactly the same versions. Don't also install
+      # mystmd globally: a second copy at a different version is how local
+      # and CI output drift apart.
       - name: Install MyST and dependencies
-        run: |
-          npm install
-          npm install -g mystmd
+        run: npm ci
 
-      - name: Print MyST version
-        run: myst --version
+      - name: Print tool versions
+        run: npm run versions
 
       # The PDF builds compile under LuaLaTeX and rely on
       # \DocumentMetadata, which the LaTeX kernel only ships with
@@ -43,18 +45,9 @@ jobs:
       # combination broke the 2025→2026 rollover). At rollover: bump
       # texlive_version and re-check the package list for renames.
       #
-      # Package list rationale: the *recommended* collections cover
-      # nearly everything we need (geometry, hyperref, bookmark,
-      # natbib, pgf/tikz, ulem, fontspec, xcolor, lualatex-math, …);
-      # collection-luatex pulls in luaotfload + the LuaLaTeX engine
-      # itself. The standalone packages below are the ones not in
-      # those collections. We deliberately avoid collection-latexextra
-      # / collection-fontsextra (~2,700 extra packages, ~12 min, and
-      # one of them tripped up format-file generation in TL 2025).
-      #
-      # TL 2026 renames: pdfmanagement-testphase -> pdfmanagement,
-      # sourceserifpro -> sourceserif (ships a sourceserifpro.sty
-      # compatibility alias, so template.tex is unchanged).
+      # The package list lives in _latex-template/texlive-packages.txt,
+      # which _support/scripts/install-texlive.sh also uses for local
+      # installs.
       - name: Install TeX Live 2026
         uses: zauguin/install-texlive@v4
         with:
@@ -63,30 +56,13 @@ jobs:
           # mirror probe has been failing intermittently with
           # "No mirror available"; hardcoding RIT bypasses it.
           repository: https://mirrors.rit.edu/CTAN/systems/texlive/tlnet/
-          packages: >-
-            scheme-basic
-            collection-latexrecommended
-            collection-fontsrecommended
-            collection-luatex
-            latexmk
-            caption
-            changepage
-            enumitem
-            fontawesome5
-            framed
-            iftex
-            imakeidx
-            pdfmanagement
-            sourceserif
-            tagpdf
-            textpos
-            ulem
+          package_file: _latex-template/texlive-packages.txt
 
       # Run npm build to compile the custom SASS
       - name: Build HTML
         run: |
           npm run styles:build
-          myst build --html --ci --max-size-webp 0
+          npx myst build --html --ci --max-size-webp 0
 
       # Image shrinking is currently disabled. The 75% downscale was
       # still visibly blurry on block screenshots; we accept the
@@ -104,7 +80,7 @@ jobs:
       # blocks reference pages. Revisit if we add more PDF variants or want to enforce all of them.
       - name: Build PDF
         run: |
-          myst build --pdf --ci
+          npx myst build --pdf --ci
           # myst-cli swallows latexmk's non-zero exit, so verify the
           # expected PDF actually landed in output/. Without this the
           # workflow only fails at upload time, far away from the
@@ -118,7 +94,7 @@ jobs:
       # .log files. Keep them when the build fails.
       - name: Upload LaTeX logs
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: latex-logs
           path: |
@@ -142,7 +118,7 @@ jobs:
       # avoid filling up artifact storage.
       - name: Upload PDF artifacts
         if: github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: snap-manual-pdfs
           path: |
