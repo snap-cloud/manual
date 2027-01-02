@@ -44,19 +44,19 @@
     <loc>http://pre.render/user-interface-elements</loc>
   </url>
   <url>
+    <loc>http://pre.render/appendix/libraries</loc>
+  </url>
+  <url>
     <loc>http://pre.render/appendix/a-snap-color-library</loc>
   </url>
   <url>
     <loc>http://pre.render/appendix/b-apl-features</loc>
   </url>
   <url>
+    <loc>http://pre.render/appendix/c-3d-beetle</loc>
+  </url>
+  <url>
     <loc>http://pre.render/appendix/community</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/appendix/libraries</loc>
-  </url>
-  <url>
-    <loc>http://pre.render/appendix/libraries/beetle</loc>
   </url>
   <url>
     <loc>http://pre.render/blocks</loc>
