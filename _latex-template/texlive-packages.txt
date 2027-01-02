@@ -1,0 +1,31 @@
+# TeX Live packages needed to build the PDFs.
+#
+# This is the single list used by both CI (.github/workflows/myst.yml) and
+# local installs (_support/scripts/install-texlive.sh), so the two cannot
+# drift apart. One package or collection per line; `#` starts a comment.
+#
+# The *recommended* collections cover nearly everything (geometry, hyperref,
+# bookmark, natbib, pgf/tikz, fontspec, xcolor, lualatex-math, ...), and
+# collection-luatex brings luaotfload and the LuaLaTeX engine. The standalone
+# packages below are the ones not in those collections. We deliberately avoid
+# collection-latexextra / collection-fontsextra (~2,700 extra packages).
+#
+# TeX Live 2026 renames: pdfmanagement-testphase -> pdfmanagement,
+# sourceserifpro -> sourceserif (which still ships sourceserifpro.sty).
+scheme-basic
+collection-latexrecommended
+collection-fontsrecommended
+collection-luatex
+latexmk
+caption
+changepage
+enumitem
+fontawesome5
+framed
+iftex
+imakeidx
+pdfmanagement
+sourceserif
+tagpdf
+textpos
+ulem

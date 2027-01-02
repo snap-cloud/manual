@@ -95,19 +95,39 @@ This version of the Snap! manual is built using [Jupyter Book 2][jb2] via [MyST 
 
 ### Installation
 
-You need [Node.js][nodejs] (v18+) to install MyST:
+You need [Node.js][nodejs] 24 (the version in [`.tool-versions`](./.tool-versions);
+anything from 20.19 up works). Then, from the project root:
 
 ```shell
-npm install -g mystmd
+npm install
 ```
+
+That installs MyST (`mystmd`), Jupyter Book and Sass at the exact versions
+recorded in `package-lock.json`, the same ones CI builds with. Run them
+through `npm run ...` or `npx` (`npx myst ...`, `npx jupyter-book ...`).
+`npm run versions` prints what you have.
+
+> [!IMPORTANT]
+> Don't also `npm install -g mystmd`. A global copy is a second, separately
+> versioned MyST, and that is what causes "Update available!" notices and
+> output that differs from CI. If you already have one, remove it with
+> `npm uninstall -g mystmd` (or always use `npx myst`).
+
+To move the project to newer releases, run
+`npm install -D mystmd@latest jupyter-book@latest sass@latest js-yaml@latest`,
+rebuild, check the site and PDF, and commit `package.json` and
+`package-lock.json`.
 
 [nodejs]: https://nodejs.org
 
 macOS (via Homebrew):
 ```shell
 brew install node
-npm install -g mystmd
+npm install
 ```
+
+Building the PDFs also needs a current TeX Live; see
+[Building the PDF locally](./docs/latex.md#building-the-pdf-locally).
 
 It is also recommended to install the [MyST VSCode extension][myst_vscode].
 
@@ -119,8 +139,6 @@ It is also recommended to install the [MyST VSCode extension][myst_vscode].
 
 ```shell
 npm run dev
-# OR
-jupyter-book start
 ```
 
 This builds the web version and opens it in the browser.
@@ -129,15 +147,16 @@ The page reloads automatically as you save changes.
 **To build the final HTML:**
 
 ```shell
-jupyter-book build --html
+npm run build
 ```
 
 Output is placed in `_build/html/`.
 
-**To build the PDFs (requires a TeX Live install):**
+**To build the PDFs (requires TeX Live 2026 or newer):**
 
 ```shell
-jupyter-book build --pdf
+_support/scripts/install-texlive.sh   # once, to get TeX Live
+npx myst build --pdf
 ```
 
 This produces three PDFs in `output/`:
