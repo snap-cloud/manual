@@ -205,6 +205,7 @@ book:
     - appendix/libraries/index.md
     - appendix/a-snap-color-library/index.md
     - appendix/b-apl-features/index.md
+    - appendix/c-3d-beetle/index.md
     # TODO: SciSnap! and TuneScope libraries
     - appendix/community/index.md
     - blocks/index.md
