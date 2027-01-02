@@ -113,7 +113,7 @@ containing only the even numbers from the original list:[^primitives]
 
 [^primitives]: Note to users of earlier versions: From the beginning, there has been a tension in
     our work between the desire to provide tools such as `for` (used in this example) and the higher
-    order functions introduced on the next page as primitives, to be used as easily as other
+    order functions introduced in the next section as primitives, to be used as easily as other
     primitives, and the desire to show how readily such tools can be implemented in Snap<em>!</em>
     itself. This is one instance of our general pedagogic understanding that learners should both
     use abstractions and be permitted to see beneath the abstraction barrier. Until version 5.0, we
