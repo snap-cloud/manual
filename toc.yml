@@ -17,18 +17,17 @@ project:
     - file: 12-user-interface-elements.md
     - title: Appendix
       children:
+        # Unlettered overview of the libraries; the lettered appendices follow.
+        - file: appendix/libraries/index.md
         - file: appendix/a-snap-color-library.md
         - file: appendix/b-apl-features.md
+        - file: appendix/c-3d-beetle.md
         - title: Community
           children:
             - file: appendix/community/index.md
             # Disabled until I write these.
             # - file: appendix/community/students.md
             # - file: appendix/community/teachers.md
-        - title: Libraries
-          children:
-            - file: appendix/libraries/index.md
-            - file: appendix/libraries/beetle.md
     # Consider Auto-generating this, but it should match the actual Snap! palette.
     - title: Blocks
       children:
