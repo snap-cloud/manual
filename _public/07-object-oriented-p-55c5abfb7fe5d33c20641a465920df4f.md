@@ -155,11 +155,11 @@ and "`this sprite only`" blocks. (For custom blocks, the corresponding methods a
 seen in the Block Editor.)
 
 The way to send a message to a sprite (or the stage) is with the <code>tell ( ) to ( )</code> block
-(for command messages) or the <code>say ( )</code> block (for reporter messages).
-
-{img alt="image749.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image749.png`
+(for command messages) or the <code>ask ( ) for ( )</code> block (for reporter messages).
 
 {img alt="image750.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image750.png`
+
+{img alt="for each item in my neighbors: tell ( ) to move 10 steps; set positions to map (ask ( ) for list x position, y position) over my other sprites" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image751.png`
 
 A small point to note in the examples above: all dropdown menus include an empty entry at the top,
 which can be selected for use in higher order procedures like the <code>for each</code> and
@@ -169,7 +169,7 @@ sprites)</code> is used to fill the blank space in turn.
 By the way, if you want a list of *all* the sprites, including this sprite, you can use either of
 these:
 
-{img alt="image751.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image751.png`
+{img alt="(my self) in front of (my other sprites), and ask Stage for (my other sprites)" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image752.png`
 
 <code>Tell ( )</code> and <code>ask ( ) and wait</code> wait until the other sprite has carried out
 its method before this sprite’s script continues. (That has to be the case for <code>ask ( ) and
@@ -258,9 +258,9 @@ a *setter.*
 
 In Snap<em>!</em> we allow virtually all attributes to be examined. But instead of adding dozens of
 reporters, we use a more uniform interface for attributes: The {index}`my block`’s menu (in
-{span .mono}`Sensing`); see @sec-image-list-of-attributes includes many of the attributes of a
-sprite. It serves as a general getter for those attributes, e.g., <code>my (anchor)</code> to find
-the sprite, if any, to which this sprite is attached in a nesting arrangement (see
+{span .mono}`Sensing`; see @sec-list-of-attributes) includes many of the attributes of a sprite. It
+serves as a general getter for those attributes, e.g., <code>my (anchor)</code> to find the sprite,
+if any, to which this sprite is attached in a nesting arrangement (see
 @nesting-sprites-anchors-and-parts). Similarly, the same <code>set ( ) to ( )</code> block used to
 set variable values allows setting some sprite attributes.
 
@@ -311,7 +311,7 @@ of ( )</code> block in the {span .mono}`Control` palette that creates and report
 And sprites have a “parent” attribute that can be set, like any attribute, thereby *changing* the
 parent of an existing sprite.
 
-{img alt="image766.png"}`images/07-object-oriented-programming-with-sprites/image766.png`
+{img alt="Sprite context menu with clone selected, a new clone of (myself) block, and setting my parent with the set block"}`images/07-object-oriented-programming-with-sprites/image767.png`
 
 :::{index} inherit block
 :::
@@ -381,6 +381,7 @@ the message was delegated.
 `center y` (in `my` block)
 :::
 
+(sec-list-of-attributes)=
 ## List of attributes
 
 ::::{grid} 2
@@ -537,18 +538,20 @@ The resulting costumes can be used with <code>switch to costume ( )</code> and s
 
 Finally, you can use pictures from your computer’s camera in your projects using these blocks:
 
+{img alt="video (motion) on (myself) and set video transparency to (50) blocks" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image806.png`
 
 Using the <code>video (motion) on (myself)</code> block turns on the camera and displays what it
 sees on the stage, regardless of the inputs given. The camera remains on until you click the red
 stop button, your program runs the <code>stop all</code> block, or you turn it off explicitly with
 the
-{inline alt="image814.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image814.png`
-block. The video image on the stage is partly ghosted, to an extent determined by the
-{inline alt="image813.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image813.png`
-<code>set video transparency to ( )</code> block, whose input really is transparency and not
-opacity. (Small numbers make the video more visible.) By default, the video image is mirrored, like
-the selfie camera on your cell phone: When you raise your left hand, your image raises its right
-hand. You can control this mirroring with the block.
+{inline alt="set video capture to (false) block" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image813.png`
+block. The video image on the stage is partly ghosted, to an extent determined by the <code>set
+video transparency to ( )</code> block, whose input really is transparency and not opacity. (Small
+numbers make the video more visible.) By default, the video image is mirrored, like the selfie
+camera on your cell phone: When you raise your left hand, your image raises its right hand. You can
+control this mirroring with the
+{inline alt="set mirror video to (true) block" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image814.png`
+block.
 
 The <code>video snap on</code> block then takes a still picture from the camera, and trims it to fit
 on the selected sprite. (<code>Video snap on</code> stage means to use the entire stage-sized
@@ -608,12 +611,12 @@ but you’ll see shortly how to find out or control the sample size on your comp
 {img alt="image825.png" scale="1.15"}`images/07-object-oriented-programming-with-sprites/image825.png`
 
 Just as the *pixel* is the smallest piece of a picture, the *sample* is the smallest piece of a
-sound
-{inline alt="image826.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image826.png`.
-It says here: that on my computer, 48,000 samples are recorded per second, so each sample is
-1/48,000 of a second. The value of a sample is between -1 and 1, and represents the sound pressure
-on the microphone—how hard the air is pushing—at that instant. (You can skip the next few paragraphs
-if you know about Fourier analysis.) Here’s a picture of 400 samples:
+sound. It says here:
+{inline alt="microphone (sample rate) block reporting 48000" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image826.png`
+that on my computer, 48,000 samples are recorded per second, so each sample is 1/48,000 of a second.
+The value of a sample is between -1 and 1, and represents the sound pressure on the microphone—how
+hard the air is pushing—at that instant. (You can skip the next few paragraphs if you know about
+Fourier analysis.) Here’s a picture of 400 samples:
 
 {img alt="image827.png" width="6.00in"}`images/07-object-oriented-programming-with-sprites/image827.png`
 
@@ -621,10 +624,10 @@ In this graph, the *x* axis represents the time at which each sample was measure
 measures the value of the sample at that time. The first obvious thing about this graph is that it
 has a lot of ups and downs. The most basic up-and-down function is the *sine wave:*
 
+{img alt="Graph of a sine wave" width="2.78in"}`images/07-object-oriented-programming-with-sprites/image829.png`
+
 Every periodic function (more or less, any sample that sounds like music rather than sounding like
 static) is composed of a sum of sine waves of different frequencies.
-
-{img alt="image829.png" width="2.78in"}`images/07-object-oriented-programming-with-sprites/image829.png`
 
 Look back at the graph of our sampled sound. There is a green dot every seven samples. There’s
 nothing magic about the number seven; I tried different values until I found one that looked right.

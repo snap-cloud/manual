@@ -104,11 +104,11 @@ block, because the block upvar is local to that script. You can’t later say, f
 
 because the copy of the hexagon block in this instruction counts as “using” it.
 
-{img alt="image953.png"}`images/11-metaprogramming/image953.png`
-
 The of block reporter is useful to copy attributes from one block to another, as we copied the
 definition of square, modified it, and used it to define hexagon. Some of the values this block
 reports are a little unfriendly:
+
+{img alt="(category) of block (hexagon) reporting 1"}`images/11-metaprogramming/image953.png`
 
 “1”? Yes, this block reports *numbers* instead of names for category, type, and scope. The reason is
 that maybe someday we’ll have translations to other languages for custom category names, as we
@@ -157,17 +157,16 @@ isn’t in the palette yet. So you do this:
 {img alt="image972.png"}`images/11-metaprogramming/image972.png`
 
 Yes, you put block in the define, but it gets changed into this script in the resulting definition.
+You could use this script directly in a simple case like this, but in a complicated case with a
+recursive call inside a ring inside the one giving the block definition, this script always means
+the innermost ring. But the upvar means the outer ring; note how the definition of `blockify`
+automatically creates a script variable to hold the outer environment.
 
 {img alt="image973.png"}`images/11-metaprogramming/image973.png`
 
 {img alt="image974.png"}`images/11-metaprogramming/image974.png`
 
 {img alt="image975.png" width="3.11in"}`images/11-metaprogramming/image975.png`
-
-You could use this script directly in a simple case like this, but in a complicated case with a
-recursive call inside a ring inside the one giving the block definition, this script always means
-the innermost ring. But the upvar means the outer ring; note how the definition of `blockify`
-automatically creates a script variable to hold the outer environment.
 
 It’s analogous to using explicit formal parameters when you nest calls to higher order functions.
 
@@ -177,6 +176,7 @@ instance variables (fields) work in object oriented programming ([Chapter 8](#se
 procedures made by join of a syntax tree have no associated environment, not even the one containing
 global variables. That doesn’t matter if the procedure will use only its own input variables, but
 for access to other variables, use
+{inline alt="(join input list: (syntax tree)) of (this script) block"}`images/11-metaprogramming/image992.png`.
 
 :::{index} macros
 of block (sensing)
@@ -209,8 +209,6 @@ it causes *the `fizzbuzz` block* to report “fizz” or “buzz” as appropria
 rules implemented here are simplified compared to the real game.) It doesn’t just report out of the
 entire toplevel script; you can see that map is able to prepend “The answer is” to each reported
 value.
-
-{img alt="image992.png"}`images/11-metaprogramming/image992.png`
 
 This macro capability isn’t fully implemented. First, we shouldn’t have to use the calling script as
 an explicit input to the macro. In a later release, this will be fixed; when defining a block you’ll

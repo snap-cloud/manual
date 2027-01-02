@@ -124,12 +124,12 @@ Certain primitive blocks have *pulldown* inputs, either *read-only*, like the in
 (indicated by the white input slot), which means that the user can type in an arbitrary input
 instead of using the pulldown menu.
 
-{img alt="image663.png" width="0.83in"}`images/05-typed-inputs/image663.png`
-
 Custom blocks can also have such inputs. To make a pulldown input, open the long form input dialog,
 choose a text type ({span .mono}`Any`, {span .mono}`Text`, or {span .mono}`Number`) and click the
 {inline alt="image658.png" width="0.13194in"}`images/05-typed-inputs/image658.png` icon in the
 bottom right corner, or {span .mono}`control/right-click` in the dialog. You will see this menu:
+
+{img alt="Input slot options menu: options, read-only, menu, special" width="0.83in"}`images/05-typed-inputs/image663.png`
 
 Click the "`read-only`" checkbox if you want a read-only pulldown input. Then from the same menu,
 choose "`options…`" to get this dialog box:
@@ -201,8 +201,6 @@ editor, an input with name “size” and default value 10 looks like this:
 
 {img alt="image678.png"}`images/05-typed-inputs/image678.png`
 
-{img alt="image679.png" scale="1.15"}`images/05-typed-inputs/image679.png`
-
 The "`Multiple inputs`" option: The <code>list</code> block introduced earlier accepts any number of
 inputs to specify the items of the new list. To allow this, Snap<em>!</em> introduces the arrowhead
 notation (⏴⏵) that expands and contracts the block, adding and removing input slots.
@@ -212,6 +210,8 @@ blocks made by the Snap<em>!</em> user have that capability, too. If you choose 
 fewer slots (as few as zero) may be used. When the block runs, all of the values in all of the slots
 for this input name are collected into a list, and the value of the input as seen inside the script
 is that list of values:
+
+{img alt="A block with a multiple-input slot named all, and the list of its input values Blue, Jay, Way" scale="1.15"}`images/05-typed-inputs/image679.png`
 
 The ellipsis (…) in the orange input slot name box in the prototype indicates a multiple or
 *variadic* input.
@@ -239,8 +239,6 @@ to avoid confusion, such as <code>my for</code> as above.
 We have mentioned three notations that can appear in an input slot in the prototype to remind you of
 what kind of input this is. Here is the complete list of such notations:
 
-{img alt="image685.png" width="0.73in"}`images/05-typed-inputs/image685.png`
-
 - = default value
 - … multiple input
 - ↑ upvar
@@ -266,7 +264,9 @@ that’s expecting an input slot name. The dialog will then change to look like 
 {img alt="image689.png" scale="0.85"}`images/05-typed-inputs/image689.png`
 
 The important part to notice is the arrowhead that has appeared at the right end of the text box.
-Click it to see the menu shown here at the left.
+Click it to see the menu shown here.
+
+{img alt="Menu of title-text symbols" width="0.73in"}`images/05-typed-inputs/image685.png`
 
 Choose one of the symbols. The result will have the symbol you want:
 {inline alt="image688.png" class="image-inline"}`images/05-typed-inputs/image688.png`. The available
