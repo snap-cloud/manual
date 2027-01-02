@@ -57,7 +57,10 @@ template:
   subtitle in the upper left, the version on the blue panel, an orange
   "Snap! Reference Manual" banner across the middle, the cover image of
   Snap! code below it, and the authors stacked in the lower right
-  (sourced from `myst.yml`'s `authors:` list).
+  (sourced from `myst.yml`'s `authors:` list). The lower left corner
+  carries a build stamp, "Rendered on Jan 02, 2027 at 3:07 pm", taken
+  from the time LaTeX ran in the build machine's local time zone (CI
+  sets `TZ=America/Los_Angeles`).
 - Headings (`\chapter` ... `\subsection`) are restyled with
   `\EditInstance{heading}{...}`: smaller fonts than the class defaults
   and a thin horizontal rule beneath the heading text. With tagging on,

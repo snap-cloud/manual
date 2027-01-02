@@ -370,6 +370,27 @@
 % TODO: Should this be shared somewhere with the web version?
 \newcommand{\snapversion}{12.0}
 
+% Build timestamp for the cover page, e.g. "Jan 02, 2027 at 3:07 pm".
+% Uses the time LaTeX started compiling, in the local time zone of the
+% build machine (the CI workflow sets TZ so this is Berkeley time).
+\newcounter{snapbuildhour}
+\newcounter{snapbuildminute}
+% \divide truncates (\numexpr division would round), giving the hour.
+\setcounter{snapbuildhour}{\time}
+\divide\value{snapbuildhour} by 60
+\setcounter{snapbuildminute}{\numexpr\time-\value{snapbuildhour}*60\relax}
+\newcommand{\snaptwodigits}[1]{\ifnum#1<10 0\fi\number#1}
+\newcommand{\snapbuilddate}{%
+  \ifcase\month\or Jan\or Feb\or Mar\or Apr\or May\or Jun\or
+    Jul\or Aug\or Sep\or Oct\or Nov\or Dec\fi
+  \ \snaptwodigits{\day}, \number\year}
+\newcommand{\snapbuildtime}{%
+  \ifnum\value{snapbuildhour}=0 12%
+  \else\ifnum\value{snapbuildhour}>12 \number\numexpr\value{snapbuildhour}-12\relax
+  \else\number\value{snapbuildhour}\fi\fi
+  :\snaptwodigits{\value{snapbuildminute}}\ %
+  \ifnum\value{snapbuildhour}<12 am\else pm\fi}
+
 % JupyterBook imports and packages
 [- IMPORTS -]
 
@@ -487,6 +508,11 @@
     \node[anchor=south east, text=white, font=\Large, align=right]
       at ([xshift=-1.5cm, yshift=2.5cm]current page.south east)
       {[# for author in doc.authors #][-author.name-][# if not loop.last #] \\ [# endif #][# endfor #]};
+
+    % Build date and time in the lower left of the white panel.
+    \node[anchor=south west, text=black!70, font=\small]
+      at ([xshift=1.6cm, yshift=1.2cm]current page.south west)
+      {Rendered on \snapbuilddate\ at \snapbuildtime};
   \end{tikzpicture}%
   \end{titlepage}%
 }

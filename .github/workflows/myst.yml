@@ -79,6 +79,10 @@ jobs:
       # configured in toc_pdf_alternates.yml and may fail independently if there are issues in the
       # blocks reference pages. Revisit if we add more PDF variants or want to enforce all of them.
       - name: Build PDF
+        # The cover page's "Rendered on ..." stamp uses the build machine's
+        # local time; report it in Berkeley time rather than UTC.
+        env:
+          TZ: America/Los_Angeles
         run: |
           npx myst build --pdf --ci
           # myst-cli swallows latexmk's non-zero exit, so verify the
