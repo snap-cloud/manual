@@ -64,6 +64,12 @@ jobs:
           npm run styles:build
           npx myst build --html --ci --max-size-webp 0
 
+      # Adds the Plausible snippet to every page's <head>. Done as a
+      # post-processing step because the theme's analytics_plausible
+      # option only supports plausible.io, not our self-hosted instance.
+      - name: Inject analytics
+        run: npm run analytics:inject
+
       # Image shrinking is currently disabled. The 75% downscale was
       # still visibly blurry on block screenshots; we accept the
       # larger PDF for now in exchange for keeping image fidelity.
