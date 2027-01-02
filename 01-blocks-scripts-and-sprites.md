@@ -233,8 +233,6 @@ Try this example:
 :::
 ::::
 
-When you click the green flag, the sprite should move back and forth
-
 When you press the space key, the sprite should move forever in a circle, because the move and turn
 blocks are run in parallel. (To stop the program, click the red {index}`stop sign` at the right end
 of the tool bar.)
@@ -257,13 +255,13 @@ To change the appearance of a sprite, paint or import a new *costume* for it. To
 click on the Costumes tab above the scripting area, and click the paint button
 {inline alt="image32.png"}`images/01-blocks-scripts-and-sprites/image32.png`. The *Paint Editor*
 that appears is explained in @sec-the-paint-editor. There are three ways to import a costume. First
-select the desired sprite in the sprite corral. Then, one way is to click on the file icon in the
-tool bar, then choose {inline alt="image30.png"}`images/01-blocks-scripts-and-sprites/image30` the
-“`Costumes…`” menu item. You will see a list of costumes from the public media library, and can
-choose one. The second way, for a costume stored on your own computer, is to click on the file icon
-and choose the “Import…” menu item. You can then select a file in any picture format (PNG, JPEG,
-etc.) supported by your browser. The third way is quicker if the file you want is visible on the
-desktop: Just drag the file onto the Snap<em>!</em> window. In any of these cases, the scripting
+select the desired sprite in the sprite corral. Then, one way is to click on the file icon
+{inline alt="file icon"}`images/01-blocks-scripts-and-sprites/image30.png` in the tool bar, then
+choose the “`Costumes…`” menu item. You will see a list of costumes from the public media library,
+and can choose one. The second way, for a costume stored on your own computer, is to click on the
+file icon and choose the “Import…” menu item. You can then select a file in any picture format (PNG,
+JPEG, etc.) supported by your browser. The third way is quicker if the file you want is visible on
+the desktop: Just drag the file onto the Snap<em>!</em> window. In any of these cases, the scripting
 area will be replaced by something like this:
 
 {img alt="image31.png" width="1.77in"}`images/01-blocks-scripts-and-sprites/image31.png`
@@ -681,6 +679,8 @@ case:
 But if you choose “rename all,” then the name will be changed throughout the scope of the variable
 (the script for a script variable, or everywhere for a global variable):
 
+{img alt="Choosing rename all on the script variables block renames a to foo throughout the script"}`images/01-blocks-scripts-and-sprites/image102.png`
+
 :::{index} variable; transient
 memory
 :::
@@ -690,8 +690,6 @@ So far we’ve talked about variables with numeric values, or with short text st
 someone’s name. But there’s no limit to the amount of information you can put in a variable; in
 [Chapter 4](#sec-ch04) you’ll see how to use *lists* to collect many values in one data structure,
 and in [Chapter 9](#sec-ch09) you’ll see how to read information from web sites.
-
-{img alt="image102.png"}`images/01-blocks-scripts-and-sprites/image102.png`
 
 When you use these capabilities, your project may take up a lot of memory in the computer. If you
 get close to the amount of memory available to Snap<em>!</em>, then it may become impossible to save
@@ -1128,10 +1126,10 @@ It is hyperized with respect to its second input.
 :::
 
 :::{grid-item}
-{inline alt="image304.png"}`images/01-blocks-scripts-and-sprites/image304.png` The "neg" option is a
-monadic negation operator, equivalent to "lg" is log<sub>2</sub>. "`id`" is the identity function,
-which reports its input. "sign" reports 1 for positive input, 0 for zero input, or -1 for negative
-input.
+The "neg" option is a monadic negation operator, equivalent to
+{inline alt="0 − ( ) block"}`images/01-blocks-scripts-and-sprites/image304.png`. "lg" is
+log<sub>2</sub>. "`id`" is the identity function, which reports its input. "sign" reports 1 for
+positive input, 0 for zero input, or -1 for negative input.
 
 :::
 ::::
@@ -1563,6 +1561,8 @@ X11/W3C color names
 ### The Color and Crayons Library
 The colors and {index}`crayons library` has these blocks:
 
+{img alt="Blocks of the colors and crayons library"}`images/01-blocks-scripts-and-sprites/image412.png`
+
 It is intended as a more powerful replacement for the primitive `set pen` block, including *first
 class color* support; `HSL color` specification as a better alternative to the HSV that
 Snap<em>!</em> inherits from JavaScript; a “{index}`fair hue`” scale that compensates for the eye’s
@@ -1570,8 +1570,6 @@ grouping a wide range of light frequencies as green while labelling mere slivers
 yellow; the `X11/W3C standard color names`; `RGB in hexadecimal`; a linear color scale (as in the
 old days, but better) based on fair hues and including shades (darker colors) and grayscale. Another
 linear scale is a curated set of 100 “crayons,” explained further below.
-
-{img alt="image412.png"}`images/01-blocks-scripts-and-sprites/image412.png`
 
 Colors are created by the
 {inline alt="image414.png" width="0.95in"}`images/01-blocks-scripts-and-sprites/image414` block (for

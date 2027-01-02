@@ -207,14 +207,14 @@ the input list is 1,2,3,0,4,5, then three recursive calls are made, the zero is 
 that 0 to the caller of product, *without* unwinding all the recursive calls and without the
 unnecessary multiplications.
 
-{img alt="image917.png"}`images/10-continuations/image917.png`
-
 I could have written product a little more simply using a Reporter ring instead of a Command ring:
 
-{img alt="image918.png" width="4.39in"}`images/10-continuations/image918.png`
+{img alt="product block calling product-helper w/continuation using a Reporter ring"}`images/10-continuations/image917.png`
 
 but it’s customary to use a script to represent the input to call w/continuation because very often
 that input takes the form
+
+{img alt="A Command ring with input name continuation: set global-variable to continuation, then report" width="4.39in"}`images/10-continuations/image918.png`
 
 so that the continuation is saved permanently and can be called from anywhere in the project. That’s
 why the input slot in call w/continuation has a Command ring rather than a Reporter ring.
