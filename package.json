@@ -1,18 +1,19 @@
 {
-  "devDependencies": {
-    "js-yaml": "^4.1.1",
-    "jupyter-book": "^2.1.6",
-    "mystmd": "^1.10.1",
-    "sass": "^1.99.0"
+  "engines": {
+    "node": ">=20.19.0"
   },
   "scripts": {
     "styles:build": "sass _support/styles/snap-manual.scss _support/styles/snap-manual.css --style=compressed --no-source-map",
     "styles:watch": "sass --watch _support/styles/snap-manual.scss:_support/styles/snap-manual.css",
-    "dev": "npm run styles:build && jupyter-book start --max-size-webp 0.01",
-    "build": "npm run styles:build && jupyter-book build --html",
-    "pdf": "jupyter-book build --pdf && open output/snap-manual.pdf"
+    "dev": "npm run styles:build && myst start --max-size-webp 0.01",
+    "build": "npm run styles:build && myst build --html",
+    "pdf": "myst build --pdf && open output/snap-manual.pdf",
+    "versions": "myst --version && jupyter-book --version && sass --version"
   },
-  "dependencies": {
-    "myst-theme": "^0.0.0"
+  "devDependencies": {
+    "js-yaml": "^5.6.1",
+    "jupyter-book": "^2.2.0",
+    "mystmd": "^1.15.0",
+    "sass": "^2.3.0"
   }
 }
