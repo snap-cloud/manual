@@ -47,9 +47,9 @@ don’t choose anything else, is "`Any`", meaning that this input slot is meant 
 {index}`any type`. If the <var>size</var> input in your block should be an oval-shaped numeric slot
 rather than a generic rectangle, click "`Number`".
 
-The arrangement of the input types is systematic. As the pictures on this and the next page show,
-each row of types is a category, and parts of each column form a category. Understanding the
-arrangement will make it a little easier to find the type you want.
+The arrangement of the input types is systematic. As the pictures below show, each row of types is a
+category, and parts of each column form a category. Understanding the arrangement will make it a
+little easier to find the type you want.
 
 {img alt="image659.png" scale="0.85"}`images/05-typed-inputs/image659.png`
 
@@ -60,8 +60,8 @@ Snap<em>!</em> types other than procedures: {span .mono}`Object`, {span .mono}`T
 {span .mono}`List`. The last two rows are the types related to procedures, discussed more fully
 below.
 
-The {span .mono}`List` type is used for first class lists, discussed in Chapter IV. The red
-rectangles inside the input slot are meant to resemble the appearance of lists as Snap<em>!</em>
+The {span .mono}`List` type is used for first class lists, discussed in [Chapter 4](#sec-ch04). The
+red rectangles inside the input slot are meant to resemble the appearance of lists as Snap<em>!</em>
 displays them on the stage: each element in a red rectangle.
 
 The {span .mono}`Object` type is for sprites, costumes, sounds, and similar data types.
@@ -95,7 +95,7 @@ directly below the type of value that that kind of block reports, except for Com
 report a value at all. Thus, oval Reporters are related to the Any type, while hexagonal Predicates
 are related to the Boolean (true or false) type.
 
-The unevaluated procedure types in the fourth row are explained in Section VI.E below. In one
+The unevaluated procedure types in the fourth row are explained in @sec-special-forms. In one
 handwavy sentence, they combine the *meaning* of the procedure types with the *appearance* of the
 reported value types two rows higher. (Of course, this isn’t quite right for the C-shaped command
 input type, since commands don’t report values. But you’ll see later that it’s true in spirit.)

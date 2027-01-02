@@ -103,10 +103,10 @@ block; command
 :::
 
 The number 10 in the `move` block above is called an *input* to the block. By clicking on the white
-oval, you can type any number in place of the 10. The sample script on the previous page uses 100 as
-the input value. We’ll see later that inputs can have non-oval shapes that accept values other than
-numbers. We’ll also see that you can compute input values, instead of typing a particular value into
-the oval. A block can have more than one input slot. For example, the `glide` block located about
+oval, you can type any number in place of the 10. The sample script above uses 100 as the input
+value. We’ll see later that inputs can have non-oval shapes that accept values other than numbers.
+We’ll also see that you can compute input values, instead of typing a particular value into the
+oval. A block can have more than one input slot. For example, the `glide` block located about
 halfway down the Motion palette has three inputs.
 :::{index} input
 :::
@@ -390,7 +390,7 @@ the anchor. When clicked, it changes from a circular arrow to a straight arrow, 
 when the anchor sprite rotates, the part sprite revolves around it, but does not rotate, keeping its
 original orientation. (The part can also be rotated separately, using its turn blocks.) Any change
 in the position or size of the anchor is always extended to its parts. Also, cloning the anchor (see
-Section @sec-permanent-and-temporary-clones) will also clone all its parts.
+@sec-permanent-and-temporary-clones) will also clone all its parts.
 
 <!-- TODO: Figure w/caption -->
 {img alt="repeat 3: turn right 20 degrees, wait .05 secs; repeat 3: turn left 20 degrees, wait .05 secs"}`images/01-blocks-scripts-and-sprites/wave-arm-repeat-turn-wait.png`
@@ -688,8 +688,8 @@ memory
 
 So far we’ve talked about variables with numeric values, or with short text strings such as
 someone’s name. But there’s no limit to the amount of information you can put in a variable; in
-Chapter IV you’ll see how to use *lists* to collect many values in one data structure, and in
-Chapter VIII you’ll see how to read information from web sites.
+[Chapter 4](#sec-ch04) you’ll see how to use *lists* to collect many values in one data structure,
+and in [Chapter 9](#sec-ch09) you’ll see how to read information from web sites.
 
 {img alt="image102.png"}`images/01-blocks-scripts-and-sprites/image102.png`
 
@@ -780,6 +780,7 @@ visible stepping
 button; visible stepping
 visible stepping button
 :::
+(sec-visible-stepping)=
 ### Visible stepping
 
 Sometimes you’re not exactly sure where the error is, or you don’t understand how the program got
@@ -968,7 +969,7 @@ separated by any number of consecutive space, tab, carriage return, or newline c
 is a newline character (0xa); "tab" is a {index}`tab character` (0x9); "cr" is a carriage return
 (0xd). "Csv" and "json" split formatted text into lists of lists; see @sec-csv. "Blocks" takes a
 script as the first input, reporting a list structure representing the structure of the script. See
-Chapter XI.
+[Chapter 11](#sec-ch11).
 :::
 ::::
 
@@ -1488,9 +1489,8 @@ The **pixels library** has one block:
 {img alt="image395.png" scale="1.15"}`images/01-blocks-scripts-and-sprites/image395.png`
 
 Costumes are first class data in Snap<em>!</em>. Most of the processing of costume data is done by
-primitive blocks in the Looks category. (See page @sec-media-computation-with-costumes.) This
-library provides `snap`, which takes a picture using your computer’s camera and reports it as a
-costume.
+primitive blocks in the Looks category. (See @sec-media-computation-with-costumes.) This library
+provides `snap`, which takes a picture using your computer’s camera and reports it as a costume.
 
 The bar charts library has these blocks:
 :::{index} bar charts library
@@ -1569,7 +1569,7 @@ Snap<em>!</em> inherits from JavaScript; a “{index}`fair hue`” scale that co
 grouping a wide range of light frequencies as green while labelling mere slivers as orange or
 yellow; the `X11/W3C standard color names`; `RGB in hexadecimal`; a linear color scale (as in the
 old days, but better) based on fair hues and including shades (darker colors) and grayscale. Another
-linear scale is a curated set of 100 “crayons,” explained further on the next page.
+linear scale is a curated set of 100 “crayons,” explained further below.
 
 {img alt="image412.png"}`images/01-blocks-scripts-and-sprites/image412.png`
 
@@ -1590,7 +1590,8 @@ Colors can be created from other colors:
 The three blocks with pen in their names are improved versions of primitive Pen blocks. In principle
 `set pen`, for example, could be implemented using a (hypothetical) `set pen` to color composed with
 the `color from` block, but in fact `set pen` benefits from knowing how the pen color was set in its
-previous invocation, so it’s implemented separately from `color from`. Details in Appendix A.
+previous invocation, so it’s implemented separately from `color from`. Details in [Appendix
+A](#sec-appendix-a-colors).
 
 The recommended way to choose a color is from one of two linear scales: the continuous *color
 numbers* and the discrete *crayons:*

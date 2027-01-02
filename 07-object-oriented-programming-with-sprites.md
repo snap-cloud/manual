@@ -612,8 +612,8 @@ sound
 {inline alt="image826.png" scale="0.85"}`images/07-object-oriented-programming-with-sprites/image826.png`.
 It says here: that on my computer, 48,000 samples are recorded per second, so each sample is
 1/48,000 of a second. The value of a sample is between -1 and 1, and represents the sound pressure
-on the microphone—how hard the air is pushing—at that instant. (You can skip the next page or so if
-you know about Fourier analysis.) Here’s a picture of 400 samples:
+on the microphone—how hard the air is pushing—at that instant. (You can skip the next few paragraphs
+if you know about Fourier analysis.) Here’s a picture of 400 samples:
 
 {img alt="image827.png" width="6.00in"}`images/07-object-oriented-programming-with-sprites/image827.png`
 
