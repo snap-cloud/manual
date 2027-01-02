@@ -7,6 +7,7 @@
     "styles:watch": "sass --watch _support/styles/snap-manual.scss:_support/styles/snap-manual.css",
     "dev": "npm run styles:build && myst start --max-size-webp 0.01",
     "build": "npm run styles:build && myst build --html",
+    "analytics:inject": "node _support/scripts/inject-analytics.mjs",
     "pdf": "myst build --pdf && open output/snap-manual.pdf",
     "versions": "myst --version && jupyter-book --version && sass --version"
   },
